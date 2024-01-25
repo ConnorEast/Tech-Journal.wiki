@@ -1,18 +1,6 @@
 _**# A deeper Look at DNS:**_
-### IT definitions
-(IP) - Information protocol - \
-(TCP) - Transmission control protocol - \
-(UDP) - User datagram protocol - \
-(FTP) - File Transfer Protocol - A program that works on the Application layer of the OSI model. FTP is used to transmit/download/upload files from one device to another through the internet. \
-(DNS) - Domain name server - \
-(ADDS) - Active Directory Domain Server - \ 
-(Domain) - \
-(Tree) - \
-(Forest) - \
-(Site) - \
-(Top-Level domain) - \\\
 
-Different forms of dns records:
+### _**Different forms of dns records:**_
 
 1. A  —> this shows the ip address associated with a specified hostname  
 
