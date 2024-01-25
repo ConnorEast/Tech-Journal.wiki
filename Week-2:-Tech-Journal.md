@@ -1,6 +1,6 @@
 _**# A deeper Look at DNS:**_
 ### IT definitions
-\(IP) - Information protocol - 
+\(IP) - Information protocol - \
 \(TCP) - Transmission control protocol -
 \(UDP) - User datagram protocol - 
 \(FTP) - File Transfer Protocol - 
