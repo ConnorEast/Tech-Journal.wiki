@@ -1,13 +1,13 @@
 _**# A deeper Look at DNS:**_
 ### IT definitions
-(IP) - Information protocol - 
-(TCP) - Transmission control protocol -
-(UDP) - User datagram protocol - 
-(FTP) - File Transfer Protocol - 
-(DNS) - Domain name server -
-(ADDS) - Active Directory Domain Server - 
-(Domain)
-(Tree)
-(Forest)
-(Site)
-(Top-Level domain)
+\newline (IP) - Information protocol - 
+\newline (TCP) - Transmission control protocol -
+\newline (UDP) - User datagram protocol - 
+\newline (FTP) - File Transfer Protocol - 
+\newline (DNS) - Domain name server -
+\newline (ADDS) - Active Directory Domain Server - 
+\newline (Domain)
+\newline (Tree)
+\newline (Forest)
+\newline (Site)
+\newline (Top-Level domain)
