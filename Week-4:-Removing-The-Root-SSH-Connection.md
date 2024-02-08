@@ -1,4 +1,4 @@
-**## Removing the root shh connection**
+# ** Removing the root shh connection**
 
 ***
 *  Turn on your DHCP server and log in as your wheeled account.
