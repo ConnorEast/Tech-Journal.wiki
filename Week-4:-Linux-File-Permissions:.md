@@ -15,16 +15,16 @@ To add a user to a group is slightly trickier but still relatively simple as sho
 usermod stands for [user modify],aG stands for [add to group], management is the group and alice is the individual.\\
 **Adjusting a directories RWX permissions:**\
 First choose a directory you would like to change the permissions of. Then choose which permission you want each sects to use.
-*** chmod u+rwx /accounting**
+* ** chmod u+rwx /accounting**
 > This command adds read write and execute commands for the owner of the accounting directory\
-*** chmod u-rwx /accounting**
+* ** chmod u-rwx /accounting**
 > This command removes read write and execute commands for the owner of the accounting directory\
-*** chmod g+rwx /accounting**
+* ** chmod g+rwx /accounting**
 > This command adds read write and execute commands for the group attached to the accounting directory\
 * chmod g-rwx /accounting
 > This command removes read write and execute commands for the group attached to the accounting directory\
-*** chmod o+rwx /accounting**
+* ** chmod o+rwx /accounting**
 > This command adds read write and execute commands for others attached to the accounting directory\
-*** chmod o-rwx /accounting**
+* ** chmod o-rwx /accounting**
 > This command removes read write and execute commands for others attached to the accounting directory\
 
