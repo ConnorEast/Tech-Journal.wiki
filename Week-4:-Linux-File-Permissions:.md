@@ -9,7 +9,7 @@
   To create a group first figure out what groups need to be created for your specific purpose. For example if you need to make a folder for your marketing department you will likely want the name of your group to be marketting.
 1. Creating a group is simple. All you do is use the following command "sudo groupadd (groupName)"\\
 
-**Adding Users to a Group:**\
+* **Adding Users to a Group:**\
 To add a user to a group is slightly trickier but still relatively simple as shown in the following step. The main thing to note is you should have both a group created and the account in which you want to add to the group created. For the example below I will use Alice as the individuals account and Management for the group account.
 1. "usermod -aG management alice"\
 usermod stands for [user modify],aG stands for [add to group], management is the group and alice is the individual.\\
