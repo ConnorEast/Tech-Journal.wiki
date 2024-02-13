@@ -64,24 +64,43 @@ I hope this paper has been informational and well received by you, reader. I wis
 
 
 
-- Work Cited -
-Auxier, Brooke. “Social Media Use in 2021.” Pew Research Center: Internet, Science & Tech, 11 May 2022, https://pewresearch-org-preprod.go-vip.co/internet/2021/04/07/social-media-use-in-2021/.
-Blanding, Michael. “The Power of Groupthink: Study Shows Why Ideas Spread in Social Networks: Haas News: Berkeley Haas.” Haas News | Berkeley Haas, 9 Feb. 2021, https://newsroom.haas.berkeley.edu/research/the-power-of-groupthink-study-shows-how-easy-it-is-to-influence-social-networks/.
-Christakis, Nicholas A, and James H Fowler. “Social Contagion Theory: Examining Dynamic Social Networks and Human Behavior.” Statistics in Medicine, U.S. National Library of Medicine, 20 Feb. 2013, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3830455/.
-Dixon, S. “Biggest Social Media Platforms 2023.” Statista, 14 Feb. 2023, https://www.statista.com/statistics/272014/global-social-networks-ranked-by-number-of-users/.
-Editors of Encyclopaedia... “SixDegrees.com.” Encyclopædia Britannica, Encyclopædia Britannica, Inc., https://www.britannica.com/topic/SixDegreescom.
-Engler, Mark. “Does Social Media Make Us More or Less Connected?” Does Social Media Make Us More or Less Connected? | Morningside Center for Teaching Social Responsibility, 21 Jan. 2023, https://www.morningsidecenter.org/teachable-moment/lessons/does-social-media-make-us-more-or-less-connected.
-Etherson, Marianne E, et al. “Perfectionism as a Vulnerability Following...” Perfectionism as a Vulnerability Following Appearance-Focussed Social Comparison: A Multi-Wave Study with Female Adolescents, vol. 186, no. part B, 2022.
-Haltigan, John D, et al. “Social Media as an Incubator...” Social Media as an Incubator of Personality and Behavioral Psychopathology: Symptom and Disorder Authenticity or Psychosomatic Social Contagion?, no. Record 24, 12 Dec. 2022, https://doi.org/https://www-sciencedirect-com.hartness.idm.oclc.org/science/article/pii/S0010440X22000682.
-Hällström, Camilla. “66 Key Millennial and Gen Z Dating Statistics in 2022.” Attachment in Adult Relationships, 15 Oct. 2022, https://brianamacwilliam.com/millennial-gen-z-dating-statistics/.
-HowStuffWorks, director. The Rise of the Beautiful Ones - Science on the Web #114 . YouTube, HowStuffWorks, 7 July 2015, https://www.youtube.com/watch?v=doOXWSXbRCc. Accessed 17 Apr. 2023.
-Infoplease Staff. “Live Births and Birth Rates, by Year.” Infoplease, Infoplease, 5 Aug. 2020, https://www.infoplease.com/us/population/live-births-and-birth-rates-year.
-Lin, Ying. “Instagram Age Demographics [Updated Mar 2023].” Oberlo, Oberlo, https://www.oberlo.com/statistics/instagram-age-demographics.
-Ngak, Chenda. “Then and Now: A History of Social Networking Sites.” CBS News, CBS Interactive, 4 Feb. 2014, https://www.cbsnews.com/pictures/then-and-now-a-history-of-social-networking-sites/12/.
-NIH. “The Teen Brain: 7 Things to Know.” National Institute of Mental Health, U.S. Department of Health and Human Services, https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know.
-Shepherd, Jack. “20 Essential TikTok Statistics You Need to Know in 2023.” The Social Shepherd, 23 Feb. 2023, https://thesocialshepherd.com/blog/tiktok-statistics.
-Sommerlade, Joe. “The Rise and Fall of Andrew Tate: A Timeline.” The Independent, Independent Digital News and Media, 12 Jan. 2023, https://www.independent.co.uk/news/world/europe/andrew-tate-timeline-hospital-who-b2259552.html.
-Tun-Brown, Lily. “Adolescent Conformity and Groupthink on Social Media.” See Beyond Magazine - An Avant-Garde Motivational Literary Magazine for Teens and Young-at-Heart Adults, 21 Dec. 2022, https://www.seebeyondmag.com/adolescent-conformity-and-groupthink-on-social-media/.
-Valencia, Adrianna J. “PREVALENCE RATES OF ANTISOCIAL BEHAVIORS IN GENERATION Z.” Stars, University of Central Florida, 2021, https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjc0KCY7Pz9AhXxj4kEHQkGBJ8QFnoECAUQAw&url=https%3A%2F%2Fstars.library.ucf.edu%2Fcgi%2Fviewcontent.cgi%3Farticle%3D2015%26context%3Dhonorstheses&usg=AOvVaw0OTWwEZRQySsBtstX8jYLJ.
-Vogt, Christina. “Under Pressure: Is Social Media Ramping up Stress in Unhealthy Ways for Teens and Young Adults?” EverydayHealth.com, 1 Sept. 2021, https://www.everydayhealth.com/emotional-health/under-pressure/are-the-stresses-of-social-media-too-much-for-teens-and-young-adults/.
+**# - Work Cited -**
+Auxier, Brooke. “Social Media Use in 2021.” Pew Research Center: Internet, Science & Tech, 11 May 2022, https://pewresearch-org-preprod.go-vip.co/internet/2021/04/07/social-media-use-in-2021/.  
+
+Blanding, Michael. “The Power of Groupthink: Study Shows Why Ideas Spread in Social Networks: Haas News: Berkeley Haas.” Haas News | Berkeley Haas, 9 Feb. 2021, https://newsroom.haas.berkeley.edu/research/the-power-of-groupthink-study-shows-how-easy-it-is-to-influence-social-networks/.  
+
+Christakis, Nicholas A, and James H Fowler. “Social Contagion Theory: Examining Dynamic Social Networks and Human Behavior.” Statistics in Medicine, U.S. National Library of Medicine, 20 Feb. 2013, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3830455/.  
+
+Dixon, S. “Biggest Social Media Platforms 2023.” Statista, 14 Feb. 2023, https://www.statista.com/statistics/272014/global-social-networks-ranked-by-number-of-users/.  
+
+Editors of Encyclopaedia... “SixDegrees.com.” Encyclopædia Britannica, Encyclopædia Britannica, Inc., https://www.britannica.com/topic/SixDegreescom.  
+
+Engler, Mark. “Does Social Media Make Us More or Less Connected?” Does Social Media Make Us More or Less Connected? | Morningside Center for Teaching Social Responsibility, 21 Jan. 2023, https://www.morningsidecenter.org/teachable-moment/lessons/does-social-media-make-us-more-or-less-connected.  
+
+Etherson, Marianne E, et al. “Perfectionism as a Vulnerability Following...” Perfectionism as a Vulnerability Following Appearance-Focussed Social Comparison: A Multi-Wave Study with Female Adolescents, vol. 186, no. part B, 2022.  
+
+Haltigan, John D, et al. “Social Media as an Incubator...” Social Media as an Incubator of Personality and Behavioral Psychopathology: Symptom and Disorder Authenticity or Psychosomatic Social Contagion?, no. Record 24, 12 Dec. 2022, https://doi.org/https://www-sciencedirect-com.hartness.idm.oclc.org/science/article/pii/S0010440X22000682.  
+
+Hällström, Camilla. “66 Key Millennial and Gen Z Dating Statistics in 2022.” Attachment in Adult Relationships, 15 Oct. 2022, https://brianamacwilliam.com/millennial-gen-z-dating-statistics/.  
+
+HowStuffWorks, director. The Rise of the Beautiful Ones - Science on the Web #114 . YouTube, HowStuffWorks, 7 July 2015, https://www.youtube.com/watch?v=doOXWSXbRCc. Accessed 17 Apr. 2023.  
+
+Infoplease Staff. “Live Births and Birth Rates, by Year.” Infoplease, Infoplease, 5 Aug. 2020, https://www.infoplease.com/us/population/live-births-and-birth-rates-year.  
+
+Lin, Ying. “Instagram Age Demographics [Updated Mar 2023].” Oberlo, Oberlo, https://www.oberlo.com/statistics/instagram-age-demographics.  
+
+Ngak, Chenda. “Then and Now: A History of Social Networking Sites.” CBS News, CBS Interactive, 4 Feb. 2014, https://www.cbsnews.com/pictures/then-and-now-a-history-of-social-networking-sites/12/.  
+
+NIH. “The Teen Brain: 7 Things to Know.” National Institute of Mental Health, U.S. Department of Health and Human Services, https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know.  
+
+Shepherd, Jack. “20 Essential TikTok Statistics You Need to Know in 2023.” The Social Shepherd, 23 Feb. 2023, https://thesocialshepherd.com/blog/tiktok-statistics.  
+
+Sommerlade, Joe. “The Rise and Fall of Andrew Tate: A Timeline.” The Independent, Independent Digital News and Media, 12 Jan. 2023, https://www.independent.co.uk/news/world/europe/andrew-tate-timeline-hospital-who-b2259552.html.  
+
+Tun-Brown, Lily. “Adolescent Conformity and Groupthink on Social Media.” See Beyond Magazine - An Avant-Garde Motivational Literary Magazine for Teens and Young-at-Heart Adults, 21 Dec. 2022, https://www.seebeyondmag.com/adolescent-conformity-and-groupthink-on-social-media/.  
+
+Valencia, Adrianna J. “PREVALENCE RATES OF ANTISOCIAL BEHAVIORS IN GENERATION Z.” Stars, University of Central Florida, 2021, https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwjc0KCY7Pz9AhXxj4kEHQkGBJ8QFnoECAUQAw&url=https%3A%2F%2Fstars.library.ucf.edu%2Fcgi%2Fviewcontent.cgi%3Farticle%3D2015%26context%3Dhonorstheses&usg=AOvVaw0OTWwEZRQySsBtstX8jYLJ.  
+
+Vogt, Christina. “Under Pressure: Is Social Media Ramping up Stress in Unhealthy Ways for Teens and Young Adults?” EverydayHealth.com, 1 Sept. 2021, https://www.everydayhealth.com/emotional-health/under-pressure/are-the-stresses-of-social-media-too-much-for-teens-and-young-adults/.  
+
 Waterman, Emily A, et al. “Long-Distance Dating Relationships, Relationship Dissolution, and College Adjustment.” Emerging Adulthood (Print), U.S. National Library of Medicine, Aug. 2017, https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5635840/.
