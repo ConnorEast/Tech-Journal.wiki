@@ -16,37 +16,37 @@ _Seminar In Educational Inquiry - (V23FA HUM-2010-VO02)  _
 **Table Of Contents**  
 
 
-**Chapter 1:** What is artificial intelligence? ---------------------------------------------------------- 2/5  
+**Chapter 1:** What is artificial intelligence? ---------- 2/5  
 
-> What is Artificial Intelligence? ------------------------------------------------------------------------- 2  
+> What is Artificial Intelligence? ----------------------- 2  
 
-> Stages of AI ------------------------------------------------------------------------------------------------ 3  
+> Stages of AI ------------------------------------------- 3  
 
-> Modern Day AI In the Workplace --------------------------------------------------------------------- 3  
+> Modern Day AI In the Workplace ------------------------- 3  
 
-AI in Social media ---------------------------------------------------------------------------------------- 5  
+AI in Social media --------------------------------------- 5  
 
-**Chapter 2:** Overarching Views ----------------------------------------------------------------------  5/10  
+**Chapter 2:** Overarching Views ------------------------- 5/10  
 
-> The Negative Effects of modernizing the workplace ---------------------------------------------- 6  
+> The Negative Effects of modernizing the workplace ------ 6  
 
-> AI and its capacity for sentience ---------------------------------------------------------------------- 7  
+> AI and its capacity for sentience ---------------------- 7  
 
-**Chapter 3:** AI Limitations and Biases ------------------------------------------------------------- 7/11  
+**Chapter 3:** AI Limitations and Biases ----------------- 7/11  
 
-**Chapter 4:** AI’s Effect on Culture and Society ------------------------------------------------ 11/13  
+**Chapter 4:** AI’s Effect on Culture and Society -------- 11/13  
 
-> Social Media and AI Application ------------------------------------------------------------------- 11  
+> Social Media and AI Application ------------------------ 11  
 
-> Cyber Warfare -----------------------------------------------------------------------------------------11/12  
+> Cyber Warfare -------------------------------------------11/12  
 
-**Chapter 5:** Environmental Disaster -------------------------------------------------------------- 12/13  
+**Chapter 5:** Environmental Disaster -------------------- 12/13  
 
-> Electrical and Environmental Costs of ASI --------------------------------------------------- 12/13  
+> Electrical and Environmental Costs of ASI -------------- 12/13  
 
-> Potential for nuclear disaster ------------------------------------------------------------------------- 13  
+> Potential for nuclear disaster ------------------------- 13  
 
-**Chapter 6**: Final Thoughts -------------------------------------------------------------------------- 13/14  
+**Chapter 6**: Final Thoughts ---------------------------- 13/14  
 
 
 ***
@@ -55,7 +55,7 @@ AI in Social media -------------------------------------------------------------
 
 
 
-**_# Chapter 1: What is Artificial Intelligence?_**   
+** # Chapter 1: What is Artificial Intelligence? **   
 
    Motivation, Perception, Law, Ethics. When you hear those words what do you think about? Do you think about how one can motivate their children to do better in school? Do you think about your perceived ethical compass? Maybe you are thinking about unjust laws and ethical practices. Now I will ask you a different question. What do those four words mean to you in regard to AI? Some will give AI positive attributes while others may postulate and state the negatives. My opinion on this topic is that AI has the ability for, but not the capacity for, all four of those concepts. Ability, in this context, is the physical power necessary to complete a task whereas capacity refers to situational intelligence and the capacity for un-nurtured growth. However, by applying AI to new fields and industries, we are intrinsically damaging the current-day job market as well as the social economy.  
 
@@ -91,7 +91,7 @@ _**The Negative Effects of modernizing the workplace:**_
 
 The question of whether AI will ever have the capabilities for sentience has been a hot debate topic since the evolution of AI crept into the public eye in the early 1980s. The main issue with assessing consciousness is that there is no one set expression of it. In other words, in order to assess consciousness one must use a rubric that allows for flexibility. The main thing of note however is that AI does not currently have the capabilities for consciousness however, it is possible for an AI to achieve consciousness. In fact, it may be possible to create a sentient AI with our current level of technology depending on whether or not we currently have the hardware capabilities (Butlin, Consciousness in Artificial Intelligence). Proper teachings on the do least harm principle could have major effects on the AI psyche. Here is a theoretical example: let's say you tell an AI “All humans will be dead by the end of the century if nothing is done about climate change. Given what you know, how should we go about fixing the issue?” The AI could respond in a number of ways. However, if the least harm principle was misunderstood it is highly probable the AI would say killing off a large majority of the population will curb climate change.   
 
-**# Chapter 3: AI Limitations and Biases**  
+** # Chapter 3: AI Limitations and Biases**  
 
 In this paper we have already discussed some biases however here is an overview of some of the problems with biased AI.
 > Race: As we have previously discussed, AI has difficulties understanding darker skin pigmentation. This is either due to mistrained data or it is the result of darker pigmentation making it more difficult to find defining features. (Najibe)
@@ -115,7 +115,8 @@ CISCO UCS: This device uses 4, 7 inch chassis accompanied by the NVIDIA Tesla V1
 
 > _SuperMicro 1029: _This device is the smallest on our list, only using a 1U chassis. It contains up to 28 cores and has a total output power of between 700 and 750 watts. When in operation it must be kept between 50 degrees and 95 degrees Fahrenheit. When non-operational the range increases to between -40 and 140 degrees Fahrenheit. It uses Intel technology as well (SuperMicro).   
 
-_# **Chapter 4: AI’s Effect on Culture and Society**_   
+# **Chapter 4: AI’s Effect on Culture and Society**  
+
 
 **Social Media and AI Application:**  
 
@@ -125,7 +126,7 @@ In order to discuss social media we should first reiterate the point that the po
 
 This section falls into two categories. One category is military might, while the other is in regards to cybersecurity. In the case of the military AI is being used and or adapted to provide optimal automated targeting. This results in the loss of less civilian life (Mehan). In regard to cybersecurity, malicious actors have been using AIs in order to increase the scope and or span of their attacks. They have also been using AI to find loopholes and or as a cyber-lockpick. Picking the lock [Password] of people’s accounts. Cybersecurity specialists have begun to use AI to help protect against said attacks however it isn’t always effective (Mehan).  
 
-_## **Chapter 5: Environmental Disaster** _  
+# **Chapter 5: Environmental Disaster**   
 
 **Electrical and Environmental Costs of ASI:**  
 
@@ -135,41 +136,66 @@ As we have already discussed we are currently at the beginning of the age of AGI
 
 Given how much electricity would be needed in order to power an ASI, I find it highly likely we would need to use nuclear reactors as a power source. While it is unlikely for a US nuclear reactor to have an uncontrolled nuclear reaction, it is possible. An uncontrolled nuclear reaction could result in widespread air and water contamination due to the radioactive products created during a nuclear reaction (EIA).  
 
-_# **Chapter 6: Final Thoughts**_   
+# **Chapter 6: Final Thoughts**  
+
 
 AI is a powerful tool at our disposal. We have the ability to enlarge the job market as well as make others' lives more comfortable. The main downside is that those who lose their blue-collar jobs due to AI implementation may not have the intellect to obtain a job that requires higher intellect as well as the environmental impact of AI. AI also negatively impacts the social lives of thousands of teenagers and young adults leading to a heightened need for approval and a lack of self-worth. Overall AI may simply be best as a tool and maybe we should not attempt to create something sentient without first finding ways to mitigate or nullify its environmental impact.
 
 
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~ Work Cited ~~~~~~~~~~~~~~~~~~~~~~~~~~
-Absuelidze, G, and L Mamladze. “The impact of artificial intelligence on employment before and during pandemic: A comparative analysis.” Journal of Physics: Conference Series , https://doi.org/10.1088/1742-6596/1840/1/012040.
-Buolamwini, Joy. “How I’m Fighting Bias in Algorithms.” Joy Buolamwini: How I’m Fighting Bias in Algorithms | TED Talk, TED, www.ted.com/talks/joy_buolamwini_how_i_m_fighting_bias_in_algorithms/transcript. Accessed 2 Nov. 2023.
-Butlin, Patrick, and et all. “Consciousness in Artificial Intelligence: Insights from the Science of Consciousness.” arXiv.Org, 22 Aug. 2023, arxiv.org/abs/2308.08708.
-CISCO. CISCO UCS C4200 Series Rack..., www.cisco.com/c/dam/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/c480m5-specsheet-ml-m5-server.pdf. Accessed 25 Nov. 2023.
-Dell. “Dell EMC DSS 8440 Technical Specifications Guide.” Dell EMC DSS 8440 Technical Specifications Guide | Dell US, www.dell.com/support/manuals/en-us/dell-dss-8440/dss8440_ts_pub/notes-cautions-and-warnings?guid=guid-5b8de7b7-879f-45a4-88e0-732155904029&lang=en-us. Accessed 25 Nov. 2023.
-DGX-1. “Nvidia DGX-1: Essential Instrument of Ai Research.” NVIDIA, www.nvidia.com/en-gb/data-center/dgx-systems/dgx-1/. Accessed 25 Nov. 2023.
-Dixon, S. “Biggest Social Media Platforms 2023.” Statista, 14 Feb. 2023, https://www.statista.com/statistics/272014/global-social-networks-ranked-by-number-of-users/.
-East, Connor. “The Effects of Social Media on the American Gen-Z Population.” CCV, 28 Mar. 2023, pp. 1–11, https://doi.org/https://docs.google.com/document/d/1pjidhfW6Tn9owZK4tuzHn9i7QLNSd_sfDE0kBUrsYwE/edit?usp=sharing.
-EIA. “U.S. Energy Information Administration - EIA - Independent Statistics and Analysis.” Nuclear Power and the Environment - U.S. Energy Information Administration (EIA), www.eia.gov/energyexplained/nuclear/nuclear-power-and-the-environment.php. Accessed 2 Nov. 2023.
-Fernandes, Teresa, and Rui Pedroso. “The effect of self-checkout quality on customer satisfaction and repatronage in a retail context.” Springer-Verlag Berlin Heidelberg, Jan. 2016, https://doi.org/10.1007/s11628-016-0302-9.
-Haltigan, John D, et al. “Social Media as an Incubator...” Social Media as an Incubator of Personality and Behavioral Psychopathology: Symptom and Disorder Authenticity or Psychosomatic Social Contagion?, no. Record 24, 12 Dec. 2022, https://doi.org/https://www-sciencedirect-com.hartness.idm.oclc.org/science/article/pii/S0010440X22000682.
-Hone, David. “From the Industrial Revolution to Climate Change: What Happened and Why?” 2041 Foundation, 22 Oct. 2020, 2041foundation.org/climate-change-what-happened-and-why/.
-“How Far Is Too Far? | the Age of A.I.” YouTube, YouTube, 18 Dec. 2019, [www.youtube.com/watch?v=UwsrzCVZAb8&list=PLjq6DwYksrzz_fsWIpPcf6V7p2RNAneKc&index=1](http://www.youtube.com/watch?v=UwsrzCVZAb8&list=PLjq6DwYksrzz_fsWIpPcf6V7p2RNAneKc&index=1).
-“Intel® Xeon® Scalable Processors.” Intel, www.intel.com/content/www/us/en/products/details/processors/xeon/scalable.html. Accessed 25 Nov. 2023.
-International Women’s Day. “Gender and AI: Addressing Bias in Artificial Intelligence.” International Women’s Day, www.internationalwomensday.com/Missions/14458/Gender-and-AI-Addressing-bias-in-artificial-intelligence. Accessed 2 Nov. 2023.
-Jason. “AI Energy Consumption Statistics.” Vault Energy, 2 Aug. 2023, www.vaultelectricity.com/ai-energy-consumption-statistics/.
-Lin, Ying. “Instagram Age Demographics [Updated Mar 2023].” Oberlo, Oberlo, https://www.oberlo.com/statistics/instagram-age-demographics.
-Ludvigsen, Kasper. “The Carbon Footprint of GPT-4.” Medium, Towards Data Science, 18 July 2023, towardsdatascience.com/the-carbon-footprint-of-gpt-4-d6c676eb21ae.
-Marko, Kurt. “Infrastructure for Machine Learning, AI Requirements, Examples: TechTarget.” Data Center, TechTarget, 20 Oct. 2020, www.techtarget.com/searchdatacenter/feature/Infrastructure-for-machine-learning-AI-requirements-examples.
-Mehan, Julie E. “Artificial intelligence : ethical, social, and security impacts for the present and the future.” VSCS Libraries Catalog, 2022, pp. 1–340, https://doi.org/https://research.ebsco.com/c/jt3u4x/details/m325ku6woz?limiters=%2C&q=artificial%20intelligence.
+***
 
+**~~~~~~~~~~~~~~~~~~~~~~~~~~ Work Cited ~~~~~~~~~~~~~~~~~~~~~~~~~~**
+* Absuelidze, G, and L Mamladze. “The impact of artificial intelligence on employment before and during pandemic: A comparative analysis.” Journal of Physics: Conference Series , https://doi.org/10.1088/1742-6596/1840/1/012040.  
 
+* Buolamwini, Joy. “How I’m Fighting Bias in Algorithms.” Joy Buolamwini: How I’m Fighting Bias in Algorithms | TED Talk, TED, www.ted.com/talks/joy_buolamwini_how_i_m_fighting_bias_in_algorithms/transcript. Accessed 2 Nov. 2023.  
 
-NIH. “The Teen Brain: 7 Things to Know.” National Institute of Mental Health, U.S. Department of Health and Human Services, https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know
-Nvidia. “NVIDIA A100  TENSOR CORE GPU.” Nvidia, https://doi.org/a100-80gb-datasheet-update-nvidia-us-1521051-r2-web.pdf.
-Nvidia. “Nvidia Tesla V100, The First Tensor Core GPU.” NVIDIA , www.nvidia.com/en-gb/data-center/tesla-v100/. Accessed 25 Nov. 2023.
-SuperMicro. “SuperServer 1029p-WTRT.” SYS-1029P-WTRT | 1U | SuperServers | Products | Super Micro Computer, Inc., www.supermicro.com/products/system/1U/1029/SYS-1029P-WTRT.cfm. Accessed 25 Nov. 2023.
-Stanovic, Monica. Internet and the Environment: A Catalyst to Consumerism and  Environmental Degradation , Fordham University, 16 June 2022, www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwinn5u2paWCAxXQjYkEHRE5C4oQFnoECBoQAQ&url=https%3A%2F%2Fresearch.library.fordham.edu%2Fcgi%2Fviewcontent.cgi%3Farticle%3D1137%26context%3Denviron_2015&usg=AOvVaw0oXbDDwM1OviUAGaxh3_gk&opi=89978449.
-Stiefel, Klaus; S. Coggan, Jay (2022). A Hard Energy Use Limit of Artificial Superintelligence. TechRxiv. Preprint. https://doi.org/10.36227/techrxiv.21588612.v2
-“U.S. Self-Checkout Systems Market Report, 2021-2028.” U.S. self-Checkout Systems Market Report, 2021-2028, Grand View Research, www.grandviewresearch.com/industry-analysis/us-self-checkout-systems-market-report. Accessed 30 Oct. 2023.
-Understanding Loneliness and Social Isolation, NIH, order.nia.nih.gov/sites/default/files/2021-01/understand-loneliness-and-social-isolation.pdf. Accessed 30 Oct. 2023.
+* Butlin, Patrick, and et all. “Consciousness in Artificial Intelligence: Insights from the Science of Consciousness.” arXiv.Org, 22 Aug. 2023, arxiv.org/abs/2308.08708.  
+
+* CISCO. CISCO UCS C4200 Series Rack..., www.cisco.com/c/dam/en/us/products/collateral/servers-unified-computing/ucs-c-series-rack-servers/c480m5-specsheet-ml-m5-server.pdf. Accessed 25 Nov. 2023.  
+
+* Dell. “Dell EMC DSS 8440 Technical Specifications Guide.” Dell EMC DSS 8440 Technical Specifications Guide | Dell US, www.dell.com/support/manuals/en-us/dell-dss-8440/dss8440_ts_pub/notes-cautions-and-warnings?guid=guid-5b8de7b7-879f-45a4-88e0-732155904029&lang=en-us. Accessed 25 Nov. 2023.  
+
+* DGX-1. “Nvidia DGX-1: Essential Instrument of Ai Research.” NVIDIA, www.nvidia.com/en-gb/data-center/dgx-systems/dgx-1/. Accessed 25 Nov. 2023.  
+
+* Dixon, S. “Biggest Social Media Platforms 2023.” Statista, 14 Feb. 2023, https://www.statista.com/statistics/272014/global-social-networks-ranked-by-number-of-users/.  
+
+* East, Connor. “The Effects of Social Media on the American Gen-Z Population.” CCV, 28 Mar. 2023, pp. 1–11, https://doi.org/https://docs.google.com/document/d/1pjidhfW6Tn9owZK4tuzHn9i7QLNSd_sfDE0kBUrsYwE/edit?usp=sharing.  
+
+* EIA. “U.S. Energy Information Administration - EIA - Independent Statistics and Analysis.” Nuclear Power and the Environment - U.S. Energy Information Administration (EIA), www.eia.gov/energyexplained/nuclear/nuclear-power-and-the-environment.php. Accessed 2 Nov. 2023.  
+
+* Fernandes, Teresa, and Rui Pedroso. “The effect of self-checkout quality on customer satisfaction and repatronage in a retail context.” Springer-Verlag Berlin Heidelberg, Jan. 2016, https://doi.org/10.1007/s11628-016-0302-9.  
+
+* Haltigan, John D, et al. “Social Media as an Incubator...” Social Media as an Incubator of Personality and Behavioral Psychopathology: Symptom and Disorder Authenticity or Psychosomatic Social Contagion?, no. Record 24, 12 Dec. 2022, https://doi.org/https://www-sciencedirect-com.hartness.idm.oclc.org/science/article/pii/S0010440X22000682.  
+
+* Hone, David. “From the Industrial Revolution to Climate Change: What Happened and Why?” 2041 Foundation, 22 Oct. 2020, 2041foundation.org/climate-change-what-happened-and-why/.  
+
+* “How Far Is Too Far? | the Age of A.I.” YouTube, YouTube, 18 Dec. 2019, [www.youtube.com/watch?v=UwsrzCVZAb8&list=PLjq6DwYksrzz_fsWIpPcf6V7p2RNAneKc&index=1](http://www.youtube.com/watch?v=UwsrzCVZAb8&list=PLjq6DwYksrzz_fsWIpPcf6V7p2RNAneKc&index=1).  
+
+* “Intel® Xeon® Scalable Processors.” Intel, www.intel.com/content/www/us/en/products/details/processors/xeon/scalable.html. Accessed 25 Nov. 2023.
+* International Women’s Day. “Gender and AI: Addressing Bias in Artificial Intelligence.” International Women’s Day, www.internationalwomensday.com/Missions/14458/Gender-and-AI-Addressing-bias-in-artificial-intelligence. Accessed 2 Nov. 2023.  
+
+* Jason. “AI Energy Consumption Statistics.” Vault Energy, 2 Aug. 2023, www.vaultelectricity.com/ai-energy-consumption-statistics/.  
+
+* Lin, Ying. “Instagram Age Demographics [Updated Mar 2023].” Oberlo, Oberlo, https://www.oberlo.com/statistics/instagram-age-demographics.  
+
+* Ludvigsen, Kasper. “The Carbon Footprint of GPT-4.” Medium, Towards Data Science, 18 July 2023, towardsdatascience.com/the-carbon-footprint-of-gpt-4-d6c676eb21ae.  
+
+* Marko, Kurt. “Infrastructure for Machine Learning, AI Requirements, Examples: TechTarget.” Data Center, TechTarget, 20 Oct. 2020, www.techtarget.com/searchdatacenter/feature/Infrastructure-for-machine-learning-AI-requirements-examples.  
+
+* Mehan, Julie E. “Artificial intelligence : ethical, social, and security impacts for the present and the future.” VSCS Libraries Catalog, 2022, pp. 1–340, https://doi.org/https://research.ebsco.com/c/jt3u4x/details/m325ku6woz?limiters=%2C&q=artificial%20intelligence.  
+
+* NIH. “The Teen Brain: 7 Things to Know.” National Institute of Mental Health, U.S. Department of Health and Human Services, https://www.nimh.nih.gov/health/publications/the-teen-brain-7-things-to-know
+* Nvidia. “NVIDIA A100  TENSOR CORE GPU.” Nvidia, https://doi.org/a100-80gb-datasheet-update-nvidia-us-1521051-r2-web.pdf.  
+
+* Nvidia. “Nvidia Tesla V100, The First Tensor Core GPU.” NVIDIA , www.nvidia.com/en-gb/data-center/tesla-v100/. Accessed 25 Nov. 2023.  
+
+* SuperMicro. “SuperServer 1029p-WTRT.” SYS-1029P-WTRT | 1U | SuperServers | Products | Super Micro Computer, Inc., www.supermicro.com/products/system/1U/1029/SYS-1029P-WTRT.cfm. Accessed 25 Nov. 2023.  
+
+* Stanovic, Monica. Internet and the Environment: A Catalyst to Consumerism and  Environmental Degradation , Fordham University, 16 June 2022, www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwinn5u2paWCAxXQjYkEHRE5C4oQFnoECBoQAQ&url=https%3A%2F%2Fresearch.library.fordham.edu%2Fcgi%2Fviewcontent.cgi%3Farticle%3D1137%26context%3Denviron_2015&usg=AOvVaw0oXbDDwM1OviUAGaxh3_gk&opi=89978449.  
+
+* Stiefel, Klaus; S. Coggan, Jay (2022). A Hard Energy Use Limit of Artificial Superintelligence. TechRxiv. Preprint. https://doi.org/10.36227/techrxiv.21588612.v2  
+
+* “U.S. Self-Checkout Systems Market Report, 2021-2028.” U.S. self-Checkout Systems Market Report, 2021-2028, Grand View Research, www.grandviewresearch.com/industry-analysis/us-self-checkout-systems-market-report. Accessed 30 Oct. 2023.  
+
+* Understanding Loneliness and Social Isolation, NIH, order.nia.nih.gov/sites/default/files/2021-01/understand-loneliness-and-social-isolation.pdf. Accessed 30 Oct. 2023.
