@@ -1,6 +1,6 @@
 -  The Community College of Vermont  -
 
-** # The Effects of Social Media on the American Gen-Z Population** 
+#**The Effects of Social Media on the American Gen-Z Population** 
 
 An Inquisitive look into the correlations between youth delirium and the rise of mental disorder in relation to Social Media. 
 
