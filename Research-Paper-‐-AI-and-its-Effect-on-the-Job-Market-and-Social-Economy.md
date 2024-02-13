@@ -1,14 +1,14 @@
-**# -  The Community College of Vermont  -  **
+** # -  The Community College of Vermont  -  **
 
 
-**## AI and its Effect on the Job Market and Social Economy**  
+** ## AI and its Effect on the Job Market and Social Economy**  
 
-_In a world where AI has the capacity to overtake all aspects of our life can we know reality from fiction?- Connor East_  
+_ In a world where AI has the capacity to overtake all aspects of our life can we know reality from fiction?- Connor East _  
 
 
-_Connor East 11/22/2023  _
+_ Connor East 11/22/2023  _
 
-_Seminar In Educational Inquiry - (V23FA HUM-2010-VO02)  _
+_ Seminar In Educational Inquiry - (V23FA HUM-2010-VO02)  _
 
 
 ***
@@ -145,7 +145,7 @@ AI is a powerful tool at our disposal. We have the ability to enlarge the job ma
 
 ***
 
-**~~~~~~~~~~~~~~~~~~~~~~~~~~ Work Cited ~~~~~~~~~~~~~~~~~~~~~~~~~~**
+** Work Cited **
 * Absuelidze, G, and L Mamladze. “The impact of artificial intelligence on employment before and during pandemic: A comparative analysis.” Journal of Physics: Conference Series , https://doi.org/10.1088/1742-6596/1840/1/012040.  
 
 * Buolamwini, Joy. “How I’m Fighting Bias in Algorithms.” Joy Buolamwini: How I’m Fighting Bias in Algorithms | TED Talk, TED, www.ted.com/talks/joy_buolamwini_how_i_m_fighting_bias_in_algorithms/transcript. Accessed 2 Nov. 2023.  
