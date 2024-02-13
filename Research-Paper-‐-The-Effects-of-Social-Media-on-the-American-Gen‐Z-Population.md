@@ -6,7 +6,7 @@ Connor East - 3/28/2023
 The Community College of Vermont
 Tech Writing & Research (ENG-2135-VO01)
 
-Introduction:\ 
+Introduction:\\
 What is this topic, and why did the Author Choose it?\
 Humans were never supposed to have access to a massive web of communication and information, which we now know as the Web and, or the Internet. Given the scope of the topic though it is improbable to discuss the entire concept, so let's talk about one of the most pervasive communication technologies, Social Media. I hope to show you the major negative impacts of Social Media on youth development and answer the question “What can be done to mitigate the impacts?” One somewhat surprising but relevant statistic is that 32,841,000 people were born between 1997 to 2004 In the U.S. meaning they have grown up with some level of social media access [(infoplease)](https://www.infoplease.com/us/population/live-births-and-birth-rates-year). Given that the internet is still a relatively new creation that means it has not gone through rigorous psychological trials; and yet we allow children access to social media and a sloth of information without understanding its effects on the developing brain. To begin, this paper let’s discuss the current day social media as a whole.
 Current Day Social Media and user statistics?
