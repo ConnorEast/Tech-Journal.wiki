@@ -1,0 +1,19 @@
+# **The Assessment for the week of 2/18/24 goes as follows:**
+
+Configure a firewall.
+Setup a domain controller.
+Configuring a DHCP server.
+Join a workstation to the domain and network via dhcp.
+Watch AD GPO Lab Due Date.
+
+Tips: 
+- Allow RFC 1918 on PFsense after config
+- SHCP and ADDS can be built in parallel
+	- In all cases, the netmask is 255.255.255.0
+	- 10.0.5.x/24 nmtui
+	- Systemctl restart service
+	- Firewall-cmd permanent and reload
+	- VSphere Network Adapters → “Cabling”
+	- Close all Windows IP configuration windows for changes to take effect
+	- Dns Records, Refresh the page
+	- Your existing VMs will be deleted the day before class.
