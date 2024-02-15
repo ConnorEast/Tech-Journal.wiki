@@ -1,10 +1,10 @@
 # **The Assessment for the week of 2/18/24 goes as follows:**
 
-Configure a firewall.
-Setup a domain controller.
-Configuring a DHCP server.
-Join a workstation to the domain and network via dhcp.
-Watch AD GPO Lab Due Date.
+> 1. Configure a firewall.
+> 2. Setup a domain controller.
+> 3. Configuring a DHCP server.
+> 4. Join a workstation to the domain and network via dhcp.
+> 5. Watch AD GPO Lab Due Date.
 
 Tips: 
 - Allow RFC 1918 on PFsense after config
