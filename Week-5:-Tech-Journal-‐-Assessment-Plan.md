@@ -16,4 +16,12 @@ Some of the Tips given for the test includes:
 > * VSphere Network Adapters → “Cabling”
 > * Close all Windows IP configuration windows for changes to take effect
 > * Dns Records, Refresh the page
-> * Your existing VMs will be deleted the day before class.
+> * Your existing VMs will be deleted the day before class.  
+  
+  
+**Current generalized Diagram**  
+
+![Capture](https://github.com/ConnorEast/Tech-Journal/assets/157134218/06ef54bd-4000-4037-8784-5edd14180350)  
+  
+**What is my plan?** 
+> I plan on condensing the neccessary previous documents I have made into a singular document so I have direct access to all of the information I need during the exam. Also apologies for my diagram I am not used to making Diagrams.
