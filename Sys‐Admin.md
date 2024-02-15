@@ -1,15 +1,15 @@
 # System Administration - Champlain College  
 
 ## **Main work...**  
-* [week 1]()  
+* [week 1](https://docs.google.com/document/d/1ETkFdWETXwDjD8rDgU-gR65VFyAF5isICNVWc1iNDlA/edit?usp=sharing)  
 
-* [week 2](https://github.com/ConnorEast/Tech-Journal/wiki/Week-2:-Tech-Journal)  
+* [week 2](https://docs.google.com/document/d/1sHTKa0_VKq52szn2-swvBAZI2whnN6972ZZMR2XN-6k/edit?usp=sharing)  
 
-* [week 3]()  
+* [week 3](https://docs.google.com/document/d/1cFVzvSw-tQZJLTOLpiUjcahmUnWlV2MArq3ZVLnOf1c/edit)  
 
-* [week 4]()  
+* [week 4](https://docs.google.com/document/d/1U1mDyG3mmYjfhyA2N3d921bTjkRH9LRVR1OFSDwyMJ0/edit)  
 
-* [week 5]()  
+* [week 5](https://docs.google.com/document/d/1Tz5altjxhMk5UZAm9wVZY3cW2XxTaKwEiylql9CeARk/edit)  
 
 * [week 6]()  
 
