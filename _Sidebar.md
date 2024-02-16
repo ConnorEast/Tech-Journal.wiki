@@ -1,6 +1,8 @@
 Links:  
   
 ## [Home](https://github.com/ConnorEast/Tech-Journal/wiki) 
+  
+### [ --> Research Papers](https://github.com/ConnorEast/Tech-Journal/wiki/Research-Papers)
 
 ### [CCV](https://github.com/ConnorEast/Tech-Journal/wiki/CCV)  
 
