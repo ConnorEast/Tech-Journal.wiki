@@ -14,3 +14,19 @@
 1. To set up the Wan IP address type 1: then go through the setup process ignoring dhcp as well as ipv6. The only major thing to update would be the IPV4 address which in my case will be 10.0.17.106/24
 2.To set up the LAN address select 2: then go through the setup process. Once you reach the IPV4 section select the number 10.0.5.2/24
 
+## Setting up the client.  
+- Reopen your vSphere client, select wk01 and Boot it up. Given it is going to be reset you will have to use the Champuser account and its respective password.
+- Next go to your system properties settings and change your Devices name. I will choose wks01-connor to keep it consistent with previous labs.
+- Next create a admin account by going to lusrmgr.msc and follow the next steps.
+1. Add a local users by right clicking on Users, select new local user and create an account called connor.adm-loc. Choose a password you can remember. and select password never expires. and select ok.
+2.Right click on connor.adm-local and go to properties. From their go to "Members Of" and add the account to WKS01-CONNOR\Administrators. Hit ok.
+3.Log out of your device and log back in under connor.adm-local  
+  
+Once you have logged into your admin account you should go to https://10.0.5.2. This page should be the pfsense login page. login to the page using the username being Admin, and the password being pfsense. 
+- On the general information page append the following information
+> Hostname : fw1-connor
+> Domain : connor.local
+> primary DNS server : 8.8.8.8
+- Continue through the next pages until you set your account password and then your firewall should generally be configured.  
+  
+Before moving onto the next step confirm internet accessibility by using the Ping command on your terminal.
