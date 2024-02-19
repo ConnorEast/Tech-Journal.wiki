@@ -44,6 +44,7 @@ Step one is to go to the ethernet adapter settings and edit the IPV4 information
 Once that has been complete hit "ok" Next your going to want to change the name of the device. Do this by following the steps before:  
 1. Go to System, System Properties, Click the "Change" button and that should bring up a box. Insert the name ad01-connor into the section asking for your computer name. Select Workgroup and confirm the box has the word WORKGROUP in it. then press ok.  
 2. Reboot your device.  
+  
 Once the device has been rebooted you should try pinging google.com to confirm your connection. If this has worked, then next you should open the Windows server manager.
 
 
