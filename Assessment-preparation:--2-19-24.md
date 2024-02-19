@@ -26,8 +26,10 @@ Next create a admin account by going to lusrmgr.msc and follow the next steps.
   
 Once you have logged into your admin account you should go to https://10.0.5.2. This page should be the pfsense login page. login to the page using the username being Admin, and the password being pfsense. 
 - On the general information page append the following information
-> Hostname : fw1-connor
-> Domain : connor.local
+> Hostname : fw1-connor  
+
+> Domain : connor.local  
+
 > primary DNS server : 8.8.8.8
 - Continue through the next pages until you set your account password and then your firewall should generally be configured.  
   
