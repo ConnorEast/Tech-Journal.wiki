@@ -47,7 +47,7 @@ Once that has been complete hit "ok" Next your going to want to change the name 
   
 Once the device has been rebooted you should try pinging google.com to confirm your connection. If this has worked, then next you should open the Windows server manager. 
 
-## Setting up ADDS through Server Manager:  
+## [Setting up ADDS through Server Manager:](https://docs.google.com/document/d/1sHTKa0_VKq52szn2-swvBAZI2whnN6972ZZMR2XN-6k/edit)
   
 In the top right-hand corner of the Windows Server manager, you should see "manage". Click manage and locate the "add roles and features" button. Once it has been located you should press it. This should lead you to the "Add Roles and Features Wizard". Inside the wizard you should click through until you locate Active Directory domain services under the Roles section. Click the radio box next to it and install it. Click next until you have gotten to the conformation page. Once on the confirmation page you should check the radio next to “Restart the destination server automatically if required” then press yes and install.  
   
@@ -68,4 +68,8 @@ Follow the following steps to setup a reverse address record:
   
 > Next go to the reverse lookup zones section of the DNS manager and choose 5.0.10. in the 5.0.10 folder create a new pointer for your AD and firewall.  
 
+## User creation :  
+   
+Go back to the server manager tab. Click on "AD DS", right click on "AD01-connor" and select "Active directory users and computers from the subsequent drop down menu. On the subsequent page that pops up locate the "Users" section and right click on "users", in the drop down menu you should be able to locate and click on "new user". In the new tab you can insult the information for an account. In this case the account I will be creating is
+>
 
