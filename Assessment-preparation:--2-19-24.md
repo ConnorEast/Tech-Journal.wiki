@@ -15,8 +15,10 @@ Next we are going to be setting up the interfaces IP address. To do this start b
 2.To set up the LAN address select 2: then go through the setup process. Once you reach the IPV4 section select the number 10.0.5.2/24
 
 ## Setting up the client.  
-Reopen your vSphere client, select wk01 and Boot it up. Given it is going to be reset you will have to use the Champuser account and its respective password.
-Next go to your system properties settings and change your Devices name. I will choose wks01-connor to keep it consistent with previous labs.
+Reopen your vSphere client, select wk01 and Boot it up. Given it is going to be reset you will have to use the Champuser account and its respective password.  
+
+Next go to your system properties settings and change your Devices name. I will choose wks01-connor to keep it consistent with previous labs.  
+
 Next create a admin account by going to lusrmgr.msc and follow the next steps.
 1. Add a local users by right clicking on Users, select new local user and create an account called connor.adm-loc. Choose a password you can remember. and select password never expires. and select ok.
 2.Right click on connor.adm-local and go to properties. From their go to "Members Of" and add the account to WKS01-CONNOR\Administrators. Hit ok.
