@@ -45,7 +45,25 @@ Once that has been complete hit "ok" Next your going to want to change the name 
 1. Go to System, System Properties, Click the "Change" button and that should bring up a box. Insert the name ad01-connor into the section asking for your computer name. Select Workgroup and confirm the box has the word WORKGROUP in it. then press ok.  
 2. Reboot your device.  
   
-Once the device has been rebooted you should try pinging google.com to confirm your connection. If this has worked, then next you should open the Windows server manager.
+Once the device has been rebooted you should try pinging google.com to confirm your connection. If this has worked, then next you should open the Windows server manager. 
 
+## Setting up ADDS through Server Manager:  
+  
+In the top right-hand corner of the Windows Server manager, you should see "manage". Click manage and locate the "add roles and features" button. Once it has been located you should press it. This should lead you to the "Add Roles and Features Wizard". Inside the wizard you should click through until you locate Active Directory domain services under the Roles section. Click the radio box next to it and install it. Click next until you have gotten to the conformation page. Once on the confirmation page you should check the radio next to “Restart the destination server automatically if required” then press yes and install.  
+  
+## Creating a Domain Forest  
+  
+In Windows server manager click on the flag located in the top right of the window. You should see an error asking to promote your server to a domain controller. Click said error/button. Now a new tab should have appeared called "deployment configuration" on this page click the radio box next to “add a new forest” and give it the root domain name of connor.local.  
+Now you should likely be asked to add a new password. Choose a password and continue to the installation page.   
+  
+## DNS Management and PTR Records.  
+   
+Follow the following steps to set up a PTR record:  
+> Open up your DNS manager. Right click on AD01-Connor and access properties. Now you can check your forwarders. Return to your DNS manager and right click on "connor.local". In the drop-down tab select "New Host (A, or AAA)".  
+> Where it asks for information type in the devices name and IP address section type in the device you wish to add. Before clicking new host check the radio box next to "Create associated pointer (PTR) record". Do this for both your windows firewall and windows device.  
+  
+Follow the following steps to setup a reverse address record:  
+> Go to the "Reverse lookup zones" and right click. Select "New Zones..." This should led you to the "new zone wizard" tab. On the new tab click next until you get to the reverse lookup zone name screen. On this page set the network ID to "10.0.5" and hit next.  
+> Next go to the reverse lookup zones section of the DNS manager and choose 5.0.10. in the 5.0.10 folder create a new pointer for your AD and firewall.  
 
 
