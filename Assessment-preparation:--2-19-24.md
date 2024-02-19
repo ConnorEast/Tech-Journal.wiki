@@ -60,10 +60,12 @@ Now you should likely be asked to add a new password. Choose a password and cont
    
 Follow the following steps to set up a PTR record:  
 > Open up your DNS manager. Right click on AD01-Connor and access properties. Now you can check your forwarders. Return to your DNS manager and right click on "connor.local". In the drop-down tab select "New Host (A, or AAA)".  
+  
 > Where it asks for information type in the devices name and IP address section type in the device you wish to add. Before clicking new host check the radio box next to "Create associated pointer (PTR) record". Do this for both your windows firewall and windows device.  
   
 Follow the following steps to setup a reverse address record:  
 > Go to the "Reverse lookup zones" and right click. Select "New Zones..." This should led you to the "new zone wizard" tab. On the new tab click next until you get to the reverse lookup zone name screen. On this page set the network ID to "10.0.5" and hit next.  
+  
 > Next go to the reverse lookup zones section of the DNS manager and choose 5.0.10. in the 5.0.10 folder create a new pointer for your AD and firewall.  
 
 
