@@ -81,5 +81,22 @@ Once all of the corresponding information has been inputted, select ok. Next go 
 Change your domain by going to system properties\computername then click the button labeled "To rename this computer or change its domain or workgroup, click Change.”. On the new tab where it says member of, type in your domain. For reference mine will be Connor. Now return to active directory "users and computers" under connor.local\Computers you should see your device "WKS01-Connor".  
 
 ## Testing AD.  
-Don't continue until you have attempted to ping connor.local, If it doesn't work recheck the steps prior to confirm you have completed all of the necessary steps. [See the linked document for images of the setup](https://docs.google.com/document/d/1sHTKa0_VKq52szn2-swvBAZI2whnN6972ZZMR2XN-6k/edit)
+Don't continue until you have attempted to ping connor.local, If it doesn't work recheck the steps prior to confirm you have completed all of the necessary steps. [See the linked document for images of the setup](https://docs.google.com/document/d/1sHTKa0_VKq52szn2-swvBAZI2whnN6972ZZMR2XN-6k/edit)  
+  
+## [Setting up DHCP](https://docs.google.com/document/d/1cFVzvSw-tQZJLTOLpiUjcahmUnWlV2MArq3ZVLnOf1c/edit)
+boot up the Cent0s Linux 7 Server labeled as dhcp01. You should be able to log in using the [root user account](https://champlain.instructure.com/courses/2216676/pages/sys-255-default-passwords). To do the basic setup follow the steps below.  
+> Use the "nmtui" command. This command should bring up the user friendly network manager.  
+> Go to "Edit a Connection" and hit enter  
+> On the edit connnections page you are going  to want to input the information neccessary for your server. You can navigate using the tab button.  
+![Capture](https://github.com/ConnorEast/Tech-Journal/assets/157134218/abf6178f-39ec-48cc-ae72-aea4429834e3)  
+> Once the proper information has been uploaded return to the start page and click "Set Hostname".  
+> In the field that apears type in dhcp01-(YOUR_FIRST_NAME). I will be using dhcp01-connor.
+> Hit ok and then hit exit.  
+Once you have returned to the terminal you are going to want to use the command "systemctl restart network", from there use the "exit" command and relog in. Once you have logged back in, confirm your IP has been set by using the "ifconfig" command. The IP can be located next to the word "inet". Just to make things simpler for myself I'm going to create a administrative user by using the following commands  
+> "useradd connor"  
+> "passwd connor"  
+> "usermod -aG wheel connor"  
+Now you should use the exit command and relog in as your user, in this case being connor. On the new account you should ping your domain and firewall. In my case that would be "connor.local" and my firewall at "fw01-connor.connor.local".  
+  
+Now that that has been completed you should add a pointer to 10.0.5.3/24 and then attempt to ping your dhcp server from your AD.
 
