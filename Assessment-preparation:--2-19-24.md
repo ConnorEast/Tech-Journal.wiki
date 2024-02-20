@@ -115,7 +115,7 @@ On your dhcp server do "sudo - i" to become the root user. Then do "sudo yum ins
 Once you have completed the text above, save the document and run the following command "systemctl restart dhcpd". Once dhcpd had restarted you should check its status by using the "systemctl status dhcpd" command. If it says "active" in green text then you are all set. Next we will use the "systemctl enable dhcpd" This will turn on dhcp automatically when our system is up.  
 Next we need to use the command "firewall-cmd -add-service=dhcp --permanent". Once that firewall rule has been run we will need to reload our firewall which we can do with the following command "firewall-cmd --reload".  
   
-#DHCP windows configuration  
+## DHCP windows configuration  
   
 On your windows server we are going to remove the static address placed on it. Do this by going to your Ethernet properties, and editing the IPv4 settings. Next choose the radio button next to "optain an IP address automatically", and "optain DNS server address automatically".   
 Next open your terminal and use the command "ipconfig /all" This will confirm if our DHCP connection is working. now return to your dhcp server and use the command "sudo cat /var/log/messages | grep wks01-connor". If you get information sent back to you then you have successfully attached your DHCP server to your system.
