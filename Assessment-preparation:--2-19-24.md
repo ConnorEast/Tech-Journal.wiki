@@ -70,6 +70,16 @@ Follow the following steps to setup a reverse address record:
 
 ## User creation :  
    
-Go back to the server manager tab. Click on "AD DS", right click on "AD01-connor" and select "Active directory users and computers from the subsequent drop down menu. On the subsequent page that pops up locate the "Users" section and right click on "users", in the drop down menu you should be able to locate and click on "new user". In the new tab you can insult the information for an account. In this case the account I will be creating is
->
+Go back to the server manager tab. Click on "AD DS", right click on "AD01-connor" and select "Active directory users and computers from the subsequent drop down menu. On the subsequent page that pops up locate the "Users" section and right click on "users", in the drop down menu you should be able to locate and click on "new user". In the new tab you can insert the information for an account. In this case the account I will be creating is
+> Firstname : Connor  
+> LastName : East  
+> FullName : Connor East  
+> User-Logon-Name : connor.east-adm  
+Once all of the corresponding information has been inputted, select ok. Next go to the accounts section and right click on the user you created. under the properties of your users where you will add your account to the administrators group.  
+  
+## Joining Windows to AD.  
+Change your domain by going to system properties\computername then click the button labeled "To rename this computer or change its domain or workgroup, click Change.”. On the new tab where it says member of, type in your domain. For reference mine will be Connor. Now return to active directory "users and computers" under connor.local\Computers you should see your device "WKS01-Connor".  
+
+## Testing AD.  
+Attempt to ping connor.local, If it doesn't work recheck the steps prior to confirm you have completed all of the neccessary steps.
 
