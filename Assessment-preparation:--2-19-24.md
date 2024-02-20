@@ -81,5 +81,5 @@ Once all of the corresponding information has been inputted, select ok. Next go 
 Change your domain by going to system properties\computername then click the button labeled "To rename this computer or change its domain or workgroup, click Change.”. On the new tab where it says member of, type in your domain. For reference mine will be Connor. Now return to active directory "users and computers" under connor.local\Computers you should see your device "WKS01-Connor".  
 
 ## Testing AD.  
-Attempt to ping connor.local, If it doesn't work recheck the steps prior to confirm you have completed all of the neccessary steps.
+Don't continue until you have attempted to ping connor.local, If it doesn't work recheck the steps prior to confirm you have completed all of the necessary steps. [See the linked document for images of the setup](https://docs.google.com/document/d/1sHTKa0_VKq52szn2-swvBAZI2whnN6972ZZMR2XN-6k/edit)
 
