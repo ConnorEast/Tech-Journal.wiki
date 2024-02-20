@@ -98,5 +98,25 @@ Once you have returned to the terminal you are going to want to use the command 
 > "usermod -aG wheel connor"  
 Now you should use the exit command and relog in as your user, in this case being connor. On the new account you should ping your domain and firewall. In my case that would be "connor.local" and my firewall at "fw01-connor.connor.local".  
   
-Now that that has been completed you should add a pointer to 10.0.5.3/24 and then attempt to ping your dhcp server from your AD.
+Now that that has been completed you should add a pointer to 10.0.5.3/24 and then attempt to ping your dhcp server from your AD.  
+  
+## [DHCP Server Configuration](https://docs.google.com/document/d/1U1mDyG3mmYjfhyA2N3d921bTjkRH9LRVR1OFSDwyMJ0/edit)  
+  
+On your dhcp server do "sudo - i" to become the root user. Then do "sudo yum install dhcp". Use the "clear" command and then use the "vi /etc/dhcp/dhcp.conf" command. In this window, type out the following information.  
+> subnet 10.0.5.0 netmask 255.255.255.0 {  
+> option routers 10.0.5.2;  
+> option subnet-mask 255.255.255.0;
+> option domain-name "connor.local";
+> option domain-name-servers 10.0.5.5;
+> range 10.0.5.100 10.0.5.150; 
+> default-lease-time 3600;    
+> max-lease-time 14400;}  
+  
+Once you have completed the text above, save the document and run the following command "systemctl restart dhcpd". Once dhcpd had restarted you should check its status by using the "systemctl status dhcpd" command. If it says "active" in green text then you are all set. Next we will use the "systemctl enable dhcpd" This will turn on dhcp automatically when our system is up.  
+Next we need to use the command "firewall-cmd -add-service=dhcp --permanent". Once that firewall rule has been run we will need to reload our firewall which we can do with the following command "firewall-cmd --reload".  
+  
+#DHCP windows configuration  
+  
+On your windows server we are going to remove the static address placed on it. Do this by going to your Ethernet properties, and editing the IPv4 settings. Next choose the radio button next to "optain an IP address automatically", and "optain DNS server address automatically".   
+Next open your terminal and use the command "ipconfig /all" This will confirm if our DHCP connection is working. now return to your dhcp server and use the command "sudo cat /var/log/messages | grep wks01-connor". If you get information sent back to you then you have successfully attached your DHCP server to your system.
 
