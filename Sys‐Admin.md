@@ -12,8 +12,7 @@
 * [week 5](https://docs.google.com/document/d/1Tz5altjxhMk5UZAm9wVZY3cW2XxTaKwEiylql9CeARk/edit)  
 
 * [week 6]()  
-  
-`[Assessment Preperation](https://github.com/ConnorEast/Tech-Journal/wiki/Assessment-preparation:--2-19-24)`  
+  > [Assessment Preperation](https://github.com/ConnorEast/Tech-Journal/wiki/Assessment-preparation:--2-19-24)  
 
 * [week 7]()  
 
