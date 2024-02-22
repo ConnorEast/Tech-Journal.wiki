@@ -1,7 +1,7 @@
-** # -  The Community College of Vermont  -  **
+ # -  The Community College of Vermont  -  
 
 
-** ## AI and its Effect on the Job Market and Social Economy**  
+ ## AI and its Effect on the Job Market and Social Economy 
 
 _ In a world where AI has the capacity to overtake all aspects of our life can we know reality from fiction?- Connor East _  
 
