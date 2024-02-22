@@ -1,10 +1,10 @@
-#**The Effects of Social Media on the American Gen-Z Population** 
+# **The Effects of Social Media on the American Gen-Z Population** 
 
-An Inquisitive look into the correlations between youth delirium and the rise of mental disorder in relation to Social Media. 
+_An Inquisitive look into the correlations between youth delirium and the rise of mental disorder in relation to Social Media._ 
 
-Connor East - 3/28/2023
-The Community College of Vermont
-Tech Writing & Research (ENG-2135-VO01)
+_Connor East - 3/28/2023_
+_The Community College of Vermont_
+_Tech Writing & Research (ENG-2135-VO01)_
 
 ***
 
