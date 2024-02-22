@@ -21,8 +21,8 @@ Next go to your system properties settings and change your Devices name. I will 
 
 Next create a admin account by going to lusrmgr.msc and follow the next steps.
 1. Add a local users by right clicking on Users, select new local user and create an account called connor.adm-loc. Choose a password you can remember. and select password never expires. and select ok.  
-2.Right click on connor.adm-local and go to properties. From their go to "Members Of" and add the account to WKS01-CONNOR\Administrators. Hit ok.  
-3.Log out of your device and log back in under connor.adm-local  
+2. Right click on connor.adm-local and go to properties. From their go to "Members Of" and add the account to WKS01-CONNOR\Administrators. Hit ok.  
+3. Log out of your device and log back in under connor.adm-local  
   
 Once you have logged into your admin account you should go to https://10.0.5.2. This page should be the pfsense login page. login to the page using the username being Admin, and the password being pfsense.  
 - On the general information page append the following information  
