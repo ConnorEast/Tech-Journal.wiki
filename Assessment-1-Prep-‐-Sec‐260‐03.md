@@ -17,9 +17,10 @@ On your main device go to the ip address specified in command 2. If the website 
   
 
 Insert the following information into the document  
-`<html> <head> <title> Assesment 1 - Connor </title> </head> <body> This is the test site for Assessment 1 in class 260. </body> </html>`  
+`<html> <head> <title> Connor's Sec260 Assessment 01</title> </head> <body> This is the test site for Assessment 1 in class 260. </body> </html>`  
 > ESC key _ (This will exit insert mode.) _  
 > :wq _ (This will Write and quit.) _  
   
 
-Now go back to your webpage and confirm it is working properly.
+Now go back to your webpage and confirm it is working properly.  
+From here go to [lab prep](https://champlain.instructure.com/courses/2224196/assignments/32299598?module_item_id=103539047) and [Cert Lab](https://champlain.instructure.com/courses/2224196/assignments/32299602?module_item_id=103539049)
