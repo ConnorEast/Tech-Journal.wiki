@@ -3,8 +3,10 @@
   
 > [Community College of Vermont](https://github.com/ConnorEast/Tech-Journal/wiki/CCV).  
 
-> > _ I attended CCV while going for my associates in Computer informatics as well as a cybersecurity certification. As of 2023, I have attained both. _ 
-> [Champlain College](https://github.com/ConnorEast/Tech-Journal/wiki/Champlain).  
+> > _ I attended CCV while going for my associates in Computer informatics as well as a cybersecurity certification. As of 2023, I have attained both. _   
+
+> [Champlain College](https://github.com/ConnorEast/Tech-Journal/wiki/Champlain).    
+
 > > _ I am currently attending Champlain and am attempting to obtain my bachelors in cybersecurity. _
   
   
