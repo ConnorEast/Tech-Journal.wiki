@@ -3,12 +3,12 @@
 
  ## AI and its Effect on the Job Market and Social Economy 
 
-_ In a world where AI has the capacity to overtake all aspects of our life can we know reality from fiction?- Connor East _  
+_In a world where AI has the capacity to overtake all aspects of our life can we know reality from fiction?- Connor East_  
 
 
-_ Connor East 11/22/2023  _
+_Connor East 11/22/2023_
 
-_ Seminar In Educational Inquiry - (V23FA HUM-2010-VO02)  _
+_Seminar In Educational Inquiry - (V23FA HUM-2010-VO02)_
 
 
 ***
