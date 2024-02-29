@@ -1,14 +1,14 @@
 # ** Section one — HeartBleed:**  
 To begin, what was heartbleed? Heartbleed was a bug that originated from a vulnerability located in OpenSSL’s cryptographic software library. This bug essentially allowed individuals to steal the keys used to access the secure ssl/tls encrypted data other individuals were sending over the network. Some of the data taken included Secret Keys, Names and passwords of users, and confidential communications information sent through the Web, Email or IM (Heartbleed.com). In total more than 500,000 secure web servers data was affected by this bug. One final thing to note is that heartbleed is the bug name however the software that allowed the bug to exist is known as “The Heartbeat Extension”  
 
-## _What was the purpose and function of “The Heartbeat Extension”?_
+### _What was the purpose and function of “The Heartbeat Extension”?_
 > The main purpose of the heartbeat extension was to keep alive secure communication links as to make it so that renegotiation didn’t have to occur each time the servers needed to communicate with one another. It did this by sending small packets intermittently (referred to as heartbeats) to ensure the connection had not been lost The main reason why this virus was as expansive as it was is because Heartbeat was enabled on OpenSSL by default. (Wikipedia)  
 
-## _What was the behavior of the heartbeat extension like? How was the vulnerability discovered?_  
+### _What was the behavior of the heartbeat extension like? How was the vulnerability discovered?_  
 
 > The heartbeat extension would send heartbeats to the other server in order to confirm the connection was working. The vulnerability was discovered by two separate groups. The first group, or more specifically Neel Mehta’s group, found it during a line-by-line audit of the OpenSSL code. He did this due to the fact other vulnerabilities had been discovered and as such other issues may be lurking within the system. The second group to find it was a Finnish cybersecurity firm known as Codenomicon. They found the bug while modifying a product they owned called Safeguard. Safeguard is a tool meant for penetration testing and as such when they tested their software on their server they realized just how much data could be taken. This led them to finding the vulnerability and publicizing it. (csoonline.com)  
 
-## _How could the vulnerability be exploited and what would the impact be?_  
+### _How could the vulnerability be exploited and what would the impact be?_  
 
 > The line of code that gave way for the heartbleed code vulnerability was “memcpy(bp, pl, payload)” This command essentially says Copy item at location “pl” to location “bp” where the length of the data is equal to the payload. Given that the amount of data at pl was never checked to be equal to the value of payload, it allowed for individuals to come in and access data they shouldn’t have been able to access. This means that if the hacker were to gain access to the packet sent they would then have access to parts of the memory that should have remained private. This includes but is not limited to PII ‘personal identification information’, Key information, and more  (Csoonline.com). In the end this was such a bad vulnerability that led to 17% of the world's secure web servers to be compromised.  
   
