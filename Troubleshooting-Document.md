@@ -1,0 +1,2 @@
+If your Windows device loses access to its routers, open up an administrative level cmd and use the commands "ipconfig release", "ipconfig renew"  
+If your Linux Device loses access to its routers, use “route add default gw 10.0.17.2 ens192”
