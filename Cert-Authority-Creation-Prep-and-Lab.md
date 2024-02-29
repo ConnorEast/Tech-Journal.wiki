@@ -1,5 +1,5 @@
 ## Section 1: Getting your Certificate Authority Prepped:  
-**_Step 1:_** Take down the IP address of your CA --> _IPADDR: 10.0.17.45 _ 
+**_Step 1:_** Take down the IP address of your CA --> _IPADDR: 10.0.17.45 _  
 **_Step 2:_** Confirm SSHD is working by running the _"sudo systemctl status sshd command"_  
 **_Step 3:_** Enable port 22 using the command _"sudo firewall-cmd --permanent --zone=public --add-port=22/tcp"_  
 ### Create the Authority.  
