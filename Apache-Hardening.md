@@ -26,10 +26,12 @@ Which gave me this error upon boot up.
 Why should we remove the trace? If the trace is allowed it comes with the potentiality that a Cross Site Tracing attack may occur allowing hackers to steal cookie information. To begin lets install Telnet. You can install telnet by using the "yum -y install telnet" command.  
 Testing telnet  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/7ec46693-459e-490c-8ce9-1b6aa73a347d)  
-Telnet command + Scripting
+Telnet command + Scripting  
+
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/ecf564a5-1c9b-416c-8bfc-391a2d266220)  
 
-To put an end to traces do the following:
+To put an end to traces do the following:  
+
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/c63047b6-d87d-4dbb-9099-9be9f107c5c6)
 
 
