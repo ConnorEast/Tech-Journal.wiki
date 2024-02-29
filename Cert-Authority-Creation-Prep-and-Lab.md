@@ -12,6 +12,7 @@ If this command doesn't work it may be because you do not have a private folder 
   
 ### CA Certificate Steps:  
 > “Openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem”  
+  
 This command uses the Openssl command to create a new/process certificates. The -new stands for new document. -x509 stands for the specified input needed to view documentation, it should be open for 365 days and should be saved to cacert.pem in connection with cakey.pem.  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/880cbc58-8707-437e-8b4e-11ba20bcd3ef)  
   
