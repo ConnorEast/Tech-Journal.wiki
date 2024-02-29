@@ -1,6 +1,8 @@
 ## Apache Hardening  
 To begin I went into the developer tools section of my apache site located at 10.0.17.15. I then clicked on the network tab in order to look for the Server type in my response header. Below is an image of said header  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/af13b608-a8f0-4675-8cdd-711a0a2500d3)  
+  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/af13b608-a8f0-4675-8cdd-711a0a2500d3)   
+  
 As can bee seen in the image above my server is running on "Apache/2.4.37(rocky) OpenSSL1.1.1k". It is important to note that by exposing this, you are putting your servers at risk by letting potential hackers know what versions of an attack they should try in order to access your system.  
 ## Removing Server Signatures.  
 On your Apache host you should go to your webservers configuration file and modify the httpd.conf file to house the following code.  
