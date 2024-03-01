@@ -59,5 +59,10 @@ Click Next until you can press create.
 On the "Server Manager > File and Storage Services > Shares" Page right click on "sales" and choose properties. From there, click the permissions box and the box labeled "Customize Permissions". On this page click on the Share button and remove "Allow | Everyone | Full control". Once the group has been removed click "Add". A new popup box should appear. First click "select a princible" and in the "enter the object name to select" box type in your sales-users group. Next hit ok. On the main page confirm the type is set to "Allow" and that they have full control over the permissions.  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f0135539-8eea-4197-9d62-ce5913062708)  
   
+  
+## **Deliverable 4: Alice and Bob**  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/5ff8d8c8-27c4-4829-9fa1-662b4090d1ac)
+
+  
 
 
