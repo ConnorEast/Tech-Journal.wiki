@@ -65,6 +65,7 @@ On the "Server Manager > File and Storage Services > Shares" Page right click on
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/38ee6d5d-a69b-4965-8b9e-49a7a88302f0)
 
 
-  
+## ** Deliverable 5**.
+https://github.com/ConnorEast/Tech-Journal/wiki/Tech-Journal,-Class-7 
 
 
