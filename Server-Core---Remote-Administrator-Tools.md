@@ -61,7 +61,9 @@ On the "Server Manager > File and Storage Services > Shares" Page right click on
   
   
 ## **Deliverable 4: Alice and Bob**  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/5ff8d8c8-27c4-4829-9fa1-662b4090d1ac)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/5ecc02fd-ec45-4bd7-bcf1-66243164c847)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/38ee6d5d-a69b-4965-8b9e-49a7a88302f0)
+
 
   
 
