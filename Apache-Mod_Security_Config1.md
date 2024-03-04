@@ -10,7 +10,7 @@ I then went to "/etc/httpd/conf.d/" and I edited the "mod_security.conf" file.
 
   
   
-Submissions:  
+## Submissions:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/6247f3a8-4aba-4de4-ab07-1cb23d30d86b)
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/8f28bef4-391c-4b47-a8b6-be240ba42e97)
 
