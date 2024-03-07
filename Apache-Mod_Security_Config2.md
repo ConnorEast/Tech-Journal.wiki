@@ -31,8 +31,9 @@ To do this I went to my Kali Linux server and opened the following address **_"1
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/1859ddbc-fb48-4f62-a581-5699511ccdb9)  
 When I run the command "telnet tttxxxmmmlamma.com GET / HTTP/1.1 Host:tttxxxmmmlamma.com" it sends me to the 403 forbidden page with all of its html and ccs styling. Image seen below.
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/81ed6bc7-608f-45cc-a2e9-32bf6e1753ae)  
-REQUEST-949-BLOCKING-EVALUATION.conf
-
+REQUEST-949-BLOCKING-EVALUATION.conf  
+  
+To not violate mod security you must write proper Telnet commands. This means that your device must not be attempting to go through directories  unnecessarily and it must use valid syntax.
 
 
 
