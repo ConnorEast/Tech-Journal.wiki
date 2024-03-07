@@ -18,8 +18,22 @@ To do this I went to my Kali Linux server and opened the following address "10.0
   
 <img width="299" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/1f817f12-a368-4ec0-bfc8-83832cd23912">
   
+  It was detected that this was a path transversal attack and was given a severity level of "Critical" as such it was denied with code 403. Error code 403 essentially states that access to X site is restricted and or blocked. The file blocking it being /etc/httpd/modsecurity.d/activated_rules/REQUEST-930-APPLICATION-ATTACk-LFI.conf
  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/2cea4fce-02a2-4c0b-a5b3-6cbbd84457c5)  
+  
+
+
 ## Telnet Errors:  
 <img width="445" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/b34ffc1a-027a-40c2-89cf-a4f5f9c0de66">
+  
+  The reason why we get a telnet error is due to the fact that the host header is a numerical address. This should be fixed by inserting the name of the site which in my case would be "tttxxxmmmlamma.com". I chose this name for my site because I was trying to figure out what site URL may not be in use as of the current moment. This however didn't help as the site is still being recognized by its IP address  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/1859ddbc-fb48-4f62-a581-5699511ccdb9)  
+When I run the command "telnet tttxxxmmmlamma.com GET / HTTP/1.1 Host:tttxxxmmmlamma.com" it sends me to the 403 forbidden page with all of its html and ccs styling. Image seen below.
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/81ed6bc7-608f-45cc-a2e9-32bf6e1753ae)  
+The main error I recieved was "match of "within %{tx.allowed_methods" against "Request Method" required" on line 44 of the "REQUEST-911-METHOD-ENFORCEMENT.conf"
+
+
+
 
 
