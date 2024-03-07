@@ -2,7 +2,7 @@
   
 First, I went onto my Kali Linux Device and sent a request for the following server **_"10.0.17.15/??<script>XXS_Attack</script>"_** this redirected me to the HTTP Server Test Page. Below is an image of the command **_"cat modsec_audit.log"_**
   
-<img width="1000" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/3ef171cc-5cb4-4405-a3f2-988b00227077">  
+<img width="100vw" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/3ef171cc-5cb4-4405-a3f2-988b00227077">  
   
 Firstly, the code was taken and tested against patterns, and it was rated with a paranoia level. A paranoia level is how on edge the system needs to be in order to properly protect the security of itself. For reference this server address gave a paranoia 1 warning and it saw the text as having a **_"severity: critical"_** level. Given the red flags, it was then terminated using code **403**. et-all.  
   
