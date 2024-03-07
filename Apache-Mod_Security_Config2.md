@@ -6,17 +6,17 @@ First, I went onto my Kali Linux Device and sent a request for the following ser
   
 Firstly, the code was taken and tested against patterns, and it was rated with a paranoia level. A paranoia level is how on edge the system needs to be in order to properly protect the security of itself. For reference this server address gave a paranoia 1 warning and it saw the text as having a **_"severity: critical"_** level. Given the red flags, it was then terminated using code **403**. et-all.  
   
-<img width="306" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/16455cda-9a22-4b15-9424-59906f18ec7a">
+<img width="100%" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/16455cda-9a22-4b15-9424-59906f18ec7a">
 
   
 ## **Simulating a Directory Traversal Attack:**  
   
 To do this I went to my Kali Linux server and opened the following address **_"10.0.17.15/?../../boot"_** This was supposed to move me up two directories allowing me to get to the boot folder/file.  
   
-<img width="440" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/f3ed22d6-15c1-4620-ad39-bb79d7807b55">  
+<img width="100%" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/f3ed22d6-15c1-4620-ad39-bb79d7807b55">  
   
   
-<img width="299" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/1f817f12-a368-4ec0-bfc8-83832cd23912">
+<img width="100%" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/1f817f12-a368-4ec0-bfc8-83832cd23912">
   
   It was detected that this was a path transversal attack and was given a severity level of "Critical" as such it was denied with code 403. Error code 403 essentially states that access to X site is restricted and or blocked. The file blocking it being /etc/httpd/modsecurity.d/activated_rules/REQUEST-930-APPLICATION-ATTACk-LFI.conf
  
