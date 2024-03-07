@@ -31,7 +31,7 @@ To do this I went to my Kali Linux server and opened the following address "10.0
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/1859ddbc-fb48-4f62-a581-5699511ccdb9)  
 When I run the command "telnet tttxxxmmmlamma.com GET / HTTP/1.1 Host:tttxxxmmmlamma.com" it sends me to the 403 forbidden page with all of its html and ccs styling. Image seen below.
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/81ed6bc7-608f-45cc-a2e9-32bf6e1753ae)  
-The main error I recieved was "match of "within %{tx.allowed_methods" against "Request Method" required" on line 44 of the "REQUEST-911-METHOD-ENFORCEMENT.conf"
+REQUEST-949-BLOCKING-EVALUATION.conf
 
 
 
