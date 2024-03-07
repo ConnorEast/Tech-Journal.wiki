@@ -1,0 +1,1 @@
+First I downloaded the EPEL package on my Rocky machine by using the _**"yum install epel-release"**_ command
