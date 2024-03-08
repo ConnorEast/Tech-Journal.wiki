@@ -2,7 +2,7 @@
   
 Once you have created a new Ubuntu server, you should have access to the “Network connections” page. Below is an image of the DHCP configured settings.  
 
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/5da74a4c-6352-4c86-8d68-7ffe8797022b)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/cd3e608b-b152-4e26-aa99-566cf8ea36f6)
   
 On said page go to the ethernet address specified for your device, in this case ens160, and press enter. In the new popup tab select Edit IPv4. On the “Edit ens160 IPv4 Configuration” page change the IPv4 method from DHCP to manual. This should bring up the following page.  
 
