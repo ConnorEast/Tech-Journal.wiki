@@ -12,5 +12,5 @@
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/4ab15224-3982-4af4-a136-ba3f0eec0d4e)
 
 
-
+Stuck at deliverable 4:
 
