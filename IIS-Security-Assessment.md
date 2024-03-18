@@ -13,7 +13,7 @@
 **2. Ensure 'directory browsing' is set to disabled**  
 > Directory browsing is essentially where any individual can gain access to the list of all of the sites held under a specific address. This allows for hackers to gain information about your server which allows for multiple different forms of attacks. To do this follow the [steps here](https://techexpert.tips/iis/iis-disable-directory-browsing/)  
   
-**3. Ensure TLS Cipher Suite Ordering is Configured **  
+**3. Ensure TLS Cipher Suite Ordering is Configured**  
 > Essentially this is just confirming that the server has been properly encrypted. To do this follow the [steps here](https://learn.microsoft.com/en-us/windows-server/security/tls/manage-tls)  
   
 **4. Issue and Install an SSL Certificate** 
