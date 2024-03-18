@@ -13,7 +13,7 @@ This folder is for the SEC-260 course WebSecurity run by David Ginter. Below you
 > [Class 9.1 IIS Install And Configuration](https://github.com/ConnorEast/Tech-Journal/wiki/Sys%E2%80%90260,-IIS-Install-and-Configuration)  
 > [Class 9.1 IIS Security Assignment](https://github.com/ConnorEast/Tech-Journal/wiki/IIS-Security-Assessment)  
 > [Class]()  
-> [Class]()  
+> [Class 9.2 Test 2 Prep](https://github.com/ConnorEast/Tech-Journal/wiki/Sec%E2%80%90260,-Study-Guide-2:)  
 > [Class]()  
 > [Class]()  
 > [Class]()  
