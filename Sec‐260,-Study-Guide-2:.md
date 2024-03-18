@@ -2,22 +2,19 @@
 ### Cryptology terms:  
 > - CIA + NR [Confidentiality, Integrity, Authentication, Non-repudiation]
 > - Digital Signature [The use of Digital Certificates and hashes to confirm transfer location.]
-> -
-> -  
+> - Ciphers [Makes documents unreadable]
+> - Keys [Variables that effect how a cipher is rotated]
   
 ### Symmetric Encryption:
-> -
-> -
-> -
-> -  
+> - A single key is used to encrypt/decrypt data. This makes it faster and easier than asymmetric encryption. 
+> - The number of potential key values is depended on the bits aloted. 8-bit = 256, 40-bit = 2^40.
 
 ### Asymmetric Encryption:  
-> -
-> -
-> -
-> -  
+> - Both systems have One key for encryption, One key for decryption. Its more secure then Symmetric but slower.
+> - Usually after assymetric encryption occurs a symetric key is sent over the network in order to reduce network issues.
   
 ### Hash Functions:
+> - Hash functions are a one-way conversion that creates a signature for a block of data.  
 > - Computes a fixed-bit-length string from a data block.
 > - MD5 hash functions creates 128-bit hash.
 > - SHA-1 hash creates a 160-bit hash.
@@ -25,15 +22,39 @@
 > - Confirms data has not been changed / located incorrectly.
 
   
-### Digital Certificates:
-> -
-> -
-> -
-> -  
+### Digital Certificates (ID cards):
+> - Contains, Subject name [Device name], Expiration Date, Certificate Issuer, Digital signature of issuer. Sometimes will have the public key.
+> - Most modern-day common certificates are version X.509
+> - Used to secure web servers for https trafic. 
+
 
 ### Certificate Revocation/OCSP
+> - Essentially a device uses OCSP to send a wellfair check to a certifies OCSP responder who responds with an answer as to if the certificate status is "good, revoked, or unknown".
+  
+### Digital Signatures  
+> - A confirmation to whether a message has or has not been tampered with.  
+> - Generated using asymmetric public-key technology.  
+  
+### Web Server Definition  
+> - 
+### Client-side vs. Server-Side Scripting
 > -
 > -
 > -
-> -  
+### Apache Modules
 
+### Apache Virtual Hosts
+
+### Web Hardening Topics:Confidentiality
+
+### Web Hardening Topics:Integrity
+
+### Web Hardening Topics: Availability
+
+### Web Application Firewall
+
+### Mod_Security Basics
+
+### Mod_Evasive
+
+### IIS Basics
