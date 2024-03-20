@@ -20,6 +20,12 @@ Class C conversion
 > Class C has the following Subnet number - 2, 4, 8, 16, 32, 64, 128, 256.  
 > Class C has the following Hosts per Sub - 256, 128 64, 32, 16, 8, 4, 2.  
   
+### How Does network segmentation work?  
+Network segmentation through subnetting is essentially the act of taking a network and setting limits based upon the devices IP. This allows for packets to remain localized between each subsection of the network and decreases network congestion while increasing security.
+
+### Switches & Routers in subnetting:  
+switches allow for network devices to communicate while mitigating network congestion. A router allows for external networks to communicate. The router would route external network traffic to the specified subnetworks IP address list.  
+  
 ### CIDR Notation  
 CIDR notation is essentially the addition of a "/X" after an IP address. The X is calculated by the number of ones in the subnet mask. If the subnet mask was 255.255.255.255 the /X would be 32. If the subnet mask was 255.224.0.0 The X would be 11. Below is a caluclation of an IP address into Binary.  
 > 198.10.5.0 == 11000000|00001010|000000101|00000000  
