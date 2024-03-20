@@ -24,7 +24,7 @@
   
 ### Digital Certificates (ID cards):
 > - Contains, Subject name [Device name], Expiration Date, Certificate Issuer, Digital signature of issuer. Sometimes will have the public key.
-> - Most modern-day common certificates are version X.509
+> - Most modern-day common certificates are version X.509.
 > - Used to secure web servers for https trafic. 
 
 
@@ -36,11 +36,10 @@
 > - Generated using asymmetric public-key technology.  
   
 ### Web Server Definition  
-> - 
+> - A system that stores, processes and sends websites to a user using HTTP/HTTPS. The system consists of a physical server, an operating system and software.
 ### Client-side vs. Server-Side Scripting
-> -
-> -
-> -
+> - **_Client-side scripting_** is scripting that is inserted directly into a website and or application. The main issue with client-side scripting is that hackers/individuals can manipulate the client-side code in order to force XYZ to happen. Client-side scripting puts less pressure on the serverside which is why it is used regardless of its safety.
+> - **_Server-Side scripting_** is scripting that occurs on the Server side. This decreases the amount of attack vectors hackers have access too. The main issue with Server Side Scripting is that it puts more pressure on the server.
 ### Apache Modules
 
 ### Apache Virtual Hosts
