@@ -14,6 +14,7 @@ Class B Conversion:
 > Class B has the following binary values - 128, 64, 32, 16, 8, 4, 2, 1, 128, 64, 32, 16, 8, 4, 2, 1.  
 > Class B has the following Subnet number - 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384, 32768, 65536.  
 > Class B has the following Hosts per Sub - 65636, 32768, 16384, 8192, 4096, 2048, 1024, 512, 256, 128, 64, 32, 16, 8, 4, 2.  
+  
 Class C conversion  
 > Class C has the following binary values - 128, 64, 32, 16, 8, 4, 2, 1.  
 > Class C has the following Subnet number - 2, 4, 8, 16, 32, 64, 128, 256.  
