@@ -30,7 +30,7 @@ switches allow for network devices to communicate while mitigating network conge
 CIDR notation is essentially the addition of a "/X" after an IP address. The X is calculated by the number of ones in the subnet mask. If the subnet mask was 255.255.255.255 the /X would be 32. If the subnet mask was 255.224.0.0 The X would be 11. Below is a caluclation of an IP address into Binary.  
 > 198.10.5.0 == 11000000|00001010|000000101|00000000  
   
-Let's say we wanted this address to be divided into 6 subnets. Given it is a C Address that means its base subnet would be 255.255.255.0 (/24). Given we want 6 subnets that must mean we will be taking 3 bits.  the first bit will have a value of 128, second 64, and third 32. This means the edited subnet would be 255.255.255.224. Below is said subnet in binary.  
+Let's say we wanted this address to be divided into 6 subnets. Given it is a C Address that means its base subnet would be 255.255.255.0 (/24). Given we want 6 subnets that must mean we will be taking 3 bits (3 bits will give us 8 subnets which covers the 6 subnets needed).  the first bit will have a value of 128, second 64, and third 32. This means the edited subnet would be 255.255.255.224. Below is said subnet in binary.  
 > 255.255.255.224 == 11111111.11111111.11111111.11100000  
   
 If we count the number of Bits set to 1 then the answer for our cider notation subnet would be /27. This is a lot simpler to read and calculate from instead of the basal subnet and is easier to look at and understand for non-tech Savey individuals.  
