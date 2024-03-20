@@ -27,7 +27,7 @@ Network segmentation through subnetting is essentially the act of taking a netwo
 switches allow for network devices to communicate while mitigating network congestion. Switches work by memorizing either the MAC or IP address of the system and then checking if packets were being sent to a IP/MAC address on their network. A router connects all of the subnets within the network in order to allow for communication between the different subnets, as well as external communications.  
   
 ### CIDR (Classless Inter-Domain Routing) Notation  
-CIDR notation is essentially the addition of a "/X" after an IP address. The X is calculated by the number of ones in the subnet mask. If the subnet mask was 255.255.255.255 the /X would be 32. If the subnet mask was 255.224.0.0 The X would be 11. Below is a caluclation of an IP address into Binary.  
+CIDR notation is essentially the addition of a "/X" after an IP address. The X is calculated by the number of ones in the subnet mask. If the subnet mask was 255.255.255.255 the /X would be 32. If the subnet mask was 255.224.0.0 The X would be 11. Below is a calculation of an IP address into Binary.  
 > 198.10.5.0 == 11000000|00001010|000000101|00000000  
   
 Let's say we wanted this address to be divided into 6 subnets. Given it is a C Address that means its base subnet would be 255.255.255.0 (/24). Given we want 6 subnets that must mean we will be taking 3 bits (3 bits will give us 8 subnets which covers the 6 subnets needed).  the first bit will have a value of 128, second 64, and third 32. This means the edited subnet would be 255.255.255.224. Below is said subnet in binary.  
@@ -35,7 +35,48 @@ Let's say we wanted this address to be divided into 6 subnets. Given it is a C A
   
 If we count the number of Bits set to 1 then the answer for our cider notation subnet would be /27. This is a lot simpler to read and calculate from instead of the basal subnet and is easier to look at and understand for non-tech Savey individuals.  
   
-_If you were to make a subnet for a large company, you would want a class A network (CIDR between 8/22). If you were working with a medium sized corporation, you would want a class b network (CIDR between 16/24). Small networks can use a type C network (CIDR between 25/30)_  
+_If you were to make a subnet for a large company, you would want a class A network with a CIDR mask set between \8 and \22. If you were working with a medium sized corporation, you would want a class B network with a CIDR mask between 16 and 24). Small networks can use a type C network with a CIDR mask between 25/30_  
   
 ### [Creating a VSwitch](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.networking.doc/GUID-D21B3241-0AC9-437C-80B1-0C8043CC1D7D.html#:~:text=In%20the%20vSphere%20Client%2C%20right-click%20a%20data%20center,select%20a%20distributed%20switch%20version%20and%20click%20Next.)
-
+  
+  
+  
+   
+  
+***  
+### Custom Subnet Masks document problems  
+**Problem 4:**  
+Requirements: Number of needed subnets (6), Number of needed Usable Hosts (30), Address 195.85.8.0  
+> Address Class: C  
+> Default Subnet: 255.255.255.0
+> Custom Subnet: 255.255.255.224
+> Total Subnet: 8
+> Total Hosts: 64
+> Usable Hosts: 62
+> Bits Borrowed:3  
+  
+Problem 4 logic: the address starts after 191 therefore it must be class C. The default subnet for Class C addresses is 255.255.255.0 Therefore we only have 8 bits to play with. The bits available are 128, 64, 32, 16, 8, 4, 2, and 1. one bit adds (2^#Bits) subnets. Therefore 2^3 = 8 subnets the host as a result would be 64  
+  
+**Problem 5:**
+Requirements: Number of needed subnets (6), Number of needed Usable Hosts (30), Address 210.100.56.0  
+> Address Class: C  
+> Default Subnet: 255.255.255.0
+> Custom Subnet: 255.255.255.224
+> Total Subnet: 8
+> Total Hosts: 64
+> Usable Hosts:62
+> Bits Borrowed: 3
+  
+Problem 5 logic: the address starts after 191 therefore it must be class C. The default subnet for Class C addresses is 255.255.255.0 Therefore we only have 8 bits to play with. The bits available are 128, 64, 32, 16, 8, 4, 2, and 1. one bit adds (2^#Bits) subnets. Therefore 2^3 = 8 subnets the host as a result would be 64.  
+  
+**Problem 6:** 
+Requirements: Number of needed subnets (126), Number of needed Usable Hosts (131070), Address 118.0.0.0  
+> Address Class: A  
+> Default Subnet: 255.0.0.0
+> Custom Subnet: 255.254.0.0
+> Total Subnet: 128
+> Total Hosts: 262144
+> Usable Hosts:262142
+> Bits Borrowed: 7
+  
+Problem 6 logic: The Address starts below 121 therefore it must be class A. The default subnet for Class A is 255.0.0.0 therefore we have a total of 24 bits to play with. This means we can have 4,194,304 hosts or subnets. if we choose this number the other would only have 8. However at 7 bits borrowed we have a total of 128 subnet and 262142 usable hosts which is enough to satisfy the requirements of this problem.
