@@ -35,5 +35,7 @@ Let's say we wanted this address to be divided into 6 subnets. Given it is a C A
   
 If we count the number of Bits set to 1 then the answer for our cider notation subnet would be /27. This is a lot simpler to read and calculate from instead of the basal subnet and is easier to look at and understand for non-tech Savey individuals.  
   
-_If you were to make a subnet for a large company, you would want a class A network (CIDR between 8/22). If you were working with a medium sized corporation, you would want a class b network (CIDR between 16/24). Small networks can use a type C network (CIDR between 25/30)_
+_If you were to make a subnet for a large company, you would want a class A network (CIDR between 8/22). If you were working with a medium sized corporation, you would want a class b network (CIDR between 16/24). Small networks can use a type C network (CIDR between 25/30)_  
+  
+### [Creating a VSwitch](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.networking.doc/GUID-D21B3241-0AC9-437C-80B1-0C8043CC1D7D.html#:~:text=In%20the%20vSphere%20Client%2C%20right-click%20a%20data%20center,select%20a%20distributed%20switch%20version%20and%20click%20Next.)
 
