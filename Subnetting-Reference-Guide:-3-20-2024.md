@@ -48,35 +48,35 @@ _If you were to make a subnet for a large company, you would want a class A netw
 **Problem 4:**  
 Requirements: Number of needed subnets (6), Number of needed Usable Hosts (30), Address 195.85.8.0  
 > Address Class: C  
-> Default Subnet: 255.255.255.0
-> Custom Subnet: 255.255.255.224
-> Total Subnet: 8
-> Total Hosts: 64
-> Usable Hosts: 62
-> Bits Borrowed:3  
+> Default Subnet: 255.255.255.0  
+> Custom Subnet: 255.255.255.224  
+> Total Subnet: 8  
+> Total Hosts: 64  
+> Usable Hosts: 62  
+> Bits Borrowed:3    
   
 Problem 4 logic: the address starts after 191 therefore it must be class C. The default subnet for Class C addresses is 255.255.255.0 Therefore we only have 8 bits to play with. The bits available are 128, 64, 32, 16, 8, 4, 2, and 1. one bit adds (2^#Bits) subnets. Therefore 2^3 = 8 subnets the host as a result would be 64  
   
 **Problem 5:**
 Requirements: Number of needed subnets (6), Number of needed Usable Hosts (30), Address 210.100.56.0  
 > Address Class: C  
-> Default Subnet: 255.255.255.0
-> Custom Subnet: 255.255.255.224
-> Total Subnet: 8
-> Total Hosts: 64
-> Usable Hosts:62
-> Bits Borrowed: 3
+> Default Subnet: 255.255.255.0  
+> Custom Subnet: 255.255.255.224  
+> Total Subnet: 8  
+> Total Hosts: 64  
+> Usable Hosts:62  
+> Bits Borrowed: 3  
   
 Problem 5 logic: the address starts after 191 therefore it must be class C. The default subnet for Class C addresses is 255.255.255.0 Therefore we only have 8 bits to play with. The bits available are 128, 64, 32, 16, 8, 4, 2, and 1. one bit adds (2^#Bits) subnets. Therefore 2^3 = 8 subnets the host as a result would be 64.  
   
 **Problem 6:** 
 Requirements: Number of needed subnets (126), Number of needed Usable Hosts (131070), Address 118.0.0.0  
-> Address Class: A  
-> Default Subnet: 255.0.0.0
-> Custom Subnet: 255.254.0.0
-> Total Subnet: 128
-> Total Hosts: 262144
-> Usable Hosts:262142
-> Bits Borrowed: 7
-  
+> Address Class: A   
+> Default Subnet: 255.0.0.0  
+> Custom Subnet: 255.254.0.0  
+> Total Subnet: 128  
+> Total Hosts: 262144  
+> Usable Hosts:262142  
+> Bits Borrowed: 7  
+    
 Problem 6 logic: The Address starts below 121 therefore it must be class A. The default subnet for Class A is 255.0.0.0 therefore we have a total of 24 bits to play with. This means we can have 4,194,304 hosts or subnets. if we choose this number the other would only have 8. However at 7 bits borrowed we have a total of 128 subnet and 262142 usable hosts which is enough to satisfy the requirements of this problem.
