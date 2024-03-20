@@ -24,13 +24,16 @@ Class C conversion
 Network segmentation through subnetting is essentially the act of taking a network and setting limits based upon the devices IP. This allows for packets to remain localized between each subsection of the network and decreases network congestion while increasing security.
 
 ### Switches & Routers in subnetting:  
-switches allow for network devices to communicate while mitigating network congestion. A router allows for external networks to communicate. The router would route external network traffic to the specified subnetworks IP address list.  
+switches allow for network devices to communicate while mitigating network congestion. Switches work by memorizing either the MAC or IP address of the system and then checking if packets were being sent to a IP/MAC address on their network. A router connects all of the subnets within the network in order to allow for communication between the different subnets, as well as external communications.  
   
-### CIDR Notation  
+### CIDR (Classless Inter-Domain Routing) Notation  
 CIDR notation is essentially the addition of a "/X" after an IP address. The X is calculated by the number of ones in the subnet mask. If the subnet mask was 255.255.255.255 the /X would be 32. If the subnet mask was 255.224.0.0 The X would be 11. Below is a caluclation of an IP address into Binary.  
 > 198.10.5.0 == 11000000|00001010|000000101|00000000  
   
 Let's say we wanted this address to be divided into 6 subnets. Given it is a C Address that means its base subnet would be 255.255.255.0 (/24). Given we want 6 subnets that must mean we will be taking 3 bits.  the first bit will have a value of 128, second 64, and third 32. This means the edited subnet would be 255.255.255.224. Below is said subnet in binary.  
 > 255.255.255.224 == 11111111.11111111.11111111.11100000  
   
-If we count the number of Bits set to 1 then the answer for our cider notation subnet would be /27. This is a lot simpler to read and calculate from instead of the basal subnet and is easier to look at and understand for non-tech Savey individuals.
+If we count the number of Bits set to 1 then the answer for our cider notation subnet would be /27. This is a lot simpler to read and calculate from instead of the basal subnet and is easier to look at and understand for non-tech Savey individuals.  
+  
+_If you were to make a subnet for a large company, you would want a class A network (CIDR between 8/22). If you were working with a medium sized corporation, you would want a class b network (CIDR between 16/24). Small networks can use a type C network (CIDR between 25/30)_
+
