@@ -29,7 +29,7 @@
 
 
 ### Certificate Revocation/OCSP
-> - Essentially a device uses OCSP to send a wellfair check to a certifies OCSP responder who responds with an answer as to if the certificate status is "good, revoked, or unknown".
+> - Essentially a device uses OCSP to send a well fair check to a certifies OCSP responder who responds with an answer as to if the certificate status is "good, revoked, or unknown".
   
 ### Digital Signatures  
 > - A confirmation to whether a message has or has not been tampered with.  
@@ -40,12 +40,12 @@
 ### Client-side vs. Server-Side Scripting
 > - **_Client-side scripting_** is scripting that is inserted directly into a website and or application. The main issue with client-side scripting is that hackers/individuals can manipulate the client-side code in order to force XYZ to happen. Client-side scripting puts less pressure on the serverside which is why it is used regardless of its safety.
 > - **_Server-Side scripting_** is scripting that occurs on the Server side. This decreases the amount of attack vectors hackers have access too. The main issue with Server Side Scripting is that it puts more pressure on the server.
-### Apache Modules
-
-### Apache Virtual Hosts
-
-### Web Hardening Topics:Confidentiality
-
+### Apache Modules  
+> - **_Apache Modules_** are services created for the Apache web server that is dynamically linked in order to change how a website functions (its nature). To view all enabled modules, you will use the " **_apache2ctl -M_** " command.  
+### Apache Virtual Hosts  
+> - *_Apache Virtual Hosting_* is where multiple servers can be hosted under a single Apache Web Server. To learn more about this go to week 7 Apache Virtual Host Class Activity.  
+### Web Hardening Topics: [Confidentiality](https://github.com/ConnorEast/Tech-Journal/wiki/CIA-and-the-Apache-Benchmark)  
+- 
 ### Web Hardening Topics:Integrity
 
 ### Web Hardening Topics: Availability
