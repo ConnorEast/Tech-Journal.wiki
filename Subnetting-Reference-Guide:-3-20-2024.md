@@ -81,7 +81,7 @@ Requirements: Number of needed subnets (126), Number of needed Usable Hosts (131
     
 Problem 6 logic: The Address starts below 121 therefore it must be class A. The default subnet for Class A is 255.0.0.0 therefore we have a total of 24 bits to play with. This means we can have 4,194,304 hosts or subnets. if we choose this number the other would only have 8. However at 7 bits borrowed we have a total of 128 subnet and 262142 usable hosts which is enough to satisfy the requirements of this problem.  
   
-** Problem 7**  
+**Problem 7**  
 Requirements: Number of needed subnets (2000), Number of usable hosts (15), Address (178.100.0.0)  
 > Address Class: B  
 > Default Subnet: 255.255.0.0  
