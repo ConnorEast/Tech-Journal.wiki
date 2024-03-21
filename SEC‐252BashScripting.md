@@ -22,7 +22,7 @@ The second part of the script translates too "Using the string stored in $nslook
 In the following document I have added a search functionality so that if you type in the specified address of a server, its name appears. This works by using taking only the 8th value from my nslookup command and then comparing it to the number that appeared.
 Below is the script image
 <img width="100%" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/147f08ba-5ed7-4680-81a8-96e61054a189">
-<img width="360" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/50fa02b0-9f54-4a57-b754-f870ffeaa6d7">
+<img width="100%" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/50fa02b0-9f54-4a57-b754-f870ffeaa6d7">
 
 
 
