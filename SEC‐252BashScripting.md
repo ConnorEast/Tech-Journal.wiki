@@ -16,7 +16,15 @@
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/780fc31b-ae74-42d5-9412-17f3bedad4fe)  
 The first part of the Script above translates to "Lets create a variable known as nslookup1/2/3/4 where each is equal to the content of it respective command _'nslookup'_ for each server listed (FW, Web, AD, FS)" 1 being FW, 2 being web, 3 being AD, and 4 being fs.  
 The second part of the script translates too "Using the string stored in $nslookup1/2/3/4, print out the 8th variable and 6th variable." It is able to determine this based on whitespace. Below is how said code prints.  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/b84f1a26-124d-4691-8f9a-03d66dcd6674)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/b84f1a26-124d-4691-8f9a-03d66dcd6674)  
+  
+### Deliverable 5:  
+In the following document I have added a search functionality so that if you type in the specified address of a server, its name appears. This works by using taking only the 8th value from my nslookup command and then comparing it to the number that appeared.
+Below is the script image
+<img width="100%" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/147f08ba-5ed7-4680-81a8-96e61054a189">
+<img width="360" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/50fa02b0-9f54-4a57-b754-f870ffeaa6d7">
+
+
 
 
 
