@@ -1,7 +1,10 @@
 ## IIS Security Implementation-Class Lab  
 ### Enabling Logging  
-Description:  
-Screenshot:
+Description: Logging is essentially when your system puts together a list of all of the actions that occur on a device or on a service run by said system. This is typically saved in a readible file so actions done on a machine can easily be found. In the case of IIS this can be found under the %SystemDrive%\inetpub\logs\LogFiles directory. Its main use is to improve the security of your system due to the fact security minded individuals can confirm what should and should not be available on their systems.
+Screenshots:  
+<img width="100%" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/98fd0081-87f6-4dec-97f5-73c0c5a1b97f">  
+<img width="100%" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/55d755be-3a0d-43b6-9a7e-c42a44c74776">
+
   
 ### Disable Directory Browsing
 Description:  
