@@ -27,7 +27,7 @@ Step 6: use the command _**"sc queryex dhcp"**_ to confirm dhcp is running
 ## Deliverable 2:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/2106329c-4c7b-4bb5-b1d2-fcc4a67b31a5)  
 ## Deliverable 3:  
-https://github.com/ConnorEast/Tech-Journal/wiki/DHCP-is-down./_edit
+https://github.com/ConnorEast/Tech-Journal/wiki/DHCP-is-down/_edit
 
 
 
