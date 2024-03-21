@@ -7,12 +7,16 @@ Screenshots:
 
   
 ### Disable Directory Browsing
-Description:  
+Description: Directory browsing, shows all of the directories present for a server. This is bad because any individual can gain access to the list of all of the sites held under a specific address. This allows for hackers to gain information about your server which allows for multiple different forms of attacks. In the end just confirm this has been set to off.   
 Screenshot:  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/198bffd4-1488-4f54-a87e-2fac8ed7b92b)
+
   
 ### TLS Cipher Suite Configuration
 Description:  
 Screenshot:  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/da1e1fd5-0538-4655-b838-0c133725a17b)
+
   
 ### Issue and Install an SSL certificate
 Description:  
