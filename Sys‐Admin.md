@@ -17,15 +17,17 @@
 * [week 7]()  
   > [Lab Server Core & Remote Admin](https://github.com/ConnorEast/Tech-Journal/wiki/Server-Core---Remote-Administrator-Tools)   
 
-* [week 8]()  
+* week 8  
+  > [Apache Lab](https://github.com/ConnorEast/Tech-Journal/wiki/SYS%E2%80%90255%E2%80%90Apache%E2%80%90Lab)
+  > [Apache Logging](https://docs.google.com/document/d/11NSnUknyLX21EoQw2D8k7nNAYxINX2zgr1ixTQCBA1g/edit)
+  > [DHCP is Down](https://github.com/ConnorEast/Tech-Journal/wiki/DHCP-is-down)
+* week 9  
+  > [Bash Scripting](https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90252BashScripting)
+* week 10
+  > [Powershell Scripting](https://github.com/ConnorEast/Tech-Journal/wiki/Sys%E2%80%90255-Powershell-Scripting)
+* week 11  
 
-* [week 9]()  
-
-* [week 10]()  
-
-* [week 11]()  
-
-* [week 12]()  
+* week 12  
 
 ## **Tech Journal work...**  
 * [week 3 Tech Journal](https://github.com/ConnorEast/Tech-Journal/wiki/Week-3-Tech-Jounal-1-26-2024)  
