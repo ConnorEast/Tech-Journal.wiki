@@ -15,6 +15,7 @@
   > [Assessment Preperation](https://github.com/ConnorEast/Tech-Journal/wiki/Assessment-preparation:--2-19-24)  
 
 * [week 7]()  
+  > [Lab Server Core & Remote Admin](https://github.com/ConnorEast/Tech-Journal/wiki/Server-Core---Remote-Administrator-Tools)   
 
 * [week 8]()  
 
