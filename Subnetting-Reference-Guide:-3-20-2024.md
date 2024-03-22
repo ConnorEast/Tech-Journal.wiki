@@ -98,10 +98,10 @@ Problem 7 Logic:
 The simplest way to calculate the HOST ID range is if you can find the following information.  
 1. Network ID  
 2. Subnet Mask  
-3. # of usable hosts  
+3. of usable hosts  
 4. Broadcast ID  
   
- Problem 1:  
+** Problem 1**:  
 Requirements: Address (195.223.50.0), Subnets (2)  
 > Address Class: Type A;  
 > Default Subnet: 255.255.255.0;  
@@ -120,7 +120,7 @@ What is the subnet broadcast address for the 1st subnet:
 What are the assignable addresses for the 1st network:
 - 195.223.50.1 ---> 195.223.50.126  
   
-Problem 2:  
+**Problem 2**:  
 > Requirements: Address (190.35.0.0), Subnets 750
 > Class: Type B  
 > Default Subnet: 255.255.0.0
@@ -142,10 +142,10 @@ Total assignable Ranges:
 190.35.0.0 ---> 190.35.255.255  
   
   
-Problem 3: Address (126.0.0.0), Usable hosts 6;  
+**Problem 3:** Address (126.0.0.0), Usable hosts 6;  
 > Class: A;  
 > Default Subnet mask: 255.0.0.0;  
-> Custom subnet mask:255.224.0.0 (CIDR /11);  
+> Custom subnet mask:255.255.255.248 (CIDR /29);  
 > Total number of subnets 8;  
 > Total number of host addresses:4194304;  
 > Number of usable hosts: 4194302;  
@@ -158,4 +158,13 @@ What is the fifth subnet range:
 What is the subnet broadcast address for the seventh subnet:
 - 126.223.255.255
 What are the assignable addresses for the tenth subnet:
-- Not applicable, I only made 8 subnets.
+- Not applicable, I only made 8 subnets.  
+  
+**Problem 4:** Address (192.70.10.0), Subnets (10)  
+> Address Class: C
+> Default subnet mask: 255.255.255.0
+> Custom subnet mask: 255.255.255.240
+> Total Number of subnets: 16;
+> Total number of hosts: 16;
+> Usable hosts: 14
+> Bits Borrowed: 4
