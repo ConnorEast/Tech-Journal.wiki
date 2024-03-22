@@ -167,14 +167,14 @@ What is the subnet broadcast address for the seventh subnet:
 What are the assignable addresses for the tenth subnet:  
 - 126.0.0.73 ---> 126.0.0.79    
   
-**Problem 4:** Address (192.70.10.0), Subnets (10)  
-> Address Class: C
-> Default subnet mask: 255.255.255.0
-> Custom subnet mask: 255.255.255.240
-> Total Number of subnets: 16;
-> Total number of hosts: 16;
-> Usable hosts: 14
-> Bits Borrowed: 4
+**Problem 4:** Address (192.70.10.0), Subnets (10)    
+> Address Class: C;  
+> Default subnet mask: 255.255.255.0;  
+> Custom subnet mask: 255.255.255.240;  
+> Total Number of subnets: 16;  
+> Total number of hosts: 16;  
+> Usable hosts: 14;  
+> Bits Borrowed: 4;  
  
 What is the 9th subnet range:  
 192.70.10.128 ---> 292.70.10.144  
@@ -209,5 +209,35 @@ What is the subnet broadcast address for the 2nd subnet:
 What are the assignable addresses for the 9th subnet:  
 - 10.16.0.1 ---> 10.17.255.254  
   
-**Problem 8**
+**Problem 8** Address (172.50.0.0) Subnets (5)  
+Address Class: B;  
+Default Subnet mask: 255.255.0.0;  
+Custom subnet mask: 255.255.224.0;  
+Total number of subnets: 8;  
+Total number of hosts: 16,384;  
+Total usable hosts: 16,382;
+Bits Borrowed: 3
+
+What is the 4th subnet range:  
+- 172.50.84.0 ---> 172,50.112.0  
+  
+What is the subnet number for the 5th subnet:  
+- 170.50.112.0  
+  
+What is the subnet broadcast address for the 6th subnet:  
+- 170.50.167.254  
+  
+What are the assignable addresses for the 3rd subnet:    
+- 172.50.56.1 ---> 172.50.83.254  
+  
+  
+### Practical subnetting Problems:  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/010d0a9d-a474-4e29-b561-61ddf54f97da)  
+   
+  
+  
+  
+  
+  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f21a478b-2d06-4085-bc34-bec6e33c896d)
 
