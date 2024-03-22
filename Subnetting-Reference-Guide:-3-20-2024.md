@@ -111,13 +111,13 @@ Requirements: Address (195.223.50.0), Subnets (2)
 > Usable Hosts: 126;
 > Bits Borrowed: 1;  
   
-What is the 2nd Subnets Range:
+What is the 2nd Subnets Range:  
 - 195.223.50.128 ---> 195.223.50.254  
-What is the Subnet number for the 2nd subnet:
+What is the Subnet number for the 2nd subnet:  
 - 195.223.50.128    
-What is the subnet broadcast address for the 1st subnet: 
+What is the subnet broadcast address for the 1st subnet:   
 - 195.223.50.127  
-What are the assignable addresses for the 1st network:
+What are the assignable addresses for the 1st network:  
 - 195.223.50.1 ---> 195.223.50.126  
   
 **Problem 2**:  
@@ -131,14 +131,14 @@ What are the assignable addresses for the 1st network:
 > Bits borrowed 10  
   
 What is the 15th subnet range:  
-- 190.35.7.1 ---> 190.35.7.126
-What is the subnet number for the 13th subnet:  
-- 190.35.6.1
+- 190.35.7.1 ---> 190.35.7.126  
+What is the subnet number for the 13th subnet:   
+- 190.35.6.1  
 What is the subnet broadcast address for the 10th subnet:  
-- 190.35.5.255
+- 190.35.5.255  
 What are the assignable addresses for the 6th subnet:  
-- 190.35.2.128 ---> 190,35.2.254
-Total assignable Ranges:  
+- 190.35.2.128 ---> 190,35.2.254  
+Total assignable Ranges:   
 190.35.0.0 ---> 190.35.255.255  
   
   
@@ -151,14 +151,14 @@ Total assignable Ranges:
 > Number of usable hosts: 6;  
 > Bits borrowed: 21;  
   
-What is the second subnet range:
-- 126.0.0.8 ---> 126.0.0.16
-What is the fifth subnet range:
-- 126.0.0.32 ---> 127.0.0.40
-What is the subnet broadcast address for the seventh subnet:
-- 126.0.0.56
-What are the assignable addresses for the tenth subnet:
-- 126.0.0.73 ---> 126.0.0.79  
+What is the second subnet range:  
+- 126.0.0.8 ---> 126.0.0.16  
+What is the fifth subnet range:  
+- 126.0.0.32 ---> 127.0.0.40  
+What is the subnet broadcast address for the seventh subnet:  
+- 126.0.0.56  
+What are the assignable addresses for the tenth subnet:  
+- 126.0.0.73 ---> 126.0.0.79    
   
 **Problem 4:** Address (192.70.10.0), Subnets (10)  
 > Address Class: C
