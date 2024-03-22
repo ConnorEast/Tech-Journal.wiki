@@ -102,13 +102,13 @@ The simplest way to calculate the HOST ID range is if you can find the following
 4. Broadcast ID  
   
 ** Problem 1**:  
-Requirements: Address (195.223.50.0), Subnets (2)  
-> Address Class: Type A;  
+Requirements: Address (195.223.50.0), Subnets (2)   
+> Address Class: Type A;   
 > Default Subnet: 255.255.255.0;  
-> Custom Subnet: 255.255.255.128 (CIDR /25);  
-> Total Subnets: 2; 
-> Total Hosts per-sub: 128;
-> Usable Hosts: 126;
+> Custom Subnet: 255.255.255.128 (CIDR /25);    
+> Total Subnets: 2;   
+> Total Hosts per-sub: 128;  
+> Usable Hosts: 126;  
 > Bits Borrowed: 1;  
   
 What is the 2nd Subnets Range:  
@@ -121,23 +121,27 @@ What are the assignable addresses for the 1st network:
 - 195.223.50.1 ---> 195.223.50.126  
   
 **Problem 2**:  
-> Requirements: Address (190.35.0.0), Subnets 750
-> Class: Type B  
-> Default Subnet: 255.255.0.0
-> Custom Subnet: 255.255.255.192 (CIDR /26)
-> Total subnets: 1024
-> Hosts: 128
-> Total hosts: 126
-> Bits borrowed 10  
+> Requirements: Address (190.35.0.0), Subnets 750  
+> Class: Type B   
+> Default Subnet: 255.255.0.0  
+> Custom Subnet: 255.255.255.192 (CIDR /26)  
+> Total subnets: 1024  
+> Hosts: 128  
+> Total hosts: 126  
+> Bits borrowed 10   
   
 What is the 15th subnet range:  
 - 190.35.7.1 ---> 190.35.7.126  
+  
 What is the subnet number for the 13th subnet:   
 - 190.35.6.1  
+  
 What is the subnet broadcast address for the 10th subnet:  
 - 190.35.5.255  
+  
 What are the assignable addresses for the 6th subnet:  
 - 190.35.2.128 ---> 190,35.2.254  
+  
 Total assignable Ranges:   
 190.35.0.0 ---> 190.35.255.255  
   
@@ -153,10 +157,13 @@ Total assignable Ranges:
   
 What is the second subnet range:  
 - 126.0.0.8 ---> 126.0.0.16  
+  
 What is the fifth subnet range:  
 - 126.0.0.32 ---> 127.0.0.40  
+  
 What is the subnet broadcast address for the seventh subnet:  
 - 126.0.0.56  
+  
 What are the assignable addresses for the tenth subnet:  
 - 126.0.0.73 ---> 126.0.0.79    
   
@@ -171,10 +178,13 @@ What are the assignable addresses for the tenth subnet:
  
 What is the 9th subnet range:  
 192.70.10.128 ---> 292.70.10.144  
+  
 What is the subnet number for the 4th subnet:  
 192.70.10.48  
+  
 What is the subnet broadcast address for the 12th subnet:  
 192.70.10.192  
+  
 What are the assignable addresses for the 10th subnet:  
 192.70.10.145 ---> 192.70.10.159   
   
@@ -189,10 +199,13 @@ Number of bits borrowed: 8;
   
 What is the 11th subnet range:  
 - 10.20.0.0 ---> 10.22.0.0  
+  
 What is the subnet number for the 6th subnet:  
 - 10.10.0.0  
+  
 What is the subnet broadcast address for the 2nd subnet:  
 - 10.4.255.255  
+  
 What are the assignable addresses for the 9th subnet:  
 - 10.16.0.1 ---> 10.17.255.254  
   
