@@ -147,6 +147,6 @@ Class: A
 Default Subnet mask: 255.0.0.0;
 Custom subnet mask:255.224.0.0 (CIDR /11);
 Total number of subnets 8;
-Total number of host addresses:
-Number of usable hosts:
+Total number of host addresses:4194304
+Number of usable hosts: 4194302
 Bits borrowed: 3;
