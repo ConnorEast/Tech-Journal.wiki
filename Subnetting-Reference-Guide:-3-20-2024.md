@@ -146,19 +146,19 @@ Total assignable Ranges:
 > Class: A;  
 > Default Subnet mask: 255.0.0.0;  
 > Custom subnet mask:255.255.255.248 (CIDR /29);  
-> Total number of subnets 8;  
-> Total number of host addresses:4194304;  
-> Number of usable hosts: 4194302;  
-> Bits borrowed: 3;  
+> Total number of subnets 2097152;  
+> Total number of host addresses:8;  
+> Number of usable hosts: 6;  
+> Bits borrowed: 21;  
   
 What is the second subnet range:
-- 126.28.0.0 --> 126.55.255.255
+- 126.0.0.8 ---> 126.0.0.16
 What is the fifth subnet range:
--126.140.0.0 --> 126.167.255.255
+- 126.0.0.32 ---> 127.0.0.40
 What is the subnet broadcast address for the seventh subnet:
-- 126.223.255.255
+- 126.0.0.56
 What are the assignable addresses for the tenth subnet:
-- Not applicable, I only made 8 subnets.  
+- 126.0.0.73 ---> 126.0.0.79  
   
 **Problem 4:** Address (192.70.10.0), Subnets (10)  
 > Address Class: C
@@ -168,3 +168,33 @@ What are the assignable addresses for the tenth subnet:
 > Total number of hosts: 16;
 > Usable hosts: 14
 > Bits Borrowed: 4
+ 
+What is the 9th subnet range:  
+192.70.10.128 ---> 292.70.10.144  
+What is the subnet number for the 4th subnet:  
+192.70.10.48  
+What is the subnet broadcast address for the 12th subnet:  
+192.70.10.192  
+What are the assignable addresses for the 10th subnet:  
+192.70.10.145 ---> 192.70.10.159   
+  
+**Problem 5**: Address (10.0.0.0), CIDR(/16)  
+Address Class: A;  
+Default subnet mask: 255.0.0.0;  
+Custom subnet mask: 255.255.0.0;  
+Total number of subnets: 128;  
+Total number of hosts: 262,144;  
+Total number of usable hosts: 262,142;  
+Number of bits borrowed: 8;  
+  
+What is the 11th subnet range:  
+- 10.20.0.0 ---> 10.22.0.0  
+What is the subnet number for the 6th subnet:  
+- 10.10.0.0  
+What is the subnet broadcast address for the 2nd subnet:  
+- 10.4.255.255  
+What are the assignable addresses for the 9th subnet:  
+- 10.16.0.1 ---> 10.17.255.254  
+  
+**Problem 8**
+
