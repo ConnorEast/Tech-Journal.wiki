@@ -91,4 +91,62 @@ Requirements: Number of needed subnets (2000), Number of usable hosts (15), Addr
 > Usable Hosts: 62  
   
 Problem 7 Logic:
- 
+   
+  
+  
+### Calculating the Host ID range  
+The simplest way to calculate the HOST ID range is if you can find the following information.  
+1. Network ID  
+2. Subnet Mask  
+3. # of usable hosts  
+4. Broadcast ID  
+  
+ Problem 1:  
+Requirements: Address (195.223.50.0), Subnets (2)  
+> Address Class: Type A;  
+> Default Subnet: 255.255.255.0;  
+> Custom Subnet: 255.255.255.128 (CIDR /25);  
+> Total Subnets: 2; 
+> Total Hosts per-sub: 128;
+> Usable Hosts: 126;
+> Bits Borrowed: 1;  
+  
+What is the 2nd Subnets Range:
+- 195.223.50.128 ---> 195.223.50.254  
+What is the Subnet number for the 2nd subnet:
+- 195.223.50.128    
+What is the subnet broadcast address for the 1st subnet: 
+- 195.223.50.127  
+What are the assignable addresses for the 1st network:
+- 195.223.50.1 ---> 195.223.50.126  
+  
+Problem 2:  
+> Requirements: Address (190.35.0.0), Subnets 750
+> Class: Type B  
+> Default Subnet: 255.255.0.0
+> Custom Subnet: 255.255.255.192 (CIDR /26)
+> Total subnets: 1024
+> Hosts: 128
+> Total hosts: 126
+> Bits borrowed 10  
+  
+What is the 15th subnet range:  
+- 190.35.7.1 ---> 190.35.7.126
+What is the subnet number for the 13th subnet:  
+- 190.35.6.1
+What is the subnet broadcast address for the 10th subnet:  
+- 190.35.5.255
+What are the assignable addresses for the 6th subnet:  
+- 190.35.2.128 ---> 190,35.2.254
+Total assignable Ranges:  
+190.35.0.0 ---> 190.35.255.255  
+  
+  
+Problem 3: Address (126.0.0.0), Usable hosts 6;
+Class: A
+Default Subnet mask: 255.0.0.0;
+Custom subnet mask:255.224.0.0 (CIDR /11);
+Total number of subnets 8;
+Total number of host addresses:
+Number of usable hosts:
+Bits borrowed: 3;
