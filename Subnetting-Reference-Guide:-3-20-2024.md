@@ -142,11 +142,20 @@ Total assignable Ranges:
 190.35.0.0 ---> 190.35.255.255  
   
   
-Problem 3: Address (126.0.0.0), Usable hosts 6;
-Class: A
-Default Subnet mask: 255.0.0.0;
-Custom subnet mask:255.224.0.0 (CIDR /11);
-Total number of subnets 8;
-Total number of host addresses:4194304
-Number of usable hosts: 4194302
-Bits borrowed: 3;
+Problem 3: Address (126.0.0.0), Usable hosts 6;  
+> Class: A;  
+> Default Subnet mask: 255.0.0.0;  
+> Custom subnet mask:255.224.0.0 (CIDR /11);  
+> Total number of subnets 8;  
+> Total number of host addresses:4194304;  
+> Number of usable hosts: 4194302;  
+> Bits borrowed: 3;  
+  
+What is the second subnet range:
+- 126.28.0.0 --> 126.55.255.255
+What is the fifth subnet range:
+-126.140.0.0 --> 126.167.255.255
+What is the subnet broadcast address for the seventh subnet:
+- 126.223.255.255
+What are the assignable addresses for the tenth subnet:
+- Not applicable, I only made 8 subnets.
