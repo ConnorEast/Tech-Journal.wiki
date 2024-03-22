@@ -233,7 +233,19 @@ What are the assignable addresses for the 3rd subnet:
   
 ### Practical subnetting Problems:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/010d0a9d-a474-4e29-b561-61ddf54f97da)  
-   
+Address class: B;    
+Default subnet: 255.255.0.0;  
+Custom subnet: 255.255.255.124 (CIDR: 27);  
+Maximum subnets: 6;  
+Maximum hosts: 231;  
+Bits borrowed: 9;  
+  
+Ip address range for Sales: 172.16.1.0 ---> 172.16.2.1;  
+Ip address range for Marketing: 172.16.2.2 ---> 172.16.3.3;  
+Ip address range for Administrative: 172.16.3.4 ---> 172.16.4.5;  
+Ip address range for Router A to Router B serial connection: 172.16.4.5 ---> 172.16.5.6;  
+
+
   
   
   
