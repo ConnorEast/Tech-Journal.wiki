@@ -44,16 +44,12 @@
 > - **_Apache Modules_** are services created for the Apache web server that is dynamically linked in order to change how a website functions (its nature). To view all enabled modules, you will use the " **_apache2ctl -M_** " command.  
 ### Apache Virtual Hosts  
 > - *_Apache Virtual Hosting_* is where multiple servers can be hosted under a single Apache Web Server. To learn more about this go to week 7 Apache Virtual Host Class Activity.  
-### Web Hardening Topics: [Confidentiality](https://github.com/ConnorEast/Tech-Journal/wiki/CIA-and-the-Apache-Benchmark)  
-- 
-### Web Hardening Topics:Integrity
-
-### Web Hardening Topics: Availability
-
+### Web Hardening Topics: [Confidentiality, Integrity, Availability](https://github.com/ConnorEast/Tech-Journal/wiki/CIA-and-the-Apache-Benchmark)  
+  
 ### Web Application Firewall
-
-### Mod_Security Basics
-
+> - A web application firewall (AWF) is a network, cloud, or host based firewall added on to improve system integrity. It allows for better packet management and decreases specific vectors of attacks such as malicious http requests  
+### [Mod_Security Basics](https://github.com/ConnorEast/Tech-Journal/wiki/Apache-Mod_Security_Config2)  
+  
 ### Mod_Evasive
-
-### IIS Basics
+> -  Mod evasive is stated by its name: It is a module developed to be evasive though that can evade an HTTP, DOS, DDOS attack, or a brute force attack. One possitive thing about mod evasive is that it is also designed as a detection tool and as such can be configured with things such as ipchains, firewalls, routers, etc for even more protection.   
+### [IIS Basics]https://github.com/ConnorEast/Tech-Journal/wiki/IIS-Security-Implementation%E2%80%90Class-Lab
