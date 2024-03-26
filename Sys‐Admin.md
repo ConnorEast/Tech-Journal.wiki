@@ -29,10 +29,10 @@
   > [Bash Scripting](https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90252BashScripting)
 * week 10
   > [Powershell Scripting](https://github.com/ConnorEast/Tech-Journal/wiki/Sys%E2%80%90255-Powershell-Scripting)
-* week 11  
-
-* week 12  
-
+* week 11    
+  >  
+* week 12    
+  >  
 ## **Tech Journal work...**  
 * [week 3 Tech Journal](https://github.com/ConnorEast/Tech-Journal/wiki/Week-3-Tech-Jounal-1-26-2024)  
 > Week 3's tech journal goes into 3 different commands and their general function.
