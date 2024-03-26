@@ -33,6 +33,18 @@
   >  
 * week 12    
   >  
+  
+  
+***
+* Final Project Documentation  
+> [Final Project Description Document](https://docs.google.com/document/d/1sxHZgbBzSnvyNh-h-MEXVDJl_yK1ObnzUZAVnvmydwY/edit)  
+> [Final Project](https://github.com/ConnorEast/Tech-Journal/wiki/Sys255-Final-Project) 
+
+
+
+
+***
+
 ## **Tech Journal work...**  
 * [week 3 Tech Journal](https://github.com/ConnorEast/Tech-Journal/wiki/Week-3-Tech-Jounal-1-26-2024)  
 > Week 3's tech journal goes into 3 different commands and their general function.
