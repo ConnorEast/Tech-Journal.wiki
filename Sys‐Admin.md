@@ -38,6 +38,7 @@
 ***
 * Final Project Documentation  
 > [Final Project Description Document](https://docs.google.com/document/d/1sxHZgbBzSnvyNh-h-MEXVDJl_yK1ObnzUZAVnvmydwY/edit)  
+  
 > [Final Project](https://github.com/ConnorEast/Tech-Journal/wiki/Sys255-Final-Project) 
 
 
