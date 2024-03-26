@@ -1,16 +1,20 @@
 # System Administration - Champlain College  
 
 ## **Main work...**  
-* [week 1](https://docs.google.com/document/d/1ETkFdWETXwDjD8rDgU-gR65VFyAF5isICNVWc1iNDlA/edit?usp=sharing)  
-
-* [week 2](https://docs.google.com/document/d/1sHTKa0_VKq52szn2-swvBAZI2whnN6972ZZMR2XN-6k/edit?usp=sharing)  
-
-* [week 3](https://docs.google.com/document/d/1cFVzvSw-tQZJLTOLpiUjcahmUnWlV2MArq3ZVLnOf1c/edit)  
-
-* [week 4](https://docs.google.com/document/d/1U1mDyG3mmYjfhyA2N3d921bTjkRH9LRVR1OFSDwyMJ0/edit)  
-
-* [week 5](https://docs.google.com/document/d/1Tz5altjxhMk5UZAm9wVZY3cW2XxTaKwEiylql9CeARk/edit)  
-
+* week 1  
+  > [Lab 01: Setting Up Firewall & Client](https://docs.google.com/document/d/1ETkFdWETXwDjD8rDgU-gR65VFyAF5isICNVWc1iNDlA/edit?usp=sharing)  
+  
+* week 2  
+  > [Lab 02: Setting Up ADDS Server](https://docs.google.com/document/d/1sHTKa0_VKq52szn2-swvBAZI2whnN6972ZZMR2XN-6k/edit?usp=sharing)  
+  
+* week 3  
+  > [Lab 03: Setting Up DHCP](https://docs.google.com/document/d/1cFVzvSw-tQZJLTOLpiUjcahmUnWlV2MArq3ZVLnOf1c/edit)  
+  
+* week 4  
+  > [Lab 4: Configuring DHCP](https://docs.google.com/document/d/1U1mDyG3mmYjfhyA2N3d921bTjkRH9LRVR1OFSDwyMJ0/edit)  
+  
+* week 5 
+  > [Lab 5: AD-DS+Group Policy lab](https://docs.google.com/document/d/1Tz5altjxhMk5UZAm9wVZY3cW2XxTaKwEiylql9CeARk/edit)  
 * week 6 
   > [Assessment Preperation](https://github.com/ConnorEast/Tech-Journal/wiki/Assessment-preparation:--2-19-24)  
 
