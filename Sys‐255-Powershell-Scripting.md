@@ -21,6 +21,15 @@ The image above shows looping code that takes items located in the WindowsApps f
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/6f2f228b-9a35-4a4d-8923-b3953ccc81a6)  
 
 ## Deliverable 6:
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/c8616f6a-380b-4ea1-92f8-e075773d5354)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/47ae7e7f-cf34-4da1-a085-368aadaa4bcf)  
+  
+## Deliverable 7:
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/8e0f9055-1686-490a-aecc-357b1792401f)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/22d33c8e-9f0f-49f8-b264-64247d7f851f)  
+  
+WorkStation command: On PS use the command"enable-psremoting" to allow individuals to remote into your server  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/b157dcb9-9d1b-4fe2-a492-ca78a3e2958c)
 
 
 
