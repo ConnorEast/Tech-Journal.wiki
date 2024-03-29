@@ -15,4 +15,6 @@ Go to Reverse lookup zones and refresh to confirm your blog has been added to th
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/06600207-6c30-45a5-ab04-821f4a707c2f)  
   
 ### linux blog device step 2:
-Use the command "yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python"
+Way #1 ---> Use the command if (rocky) --> "dnf install realmd oddjob oddjob-mkhomedir sssd adcli krb5-workstation"  
+Way #2 --->  use the command if (centOS)" yum install adcli sssd authconfig realmd krb5-workstation oddjob-mkhomedir"
+
