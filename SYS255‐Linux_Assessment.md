@@ -20,3 +20,4 @@ Go to Reverse lookup zones and refresh to confirm your blog has been added to th
 **Command 1:** --->  use the command if (centOS)" yum install sssd realmd oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python"  
 **Command 2:** ---> Use the command "realm join connor.local"
 
+https://github.com/joseph-thetford/Tech-Journal/wiki/Apache-Web-Server-and-Blog-Services-Setup
