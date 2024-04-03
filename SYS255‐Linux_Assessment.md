@@ -19,5 +19,24 @@ Go to Reverse lookup zones and refresh to confirm your blog has been added to th
 ### linux blog device step 2:  
 **Command 1:** --->  use the command if (centOS)" yum install sssd realmd oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python"  
 **Command 2:** ---> Use the command "realm join connor.local"
-
-https://github.com/joseph-thetford/Tech-Journal/wiki/Apache-Web-Server-and-Blog-Services-Setup
+  
+  
+  
+  
+  
+  
+  
+  
+### Setting up Apache:  
+- sudo yum install httpd  
+- sudo firewall-cmd --zone=public --permanent --add-port 80/tcp  
+- sudo firewall-cmd --zone=public --permanent --add-port 443/tcp  
+- systemctl start httpd  
+- systemctl enable httpd  
+- systemctl status httpd  
+- rm welcome.conf from /var/www/html/  
+- create index.html  
+### Secure SSH
+- vi /etc/ssh/sshd_config  
+- change PermitRootLogin parameter to "no"  
+- service sshd restart  
