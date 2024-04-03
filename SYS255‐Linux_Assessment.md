@@ -46,7 +46,7 @@ Go to Reverse lookup zones and refresh to confirm your blog has been added to th
 **Command 4:** ---> mysql_secure_installation  
 Once installation has completed, use the command "mysql".  
 
-
+https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7
 
 
 
