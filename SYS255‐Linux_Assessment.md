@@ -38,6 +38,24 @@ Go to Reverse lookup zones and refresh to confirm your blog has been added to th
   
 **Command 4:** ---> "systemctl start httpd" do the same with enable and status  
 **Command 5:** ---> create index.html  
+
+### Setting up MySql:  
+**Command 1:** ---> yum install mariadb-server   
+**Command 2:** ---> systemctl start mariadb  
+**Command 3:** ---> systemctl enable mariadb.service  
+**Command 4:** ---> mysql_secure_installation  
+Once installation has completed, use the command "mysql".  
+
+
+
+
+
+
+
+
+
+
+## Setting up SSH
 ### Secure SSH
 - vi /etc/ssh/sshd_config  
 - change PermitRootLogin parameter to "no"  
