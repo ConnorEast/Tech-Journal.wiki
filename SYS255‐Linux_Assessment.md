@@ -40,3 +40,4 @@ Go to Reverse lookup zones and refresh to confirm your blog has been added to th
 - vi /etc/ssh/sshd_config  
 - change PermitRootLogin parameter to "no"  
 - service sshd restart  
+https://github.com/joseph-thetford/Tech-Journal/wiki/Apache-Web-Server-and-Blog-Services-Setup
