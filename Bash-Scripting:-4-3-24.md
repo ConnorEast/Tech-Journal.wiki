@@ -1,5 +1,4 @@
-# Rocky Linux Bash:  
-### Coding a nmap scan of all Servers on my network:  
+## Coding a nmap scan of all Servers on my network:  
 **Line 1: --->** ip addr | grep "scope global" | cut -d " " -f 8 | cut -d "." -f 1,2,3 > octets.txt  
 **Line 2: --->** OCTETS=$(cat octets.txt)  
 **Line 3: --->** echo "" > $OCTETS.txt  
