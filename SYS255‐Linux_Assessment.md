@@ -1,4 +1,5 @@
-###Linux Machine Steps:  
+## General Setup:  
+### Linux Machine Steps:  
 Step 1: Confirm your device is on the LAN and then log into blog01.  
 **First Command:** "nmptui";   
   
@@ -26,18 +27,16 @@ Go to Reverse lookup zones and refresh to confirm your blog has been added to th
   
   
   
-  
+## installing lamp (Linux, Apache, MySQL, php)  
 ### Setting up Apache:  
-- sudo yum install httpd  
-- sudo firewall-cmd --zone=public --permanent --add-port 80/tcp  
-- sudo firewall-cmd --zone=public --permanent --add-port 443/tcp  
-- systemctl start httpd  
-- systemctl enable httpd  
-- systemctl status httpd  
-- rm welcome.conf from /var/www/html/  
-- create index.html  
+**Command 1:** ---> yum -y install httpd  
+> This installs Apache. If asked for a yes it will automatically confirm.  
+**Command 2:** ---> firewall-cmd --zone=public --permanent --add-port 80/tcp  
+**Command 3:** ---> firewall-cmd --zone=public --permanent --add-port 443/tcp   
+> Commands 2/3 allow for port 80 (http) and port 443(https) through the firewall. This will allow our server to show up.  
+**Command 4:** ---> "systemctl start httpd" do the same with enable and status  
+**Command 5:** ---> create index.html  
 ### Secure SSH
 - vi /etc/ssh/sshd_config  
 - change PermitRootLogin parameter to "no"  
 - service sshd restart  
-https://github.com/joseph-thetford/Tech-Journal/wiki/Apache-Web-Server-and-Blog-Services-Setup
