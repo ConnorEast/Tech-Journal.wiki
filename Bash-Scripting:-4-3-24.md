@@ -16,3 +16,7 @@
 **Line 4/5:** For each number between 1 and 254 save the variable to IP and do the following:  
 **Line 6:** ping the address of the $OCTETS.$IP variables and save the ones that returned bytes to the file called $OCTETS.txt  
 **Line 8:** Next create a nmap ping searching for all of the open ports for the IPS on your network   
+  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/73b154b0-2bc5-4397-96f1-7e6c58fdfda8)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/072cbabf-d986-49f6-abc4-46bee2dfbc39)
+
