@@ -20,5 +20,20 @@ AD Forest/Realm == CBK.local;
   
   
 ### [Setting Up Apache, MySql, and Virtual Hosting:](https://github.com/ConnorEast/Tech-Journal/wiki/Virtual-Hosting)
-
+### [Certificate Authority Creation](https://github.com/ConnorEast/Tech-Journal/wiki/Cert-Authority-Creation-Prep-and-Lab)  
+> For this sector go through the setup of a LCA1-CBK and LWS1-CBK with the IP and information located under Machine Stats. Then go through the proccess of creating a web certificate request using the correct corresponding IP addresses. Once you have complete that follow the steps below.  
+  
+On LWS1-CBK copy the files created in the previous section into the following locations:  
+> **Web Server certificate:** ---> /etc/pki/tls/certs  
+> **Web server private key:** ---> /etc/pki/tls/private  
+  
+Following that use the following commands to give apache full control over the certifications:
+> Command 1: ---> chown apache:apache /etc/pki/tls/certs/websrv.crt  
+> Command 2: ---> chown apache:apache /etc/pki/tls/private/websrv.key  
+  
+Next, Install mod-ssl for Apache using the command "yum -y install mod_ssl" and update the file /etc/httpd/conf.d/ssl.conf with the following content:
+> Find SSLCertificateFile and make sure the path and filename match your certificate file  
+> Find SSLCertificateKeyFile and make sure the path and filename match your key file  
+  
+Restart httpd and your Certificate should now be installed.
   
