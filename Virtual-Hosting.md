@@ -34,3 +34,5 @@ Step 1: Edit the file, with the information below, located at: Windows --->"C:\W
 > 10.0.5.6 connor.com  
 > 10.0.5.6 Benjamine.com  
 > 10.0.5.6 Kerry.com 
+  
+Step 2: Save the file, restart your machine, and attempt to use the URL.
