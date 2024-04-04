@@ -30,3 +30,7 @@ Step 3: Go to "/etc/httpd/conf.d" and create a file labeled "(Connor, Benjamine,
 Step 4: Restart httpd.  
   
 ## Setting up each server
+Step 1: Edit the file, with the information below, located at: Windows --->"C:\Windows\System32\Drivers\etc\Hosts" | Kali ---> "/etc/hosts"  
+> 10.0.5.6 connor.com  
+> 10.0.5.6 Benjamine.com  
+> 10.0.5.6 Kerry.com 
