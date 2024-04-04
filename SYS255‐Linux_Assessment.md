@@ -58,14 +58,22 @@ Once installation has completed, use the command "mysql -u root -p". This allows
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/c1fa78f3-3803-48a3-b8cc-aa91b0adf5f0)  
   
 ## Installing WordPress:
+**Command 1:** ---> yum install php-gd  
+**Command 2:** ---> systemctl restart httpd  
+**Command 3:** ---> wget http://wordpress.org/latest.tar.gz  
+**Command 4:** ---> tar xzvf latest.tar.gz  
+**Command 5:** ---> sudo rsync -avP ~/wordpress/ /var/www/html/  
+**Command 6:** ---> mkdir /var/www/html/wp-content/uploads  
+**Command 7:** ---> sudo chown -R apache:apache /var/www/html/*  
+  
+## Setting up Wordpress:
+**Command 1:** ---> cd /var/www/html  
+**Command 1:** ---> cp wp-config-sample.php wp-config.php  
+**Command 1:** ---> vi wp-config.php  
+> Change the DB_Name, DB_USER, and DB_Password to the db name and user you created when setting-up mysql.  
+
 **Command 1:** --->
 **Command 1:** --->
-
-
-
-
-
-
 
 
 
