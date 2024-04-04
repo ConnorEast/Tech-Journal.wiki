@@ -35,7 +35,8 @@ Go to Reverse lookup zones and refresh to confirm your blog has been added to th
 **Command 2:** ---> firewall-cmd --zone=public --permanent --add-port 80/tcp  
 **Command 3:** ---> firewall-cmd --zone=public --permanent --add-port 443/tcp   
 > Commands 2/3 allow for port 80 (http) and port 443(https) through the firewall. This will allow our server to show up.  
-  
+  ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/2517b351-19ab-4d42-8aa8-3b86afed9154)  
+
 **Command 4:** ---> "systemctl start httpd" do the same with enable and status  
 **Command 5:** ---> create index.html  
 
