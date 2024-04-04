@@ -33,6 +33,7 @@ Step 4: Restart httpd.
 Step 1: Edit the file located at:    
 - Windows --->"C:\Windows\System32\Drivers\etc\Hosts"   
 - Kali ---> "/etc/hosts"   
+  
 With the information below:  
 > 10.0.5.6 connor.com  
 > 10.0.5.6 Benjamine.com  
