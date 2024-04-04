@@ -71,6 +71,7 @@ Once installation has completed, use the command "mysql -u root -p". This allows
 **Command 1:** ---> cp wp-config-sample.php wp-config.php  
 **Command 1:** ---> vi wp-config.php  
 > Change the DB_Name, DB_USER, and DB_Password to the db name and user you created when setting-up mysql.  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/54e34ca3-8bf6-4633-b27d-ac33b3e5d1fa)
 
 **Command 1:** --->
 **Command 1:** --->
