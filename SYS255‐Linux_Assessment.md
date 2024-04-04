@@ -79,10 +79,14 @@ Once installation has completed, use the command "mysql -u root -p". This allows
 
 
 
+*** Deliverables:  
+** Deliverable 1:  
+> Provide a screenshot of a successful SSH session from a Windows system to blog01 showing Login as a named user (not root), your elevation to root, and attempts to ping google.com, ad and fw  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/0642ca23-0721-4dc0-93ae-feb3b05cbbc6)  
+  
+** Deliverable 2:  
+> Provide a screenshot of a successful SSH session from a Windows System to blog01 showing a nslookup for following addresses: 10.0.5.2, 10.0.5.6, and champlain.edu.  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/0ed5833d-35c6-4cdf-be04-ce434da0eeca)  
+  
+**
 
-
-## Setting up SSH
-### Secure SSH
-- vi /etc/ssh/sshd_config  
-- change PermitRootLogin parameter to "no"  
-- service sshd restart  
