@@ -39,15 +39,30 @@ Go to Reverse lookup zones and refresh to confirm your blog has been added to th
 
 **Command 4:** ---> "systemctl start httpd" do the same with enable and status  
 **Command 5:** ---> create index.html  
+**Command 6:** ---> firewall-cmd --reload  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/d293425d-7275-4129-a71a-20d4d9621eae)  
+
+###PHP Setup.  
+**Command 1:** ---> yum install -y php php-mysql  
+**Command 2:** ---> systemctl restart httpd  
 
 ### Setting up MySql:  
-**Command 1:** ---> yum install mariadb-server   
-**Command 2:** ---> systemctl start mariadb  
-**Command 3:** ---> systemctl enable mariadb.service  
+**Command 1:** ---> yum -y install mariadb-server    
+**Command 2:** ---> systemctl start mariadb   
+**Command 3:** ---> systemctl enable mariadb.service   
 **Command 4:** ---> mysql_secure_installation  
-Once installation has completed, use the command "mysql".  
+Once installation has completed, use the command "mysql -u root -p". This allows you to log into mysql as user root with the password you are about to type    
+**Command 5:** ---> "CREATE DATABASE example_database"  
+**Command 6:** ---> GRANT ALL ON exampe_database .* TO 'connor'@'localhost' IDENTIFIED BY 'helloworld' WITH GRANT OPTIONS  
+**Command 7:** ---> FLUSH PRIVILEGES  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/c1fa78f3-3803-48a3-b8cc-aa91b0adf5f0)  
+  
+## Installing WordPress:
+**Command 1:** --->
+**Command 1:** --->
 
-https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-centos-7
+
+
 
 
 
