@@ -12,10 +12,10 @@ Step 4: Go to http://10.0.5.6 on your WRK1 or AD01 server;
 Step 5: If the website opens without errors move to the next section:  
   
 ## Setting Up VirtualHosts on Linux;  
-**Major Note: Names will have to be more complex then simply our first names. This is because connor.com is already a taken address.**
-Step 1: Go to the directory "/var/www" and create a directory called "vhosts"
-Step 2: For each individual create a directory of "/var/www/vhosts/(Connor, Benjamine, Kerry).com/html" inside the directory create a "index.php" file.
-Step 3: Go to "/etc/httpd/conf.d" and create a file labeled "(Connor, Benjamine, Kerry).com.conf" add the following information to each.  
+**Major Note: Names will have to be more complex then simply our first names. This is because connor.com is already a taken address.**  
+Step 1: Go to the directory "/var/www" and create a directory called "vhosts"  
+Step 2: For each individual create a directory of "/var/www/vhosts/(Connor, Benjamine, Kerry).com/html" inside the directory create a "index.php" file.  
+Step 3: Go to "/etc/httpd/conf.d" and create a file labeled "(Connor, Benjamine, Kerry).com.conf" add the following information to each.    
 > <VirtualHost *:80>  
 > DocumentRoot "/var/www/vhosts/(Connor, Benjamine, Kerry).com/html"  
 > ServerName (Connor, Benjamine, Kerry).com  
