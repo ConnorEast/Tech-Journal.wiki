@@ -68,13 +68,14 @@ Once installation has completed, use the command "mysql -u root -p". This allows
   
 ## Setting up Wordpress:
 **Command 1:** ---> cd /var/www/html  
-**Command 1:** ---> cp wp-config-sample.php wp-config.php  
-**Command 1:** ---> vi wp-config.php  
+**Command 2:** ---> cp wp-config-sample.php wp-config.php  
+**Command 3:** ---> vi wp-config.php  
 > Change the DB_Name, DB_USER, and DB_Password to the db name and user you created when setting-up mysql.  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/54e34ca3-8bf6-4633-b27d-ac33b3e5d1fa)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/e1e3209b-f4e0-4147-8c34-236a23808465)
 
-**Command 1:** --->
-**Command 1:** --->
+**Command 4:** ---> system restart httpd
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/803105d8-24c7-4540-8f36-11100b61bd31)
+
 
 
 
