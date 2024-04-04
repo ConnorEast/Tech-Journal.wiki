@@ -12,5 +12,11 @@ AD Forest/Realm == CBK.local;
 * [AD01-CBK](https://github.com/ConnorEast/Tech-Journal/wiki/Assessment-preparation:--2-19-24#setting-up-adds-through-server-manager) ---> IP:10.0.5.4  ---> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2
 * LWS1-CBK ---> IP:10.0.5.6  ---> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2
 * LCA1-CBK ---> IP:10.0.5.8  ---> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2
-* WRK1-CBk ---> IP:10.0.5.10  --> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2
+* WRK1-CBk ---> IP:10.0.5.10  --> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2  
+  
+  
+  
+  
+### [Setting Up multiple Apache Servers (Virtual Hosting):](https://github.com/ConnorEast/Tech-Journal/wiki/Virtual-Hosting)
+
   
