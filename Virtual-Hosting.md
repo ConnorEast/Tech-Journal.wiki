@@ -1,4 +1,4 @@
-##Setting up Apache Web Server;  
+## Setting up Apache Web Server;  
 Step 1: Open your LWS1 Sever;  
 Step 2: Confirm your LWS1 Server has a IP using "ip addr" or "ifconfig";  
 Step 3: Install Apache Web Services and allow it through the firewall:  
