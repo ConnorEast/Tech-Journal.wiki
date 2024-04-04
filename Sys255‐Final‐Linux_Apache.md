@@ -21,7 +21,7 @@ AD Forest/Realm == CBK.local;
   
 ### [Setting Up Apache, MySql, and Virtual Hosting:](https://github.com/ConnorEast/Tech-Journal/wiki/Virtual-Hosting)
 ### [Certificate Authority Creation](https://github.com/ConnorEast/Tech-Journal/wiki/Cert-Authority-Creation-Prep-and-Lab)  
-> For this sector go through the setup of a LCA1-CBK and LWS1-CBK with the IP and information located under Machine Stats. Then go through the proccess of creating a web certificate request using the correct corresponding IP addresses. Once you have complete that follow the steps below.  
+For this sector go through the setup of a LCA1-CBK and LWS1-CBK with the IP and information located under Machine Stats. Then go through the proccess of creating a web certificate request using the correct corresponding IP addresses. Once you have complete that follow the steps below.  
   
 On LWS1-CBK copy the files created in the previous section into the following locations:  
 > **Web Server certificate:** ---> /etc/pki/tls/certs  
