@@ -30,7 +30,7 @@
 * week 10
   > [Powershell Scripting](https://github.com/ConnorEast/Tech-Journal/wiki/Sys%E2%80%90255-Powershell-Scripting)
 * week 11    
-  >  
+  >  [Linux Assessment ---> Blog Setup](https://github.com/ConnorEast/Tech-Journal/wiki/SYS255%E2%80%90Linux_Assessment)
 * week 12    
   >  
   
