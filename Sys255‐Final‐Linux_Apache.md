@@ -1,5 +1,5 @@
-#Sys-255 Final Project Stats:
-###Dictionary:  
+# Sys-255 Final Project Stats:
+### Dictionary:  
 > CBK == Connor, Benjamin, Kerry;  
 > FW01 == Firewall 1;  
 > AD01 == Active Directory 1;  
