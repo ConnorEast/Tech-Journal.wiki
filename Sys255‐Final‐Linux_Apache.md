@@ -5,7 +5,11 @@
 *  AD01 == Active Directory 1;  
 *  LWS1 == Linux Web Server 1;  
 *  LCA1 == Linux Certificate Authority 1;  
-*  WRK1 == Work Station 1;
+*  WRK1 == Work Station 1;  
+  
+### End Goal:  
+Each individual on the team will have a separate PHP based website with MySQL compatibility each located on the same apache network IP. These sites should be made available to all users by way of AD group rules. If we have time at the end a final goal to achieve would be the implementation of a script that processes the log data for all of the sites and states when each IP address visited the site and which site specifically was visited. The code for that will be available at the bottom of this document if applicable.  
+  
 ### Machine Stats.
 AD Forest/Realm == CBK.local;  
 * [FW01-CBK](https://github.com/ConnorEast/Tech-Journal/wiki/Assessment-preparation:--2-19-24#setting-up-the-firewall) ---> IP/LAN/EM1:10.0.5.2  ---> Subnet:255.255.255.0(/24)
