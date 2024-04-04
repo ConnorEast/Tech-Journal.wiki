@@ -12,4 +12,5 @@
 * LWS1-CBK ---> IP:10.0.5.6  
 * LCA1-CBK ---> IP:10.0.5.8  
 * WRK1-CBk ---> IP:10.0.5.10  
+  
 AD Forest/Realm == CBK.local;  
