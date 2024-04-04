@@ -8,9 +8,9 @@
 *  WRK1 == Work Station 1;
 ### Machine Stats.
 AD Forest/Realm == CBK.local;  
-* FW01-CBK ---> IP:10.0.5.2  
-* AD01-CBK ---> IP:10.0.5.4  
-* LWS1-CBK ---> IP:10.0.5.6  
-* LCA1-CBK ---> IP:10.0.5.8  
-* WRK1-CBk ---> IP:10.0.5.10  
+* FW01-CBK ---> IP/LAN/EM1:10.0.5.2  ---> Subnet:255.255.255.0(/24)
+* AD01-CBK ---> IP:10.0.5.4  ---> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2
+* LWS1-CBK ---> IP:10.0.5.6  ---> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2
+* LCA1-CBK ---> IP:10.0.5.8  ---> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2
+* WRK1-CBk ---> IP:10.0.5.10  --> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2
   
