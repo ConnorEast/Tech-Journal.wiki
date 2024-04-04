@@ -41,9 +41,9 @@ Next, Install mod-ssl for Apache using the command "yum -y install mod_ssl" and 
   
 Restart httpd and your Certificate should now be installed.  
   
-### Bash Script:
-> listofaccess=$("find /var/log/httpd -name “accesslog*")
-> for accesslistcontent in $listofaccess: do
-> 
+### Basic Bash Script:
+> listofaccess=$("find /var/log/httpd -name “accesslog*")  
+> for accesslistcontent in $listofaccess: do  
+> cat $accesslistcontent | awk '{print "IP address: " $1, " visited your site at " $4}'; done  
 
   
