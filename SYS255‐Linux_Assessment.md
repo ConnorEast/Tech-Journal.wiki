@@ -73,8 +73,8 @@ Once installation has completed, use the command "mysql -u root -p". This allows
 > Change the DB_Name, DB_USER, and DB_Password to the db name and user you created when setting-up mysql.  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/e1e3209b-f4e0-4147-8c34-236a23808465)
 
-**Command 4:** ---> system restart httpd
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/803105d8-24c7-4540-8f36-11100b61bd31)
+**Command 4:** ---> system restart httpd  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/a2faf5ce-3b00-4986-bf12-f622e56e95e5)
 
 
 
