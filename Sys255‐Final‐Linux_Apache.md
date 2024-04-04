@@ -28,8 +28,8 @@ On LWS1-CBK copy the files created in the previous section into the following lo
 > **Web server private key:** ---> /etc/pki/tls/private  
   
 Following that use the following commands to give apache full control over the certifications:
-> Command 1: ---> chown apache:apache /etc/pki/tls/certs/websrv.crt  
-> Command 2: ---> chown apache:apache /etc/pki/tls/private/websrv.key  
+> **Command 1:** ---> chown apache:apache /etc/pki/tls/certs/websrv.crt  
+> **Command 2:** ---> chown apache:apache /etc/pki/tls/private/websrv.key  
   
 Next, Install mod-ssl for Apache using the command "yum -y install mod_ssl" and update the file /etc/httpd/conf.d/ssl.conf with the following content:
 > Find SSLCertificateFile and make sure the path and filename match your certificate file  
