@@ -39,5 +39,8 @@ Next, Install mod-ssl for Apache using the command "yum -y install mod_ssl" and 
 > Find SSLCertificateFile and make sure the path and filename match your certificate file  
 > Find SSLCertificateKeyFile and make sure the path and filename match your key file  
   
-Restart httpd and your Certificate should now be installed.
+Restart httpd and your Certificate should now be installed.  
+  
+### Command for sorting logs
+> **Command:** ---> "find /var/log/httpd -name “accesslog* >> /var/log/secondary/loglist.log”
   
