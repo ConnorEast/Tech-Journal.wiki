@@ -79,14 +79,22 @@ Once installation has completed, use the command "mysql -u root -p". This allows
 
 
 
-*** Deliverables:  
-** Deliverable 1:  
+***Deliverables:  
+**Deliverable 1:  
 > Provide a screenshot of a successful SSH session from a Windows system to blog01 showing Login as a named user (not root), your elevation to root, and attempts to ping google.com, ad and fw  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/0642ca23-0721-4dc0-93ae-feb3b05cbbc6)  
   
-** Deliverable 2:  
+**Deliverable 2:  
 > Provide a screenshot of a successful SSH session from a Windows System to blog01 showing a nslookup for following addresses: 10.0.5.2, 10.0.5.6, and champlain.edu.  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/0ed5833d-35c6-4cdf-be04-ce434da0eeca)  
   
-**
+**Deliverable 3:  
+> Provide a screenshot of your SSH session from a Windows System to blog01 showing the yourname-adm AD account login after joining it to your AD domain, its home directory creation, and the id command.  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/546bcf57-78c1-42f5-8d87-6074ed364933)  
+  
+**Deliverable 4:
+>Provide a screenshot showing a browsing session from wks01 using your AD-adm account to your blog01’s home page (browse by hostname). Your blog home page should have a blog entry with your name prominently displayed, and include the original URL of the chosen blog solution. Meme’s are always appreciated.
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/fcac6152-c570-42b1-97aa-64833fe6efb7)
+
+
 
