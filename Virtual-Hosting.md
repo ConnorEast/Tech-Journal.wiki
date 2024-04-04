@@ -15,17 +15,6 @@ Step 5: If the website opens without errors move to the next section:
 > **Command 1:** yum install -y php php-mysql  
 > **Command 2:** systemctl restart httpd  
   
-## Setting up MySql:  
-> **Command 1:** yum -y install mariadb-server  
-> **Command 2:** systemctl start mariadb  
-> **Command 3:** systemctl enable mariadb.service  
-> **Command 4:** mysql_secure_installation  
-  
-Once installation has completed, use the command "mysql -u root -p". This allows you to log into MySQL as user root.    
-> **Command 5:** "CREATE DATABASE [database-Name]"  
-> **Command 6:** GRANT ALL ON [database-Name] .* TO '[insert-User]'@'localhost' IDENTIFIED BY '[insert-Password]' WITH GRANT OPTIONS  
-> **Command 7:** FLUSH PRIVILEGES   
-
 ## Setting Up VirtualHosts on Linux;  
 **Major Note: Names will have to be more complex then simply our first names. This is because connor.com is already a taken address.**  
 Step 1: Go to the directory "/var/www" and create a directory called "vhosts"  
@@ -54,4 +43,16 @@ With the information below:
 > 10.0.5.6 Benjamine.com  
 > 10.0.5.6 Kerry.com 
   
-Step 2: Save the file, restart your machine, and attempt to use the URL.
+Step 2: Save the file, restart your machine, and attempt to use the URL.  
+  
+  
+## Setting up MySql:  
+> **Command 1:** yum -y install mariadb-server  
+> **Command 2:** systemctl start mariadb  
+> **Command 3:** systemctl enable mariadb.service  
+> **Command 4:** mysql_secure_installation  
+  
+Once installation has completed, use the command "mysql -u root -p". This allows you to log into MySQL as user root.    
+> **Command 5:** "CREATE DATABASE [database-Name]"  
+> **Command 6:** GRANT ALL ON [database-Name] .* TO '[insert-User]'@'localhost' IDENTIFIED BY '[insert-Password]' WITH GRANT OPTIONS  
+> **Command 7:** FLUSH PRIVILEGES   
