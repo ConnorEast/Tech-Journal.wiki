@@ -11,10 +11,10 @@
 **Command 1:** ["mv"](https://linux.die.net/man/1/mv)  
 - Description: This command stands for move, the main purpose of this command is to move a the contents of a file to a different file (regardless of if the name is the same or different).  
   
-**Command 2:** ["cp"](https://ss64.com/bash/cp.html)
+**Command 2:** ["cp"](https://ss64.com/bash/cp.html)  
 -Description: This command copies files across your main host. It is similar to the mv command however it does not rename the file; it only copies the file.  
   
-**Command 3:** ["scp"](https://linux.die.net/man/1/scp)
+**Command 3:** ["scp"](https://linux.die.net/man/1/scp)  
 - Description: This command securely copies files across hosts in a network. SCP uses ssh in order to improve security.  
   
 **Command 4:** ["pscp"](https://www.tecmint.com/copy-files-to-multiple-linux-servers/)  
