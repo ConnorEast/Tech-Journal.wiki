@@ -8,11 +8,14 @@ Command: ["lspci"](https://man7.org/linux/man-pages/man8/lspci.8.html)
   
 
 ### File Transfer  
-Command ["scp"](https://linux.die.net/man/1/scp)
+**Command 1:** ["scp"](https://linux.die.net/man/1/scp)
 - Description: This command copies files across hosts in a network. SCP uses ssh in order to improve security.  
   
-Command ["pscp"](https://www.tecmint.com/copy-files-to-multiple-linux-servers/)  
-- Description: This command is a part of the [Pssh](https://docs.deistercloud.com/content/Tutorials.100/Linux.80/Configuration.20/Install%20PSSH.xml?embedded=true) module. The main purpose of this command is to send copies of files to multiple hosts in a network.
+**Command 2:** ["pscp"](https://www.tecmint.com/copy-files-to-multiple-linux-servers/)  
+- Description: This command is a part of the [Pssh](https://docs.deistercloud.com/content/Tutorials.100/Linux.80/Configuration.20/Install%20PSSH.xml?embedded=true) module. The main purpose of this command is to send copies of files to multiple hosts in a network.  
+  
+**Command 3:** ["mv"](https://linux.die.net/man/1/mv)  
+- Description: This command stands for move, the main purpose of this command is to move a the contents of a file to a different file (regardless of if the name is the same or different).
 
 ### File Division
 Command: ["split"](https://www.scaler.com/topics/split-command-in-linux/)  
