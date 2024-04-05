@@ -11,6 +11,16 @@
   
   
 ***
+### File Downloading  
+**Command 1:** []()
+- Description:
+**Command 2:** []()
+- Description:
+**Command 3:** []()
+- Description:
+**Command 4:** []()
+- Description:
+***
 
 ### File Transfer  
 **Command 1:** ["mv"](https://linux.die.net/man/1/mv)  
