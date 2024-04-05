@@ -3,7 +3,7 @@
 **Command:** ["free"](https://man7.org/linux/man-pages/man1/free.1.html)  
 - Description: Shows the total amount of free/used physical/swap information for a Linux distribution system below is a list of the options:  
   
-**Command:** ["lspci"](https://man7.org/linux/man-pages/man8/lspci.8.html)  
+**Command:** ["lspci"](https://man7.org/linux/man-pages/man8/lspci.8.html)   
 - Description: A command used to show the available and used PCI buses in the system. A PCI, Peripheral Component Interconnect, bus are high performance buses meant for high speed data transfer.  
   
 
