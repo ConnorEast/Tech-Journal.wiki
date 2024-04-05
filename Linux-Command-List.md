@@ -21,7 +21,7 @@
 - Description: This command is a part of the [Pssh](https://docs.deistercloud.com/content/Tutorials.100/Linux.80/Configuration.20/Install%20PSSH.xml?embedded=true) module. The main purpose of this command is to send copies of files to multiple hosts in a network.  
   
 **Command 5:**["rsync"](https://ss64.com/bash/rsync.html)  
-- Description: the rsync command is used to recursively synchronize data transfer on its own or to other hosts on the network. The main use of this is to transfer only the parts of the data that have been updated rather then the full file. This allows for quicker transfers. The major issue with this is that any files that have been updates will not include have a backup of the previous file version. to download this you would use "yum/apt install -y rsync". To see [more](https://depts.washington.edu/sociolab/labmembers/documents/rsync-handout.pdf)
+- Description: the rsync command is used to recursively synchronize data transfer on its own or to other hosts on the network. The main use of this is to transfer only the parts of the data that have been updated rather then the full file. This allows for quicker transfers. The major issue with this is that any files that have been updates will not include have a backup of the previous file version. to download this you would use "yum/apt install -y rsync". To see [more click here](https://depts.washington.edu/sociolab/labmembers/documents/rsync-handout.pdf)
   
 
 ### File Division:  
