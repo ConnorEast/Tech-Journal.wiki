@@ -1,2 +1,0 @@
-Command: ["free"](https://man7.org/linux/man-pages/man1/free.1.html)  
-- Description: Shows the total amount of free/used physical/swap information for a Linux distribution system below is a list of the options:  
