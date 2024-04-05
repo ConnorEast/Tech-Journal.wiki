@@ -1,4 +1,3 @@
-##Linux Commands List
 ### System Properties  
 
 Command: ["free"](https://man7.org/linux/man-pages/man1/free.1.html)  
