@@ -35,10 +35,11 @@ For this section I created a new PHP document which prints out the output of the
   
   
 ## Building a PHP script with minimal letters:  
-System as a static variable:  
+### System as a static variable:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/45bb3910-d049-411c-b03b-4af5aab67a6a)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/a798d1cc-acc6-4fbc-bd53-392adfaa7ac1)  
-System as a non static variable:  
+  
+### System as a non static variable:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/b8f2f441-3548-4949-94ea-4045aa55a5d0)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/4aa11d93-1c2c-4286-b51e-e38878a21592)  
 
