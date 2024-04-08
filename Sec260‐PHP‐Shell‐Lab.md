@@ -31,4 +31,10 @@ For this section I created a new PHP document which prints out the output of the
 
 
 
+***
+  
+  
+## Building a PHP script with minimal letters:  
+
+
 
