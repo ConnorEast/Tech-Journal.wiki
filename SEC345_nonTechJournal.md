@@ -18,4 +18,28 @@ Makes peoples jobs more difficult.
 
 
 ***
+## GLBA/SOX - Gramm-Leach-Bliley (GLBA), Sarbanes-Oxley(SOX) - 
+**Why did it come about:**  
+The GLBA/SOX law was passed November 12 1999. The main purpose of this bill was to allow individuals to have their savings at the same organization they were investing with. The main reason behind this was to allow people to be financially stable in both good and bad economic conditions.  
+**Who is responsible:**    
+everyone that works in finance is responsible: be they accountants, banks, payday lenders, nonbank lenders, or even debt collectors.  
+**How does it work:**   
+The regulations that were put in place have the purpose of Safeguarding sensitive information, ensuring data privacy,  maintaining regulatory compliance, and mitigating risks associated with cyber threats and breaches. Essentially banks need to be transparent.  
+**benefits:**  
+Helps prevent malware spread, allows individual to opt out of information sharing, improves corporate security practice through trainings.  
+**drawbacks:**  
+It gives Corporate a lot of headaches. This could be a benefit to some.  
 
+
+***
+## PCI - Payment Card Industry Compliance --
+**Why did it come about:**  
+ Due to a raise in credit card fraud in the 1990s banks realized they must implement policies. However, the policies heavily confused merchants and as such they created a team to give specific requirements. This team created the first version of the PCI-DSS (Payment Card Industry Data Security Standard) on December 15th 2004.  
+**Who is responsible:**    
+Anyone and anything that allow for point of sale transactions. It covers Merchants, Processors, Acquirers, Issuers, and service providers respectively.    
+**How does it work:**   
+Cardholder data must be encrypted as long as it is being transmitted over a private network. They must have firewalls, segragation of pcd from other network traffic. Systems must be up to date. Organizations must allow for monitoring and logging in order to confirm the system has not been compromised. Companies must use least privledges. Essentially everything must be audited.  
+**benefits:**  
+It enhances the security of payment card transactions and decreases theft and fraud. Helps maintain integrity of the payment card industry.  
+**drawbacks:**  
+  Complexity + Cost, Resource intensive nature, and complexity of compliance  
