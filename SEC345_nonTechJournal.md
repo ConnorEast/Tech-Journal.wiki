@@ -1,5 +1,5 @@
 ## HIPPA - Health insurance Portability and Accountability Act - Public Law(104-191)  
-**Why did it come about: **  
+**Why did it come about:**  
 HIPAA came about in 1996 because prior to its arrival there was no standard for protecting health information. The way of doing this would be by forcing health care professionals into not allowing PHI to leave the premises except under a few circumstances.  
 **Who is responsible:**  
 Those that would be held responsible for PHI leaving the premises would be Healthcare providers, Healthcare Clearinghouses, Business Associates, etc. All forms of health plans would be covered as well.  
