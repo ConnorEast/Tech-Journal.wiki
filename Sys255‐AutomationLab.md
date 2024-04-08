@@ -44,8 +44,11 @@ Step 5 ---> Use the command "ssh-copy-id connor@10.0.5.71 -f"
 Step 6 ---> Go to Clone 2 and use the command "cd .ssh/"  
 Step 7 ---? use the ls command to confirm the file transfer and cat out its contents with "cat authorized_keys"  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/fc23971f-aaaa-4341-a535-2cd1645dcd49)
-   
+  
+***
+Note: I originally accidentally did the previous content as root and as such everthing broke. I fixed this by going back to my root account and using "chown connor:connor /home/connor/.ssh" and "chown connor:connor /home/connor/.ssh/*"  
+***
+
 ## Deliverable 2:  
-  Failure at 
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/fff28962-fb20-4262-bd68-0b98b16d8f57)
+
 
