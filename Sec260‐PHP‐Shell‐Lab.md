@@ -19,7 +19,7 @@ For this section I simply added in the command "system($name)" to the end of the
 For this section I created a new PHP document which prints out the output of the systemwide command. Below is an image, similar to section two, that features the whoami command. Following that we have access to the passwords account. You can do this by simply inserting the "cat /etc/passwd" command into the terminal.
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/8bc0099f-d87d-4d34-80db-6ab989645673)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f66464e2-0ca8-42dd-be47-5fc9e30c8b09)  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/7a5f7e24-0518-4ffa-b8dc-29b3e402d668)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/ae684d53-d2f0-4c7a-9374-9a574e5cfe99)
 
 
 ***
