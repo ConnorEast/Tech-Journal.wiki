@@ -6,7 +6,7 @@ Using the ISO provided in the lab I navigated to "var/www/html". I then deleted 
   
 ***
   
-### Setting up the system variable:  
+## Setting up the system variable:  
 For this section I simply added in the command "system($name)" to the end of the document. This forced the system to print out any information that would be found by the internal system if said command were to be run. The two examples below are "whoami" and "IP ADDR" and their respective outputs  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/a58d8f68-abac-4f34-8d00-0a20b4b32f37)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/fb7a4163-33ed-4cfd-b311-595742b4196f)  
@@ -15,7 +15,7 @@ For this section I simply added in the command "system($name)" to the end of the
   
 ***
 
-### Attacking my system:
+## Attacking my system:
 For this section I created a new PHP document which prints out the output of the systemwide command. Below is an image, similar to section two, that features the whoami command. Following that we have access to the passwords account. You can do this by simply inserting the "cat /etc/passwd" command into the terminal.
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/8bc0099f-d87d-4d34-80db-6ab989645673)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f66464e2-0ca8-42dd-be47-5fc9e30c8b09)  
@@ -24,7 +24,7 @@ For this section I created a new PHP document which prints out the output of the
 
 ***
 
-### Other System Commands:  
+## Other System Commands:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/4bb5d697-da1d-47ff-bbd3-4b9fba903b49)   
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/6e03d7f1-4332-47da-94b7-44a75052cbfb)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/88a7a7c9-3a06-42e3-8497-fb62c9e9edae)  
