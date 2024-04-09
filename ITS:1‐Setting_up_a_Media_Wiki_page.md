@@ -12,7 +12,8 @@ Next, we will need to unzip the ".tar.gz" file. We can do that with the followin
 **Command:** ---> "tar -xzvf mediawiki-*.tar.gz"_  
   
 Next, we need to transfer the unzipped folder to our Apache "/var/www/" file directory.  
-**Command:** --->"cp mediawiki-*.tar /var/www/mw/"  
+**Command:** --->"rsync /mediawiki-*/ /var/www/mw/"  
+**chown -R root:root /var/www/mw/**
   
 ***
 
