@@ -12,19 +12,10 @@ On the page labeled Installation Summary: Select an installation destination dis
   
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/bfc6e856-0c80-485e-b66b-480d30350420)
 
+Next use the nmtui command set it to automatic and continue enable the connection. Then continue with the steps below.  
+Current IPADDR = 192.168.201.51/24
 
-
-
-
-
-
-
-
-
-
-
-
-
+***
 
 
 ### Downloading MediaWiki
