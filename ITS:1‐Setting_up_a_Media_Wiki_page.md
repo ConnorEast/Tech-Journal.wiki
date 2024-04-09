@@ -1,3 +1,32 @@
+## Setting up A media Wiki Page from Scratch:
+### Creating a Virtual Machine:  
+Name: IT-SP24-East-MediaWiki: Linux CentOS HDD ISO --> CentOS-7.iso   
+Machine Stats --> Network: TestNet, CPU:2, Memory:2GB, Hard Disk:16GB, Language --> English (United States);   
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/a9b3c3fb-8019-4673-99aa-543ed90e58ff)  
+
+On the page labeled Installation Summary: Select an installation destination disk and click begin install. Next create a root and a user account and click done twice. Once the loading is done hit the blue reboot button;
+> username root: root;  
+> Password root: root_Password;  
+> username user: connor;  
+> Password user: helloW0rld;  
+  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/bfc6e856-0c80-485e-b66b-480d30350420)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Downloading MediaWiki
   
 Media wiki is a web-based page daemon that is used to host content. This can be active content such as videos and instructions, or passive content such as this page. In order for media wiki to work it must be allocated 48MB of ram and have a web server software **(apache/Nginx)**, PHP, and a database server **(MariaDB/MySQL)** installed. In order to download all of this to a linux based server you would use the following command.  
