@@ -17,7 +17,7 @@ This folder is for the SEC-260 course WebSecurity run by David Ginter. Below you
 > [Class - 10.1/10.2 Google Drive Folder](https://drive.google.com/drive/folders/1G8Z34Hi5-RFnJGNVladj3zYi8N2a4ua1?usp=sharing)  
 > [Class - 11.1/11.2 Google Drive OWASP/XSS](https://drive.google.com/drive/folders/1nZhXlisSjwstJ03UOkagpA1vKTcw4zvw)  
 > [Class - 12.1 Php Shell Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Sec260%E2%80%90PHP%E2%80%90Shell%E2%80%90Lab)  
-> [Class - 12.2 Install Mysql, PHP and Create a MySQL database](https://github.com/ConnorEast/Tech-Journal/wiki/Install-MySQL-on-PHP-Server----Create-MySql-DB)  
+> [Class - 12.2 Install Mysql, PHP and Create a MySQL database](https://github.com/ConnorEast/Tech-Journal/wiki/260_Week12)  
 > [Class - 13.1 MySql and PHP Intergration Lab]()  
 > [Class 13.1 Final Quiz Notes Guide]()  
 
