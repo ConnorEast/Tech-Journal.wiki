@@ -31,7 +31,7 @@ I did the PHP Shell Lab at home on a new vm. I do not have access to it so I did
 **command 8** --> "DESCRIBE cats"  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/7b606b8a-1050-401b-96c6-38bc35e32624)  
 **Command 9** -->"INSERT INTO cats ( name, owner, birth) VALUES ( 'Siggy', 'Harold', '2018-01-05' ), ( 'Freya', 'Gutenberg', '2017-11-10' ), ( 'Patches', 'Charlie', '2015-05-15' );"  
-**Command 10** --> "SELECT * FROM cats;"
+**Command 10** --> "SELECT * FROM cats;"  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/8fc70c0f-7739-46dd-b021-d1a5424fbeaf)
 
 
