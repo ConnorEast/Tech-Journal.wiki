@@ -83,20 +83,33 @@ Step 4 ---> Save the file. Log out of root and log back in to confirm.
 To craft a pssh command you must first create a hosts file. I created my hosts file @ /home/connor/.ssh and I touched a file named hosts. Inside this file I inserted the following information:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/e232420c-ae97-4643-95be-422bd125ef9a)  
 
+***
+
 ### Deliverable 5:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/812d574c-0740-41b8-9386-a0e6dd352e4a)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/4c7fdc28-3348-462c-9cbb-a2c0de5dc573)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/c04ab728-0c8b-4ee6-b317-221e63efc0b5)   
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/46470a06-e694-45d2-bfbd-e9419d84c5f4)  
 
-### Deliverable 6:
+***
+
+### Deliverable 6: Ping and Pong
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/fbe789de-8f68-4000-913c-5864d1858101)
 
-### Deliverable 7:
+***
+
+### Deliverable 7: Ansible root cat /etc/shadow
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/200ec79d-d43e-4173-9ef3-a50ce9a1d098)  
 
-### Deliverable 8:
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/1633bc0d-9168-47eb-a303-9bc0d700a0ec)
+***
+
+### Deliverable 8: Using Ansible Add arbitrary port 266 to Clone2/3.
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/924b1227-0489-4254-814a-97729ce76a2d)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/07d30bab-bd9c-4230-a3ab-a92d9e0f9cdb)
+ 
+***
+ 
+### Deliverable 9: Using Ansible, Curl Clone2 and Clone3's index page.
 
   
 
