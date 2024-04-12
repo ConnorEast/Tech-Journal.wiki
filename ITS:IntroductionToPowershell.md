@@ -39,7 +39,11 @@ The command above creates an alias with the name of ifconfig. ifconfig is then s
 ***
   
 ### Create a script using a "for loop" of your choosing
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f6eb1ff9-1368-4ba4-951f-eb7f6668e8cd)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f6eb1ff9-1368-4ba4-951f-eb7f6668e8cd)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/04fe2401-536d-4c86-accc-aebedca51c7c)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/ff1cb721-742b-4dea-9b0e-49b4f4523ead)
+
+
 
 
 
