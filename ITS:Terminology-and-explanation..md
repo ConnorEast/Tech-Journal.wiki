@@ -1,11 +1,13 @@
+
+
+
+### Data Admin Definitions:  
+  
 ## DNS ---> Domain Name Server;  
 The DNS takes the URL that is typed into a URL. and then it goes through the query line first contacting the root nameserver who contact the Top-Level Domain, Then the DNS server. The DNS server returns the translation of the name into an active IP address. This allows for individuals to look up specific URLs without having to have people memorize ip addresses.
-
-
-
-
+  
 ***
-
+  
 ## ADDS ---> Active Directory Domain Services;    
 An Active Directory Server essentially allows for the configuration of object variables that affects how a server works. For instance, once a windows device is set up to automatically join a domain it creates a computer object. This is a direct tie to the hardware so any changes added to the AD will effect the software on the secondary computer. Some other objects contain users, computers,  
 
