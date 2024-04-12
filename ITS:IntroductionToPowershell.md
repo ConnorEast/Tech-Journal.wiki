@@ -1,4 +1,4 @@
-##ntroduction_to_powershell  
+## Introduction_to_powershell  
 Step 1: ---> Open Powershell by clicking the magnifying glass icon in the bottom right hand corner. Then type "powershell" and hit enter. This should open a box as shown in the image below.  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/0c8d4a0f-c06d-41f9-a4f6-0b3158be5d80)
   
@@ -27,9 +27,21 @@ The command above creates an alias with the name of ifconfig. ifconfig is then s
 **Step 5:** ---> add commands into your document as seen below and save using the hard-disk icon  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/292aad4e-a3a0-436b-9a80-f89bf280f774)
 
-### Deliverable 3: Create a user, test password reset:  
+***
+
+### Deliverable 2: Create a user, test password reset:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/396a5966-e922-46a3-9944-8bfb033bf4a7)
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/548c3c1c-1352-4d28-ab75-784d51c2c138)
+
+### Deliverable 3: Self Made Functions:
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/aeee1f1b-87e0-4d6f-bd3a-b781df797eaf)
+
+***
+  
+### Create a script using a "for loop" of your choosing
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f6eb1ff9-1368-4ba4-951f-eb7f6668e8cd)
+
+
 
 
 
