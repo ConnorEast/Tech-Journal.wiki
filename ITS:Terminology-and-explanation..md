@@ -1,11 +1,14 @@
+## vCenter;   
+vCenter is a virtualization server installed directly onto a server. It acts as a central administration point for ESXi hosts and their virtual machines. a vCenter server consists of the following: vSphere Clients [ESXi host servers], vCenter Server database [Centralized Database for VCenter Server], vCenter Single Sign on [Only allows one authentification measure for AD/LDAP], and managed hosts [ESXI hosts and VM's].   
+Major Ports: 80(http), 443(https), 902(allows for Vcenter, VSphere Connectivity).  
+***
+## vSphere;  
+vSphere is a virtual server environment created by vCenter for each ESXI host. Think of it as a portal into the system. This hosts the majority of virtual machines I work on.  
+***
 
-
-
-# Data Admin Definitions:  
-  
 ## DNS ---> Domain Name Server;  
-The DNS takes the URL that is typed into a URL. and then it goes through the query line first contacting the root nameserver who contact the Top-Level Domain, Then the DNS server. The DNS server returns the translation of the name into an active IP address. This allows for individuals to look up specific URLs without having to have people memorize ip addresses.
-  
+The DNS takes the URL that is typed into a URL. and then it goes through the query line first contacting the root nameserver who contact the Top-Level Domain, Then the DNS server. The DNS server returns the translation of the name into an active IP address. This allows for individuals to look up specific URLs without having to have people memorize ip addresses.  
+Major Ports: 53 (DNS);  
 ***
   
 ## ADDS ---> Active Directory Domain Services;    
