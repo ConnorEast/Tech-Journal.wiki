@@ -14,6 +14,8 @@ An Active Directory Server essentially allows for the configuration of object va
 ## DHCP ---> Dynamic Host Configuration Protocol;  
 DHCP is used for the allocation of IPs to client devices based on specific criterion of what is available. The information between the two are transferred using a protocol known as DORA. DORA is explained below. A DHCP server can be created using either a Linux server or a windows active-directory server. The main information that is being allocated consists of the IP Address, Subnet Mask, Default-Gateway, and the DNS-Server.  
 
+***
+
 ### DORA --> DHCPDiscover, DHCPOffer, DHCPRequest, DHCPPack;  
   
 Dynamic Host configuration uses protocol Dora which runs on UDP ports 68 (Client) and 67 (Server). DHCPDiscover is where the client (68) messages the server (67) to ask what available IP addresses there are. The server (67) sends a message back known as DHCPOffer which states what IPs are available. The Client (68) Then sends a DHCPRequest asking for a specific IP address from the list in the offer. The Server(67) then sends a DHCPPack, also known as an acknowledgement back to the client(68) and it leases the IP.   
