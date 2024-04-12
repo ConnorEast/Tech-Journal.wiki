@@ -1,7 +1,7 @@
 
 
 
-### Data Admin Definitions:  
+# Data Admin Definitions:  
   
 ## DNS ---> Domain Name Server;  
 The DNS takes the URL that is typed into a URL. and then it goes through the query line first contacting the root nameserver who contact the Top-Level Domain, Then the DNS server. The DNS server returns the translation of the name into an active IP address. This allows for individuals to look up specific URLs without having to have people memorize ip addresses.
