@@ -1,19 +1,19 @@
 ## Ports:  
-Port 20:21 ---> FTP
-Port 25 ---> SMTP
-Port 465 ---> SMPTS
-Port 80 ---> HTTP
-Port 443 ---> HTTPS
-Port 110 ---> POP3 
-Port 995 ---> POP3S 
-Port 119 ---> NNTP 
-Port 563 ---> NNTPS
-Port 143 ---> IMAP 
-Port 993 ---> IMAPS
-Port 23 ---> Telnet
-Port 22 ---> SSH/SCP/SFTP
-Port 53 ---> DNS
-Port 123 ---> NTP
+Port 20:21 ---> FTP  
+Port 25 ---> SMTP  
+Port 465 ---> SMPTS  
+Port 80 ---> HTTP  
+Port 443 ---> HTTPS  
+Port 110 ---> POP3   
+Port 995 ---> POP3S  
+Port 119 ---> NNTP  
+Port 563 ---> NNTPS  
+Port 143 ---> IMAP  
+Port 993 ---> IMAPS  
+Port 23 ---> Telnet  
+Port 22 ---> SSH/SCP/SFTP  
+Port 53 ---> DNS  
+Port 123 ---> NTP  
 
 
 
