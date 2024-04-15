@@ -5,9 +5,10 @@ Device Name: Clone3 —> Usage: WebServer —-> IPADDR: 10.0.5.72
 Device Name: Wks-Assessment —> Usage: Workstation —> IPADDR: 10.0.5.100  
 
 ***
-
+## Setting up the basics:  
 First I added all of the servers to my DNS manager on My AD Server, This can be seen in the image below.  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/46128f8f-4a9c-491e-943b-5be757af08c5)  
+  
 Next I downloaded Apache and all of the subsidiaries I needed with the following command on Clone 3:  
 > "yum install -y httpd mariadb-server php php-intl php-mbstring php-xml php-apcu php-curl php-mysqlnd"   
   
@@ -15,12 +16,16 @@ After That had completed I started and enabled httpd (webserver) and mariadb (da
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/37ad88c4-a909-4437-a280-3eb567c83967)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/0d5a0069-9df1-49ae-8137-57ad214213ae)  
   
+### Setting up Virtual Hosting:  
 From there I then went to "var/www" and created 1 host folde3r with 4 sub folders. The host folder is labeled vhosts. The four subsequent folders are "sys255-ConnorEast.com","sys255-BenjaminPond.com","sys255-KerryAllen.com","sys255-MorganRees.com" as seen in the image below. I also created a html folder in each and an index.php document in each html folder.  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/5a619c3d-ec1c-49cd-856c-b5d7b017f94d)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f8c05076-921c-464a-b484-56588ed0abef)  
   
 Next I went to "/etc/httpd/conf.d" and created a .conf file for each servername. In each of the .conf documents I inserted the following code:  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/d9c32d5a-83f7-4d28-a30e-4de8caf16a06)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f980b1d9-8f55-4566-9243-77422273acde)
+
+Following that I went to my AD server and added the following to "C:\Windows\System32\Drivers\etc\Hosts"
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/d6a236d6-87b9-4331-af3a-7a81c138fb27)
 
 
 
