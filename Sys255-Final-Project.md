@@ -15,8 +15,14 @@ After That had completed I started and enabled httpd (webserver) and mariadb (da
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/37ad88c4-a909-4437-a280-3eb567c83967)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/0d5a0069-9df1-49ae-8137-57ad214213ae)  
   
-From there I then went to "var/www" and created 1 host folde3r with 4 sub folders. The host folder is labeled vhosts. The four subsequent folders are "sys255-ConnorEast.com","sys255-BenjaminPond.com","sys255-KerryAllen.com","sys255-MorganRees.com" as seen in the image below:  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/5a619c3d-ec1c-49cd-856c-b5d7b017f94d)
+From there I then went to "var/www" and created 1 host folde3r with 4 sub folders. The host folder is labeled vhosts. The four subsequent folders are "sys255-ConnorEast.com","sys255-BenjaminPond.com","sys255-KerryAllen.com","sys255-MorganRees.com" as seen in the image below. I also created a html folder in each and an index.php document in each html folder.  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/5a619c3d-ec1c-49cd-856c-b5d7b017f94d)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f8c05076-921c-464a-b484-56588ed0abef)  
+  
+Next I went to "/etc/httpd/conf.d" and created a .conf file for each servername. In each of the .conf documents I inserted the following code:  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/d9c32d5a-83f7-4d28-a30e-4de8caf16a06)
+
+
 
 
 
