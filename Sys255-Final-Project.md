@@ -1,1 +1,22 @@
-k
+Device Name: w-assessment —-> Usage: Firewall —> IPADDR: 10.0.5.2  
+Device Name: AD-assessment —> Usage: Active Directory —> IPADDR: 10.0.5.4  
+Device Name: Clone2 —> Usage: Certificate Authority —> IPADDR: 10.0.5.71  
+Device Name: Clone3 —> Usage: WebServer —-> IPADDR: 10.0.5.72  
+Device Name: Wks-Assessment —> Usage: Workstation —> IPADDR: 10.0.5.100  
+
+***
+
+First I added all of the servers to my DNS manager on My AD Server, This can be seen in the image below.  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/46128f8f-4a9c-491e-943b-5be757af08c5)  
+Next I downloaded Apache and all of the subsidiaries I needed with the following command on Clone 3:  
+> "yum install -y httpd mariadb-server php php-intl php-mbstring php-xml php-apcu php-curl php-mysqlnd"   
+  
+After That had completed I started and enabled httpd (webserver) and mariadb (database). I also opened firewall ports 80 (http) and 443(https) as seen in the following images.  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/37ad88c4-a909-4437-a280-3eb567c83967)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/0d5a0069-9df1-49ae-8137-57ad214213ae)  
+  
+From there I then went to "var/www" and created 1 host folde3r with 4 sub folders. The host folder is labeled vhosts. The four subsequent folders are "sys255-ConnorEast.com","sys255-BenjaminPond.com","sys255-KerryAllen.com","sys255-MorganRees.com" as seen in the image below:  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/5a619c3d-ec1c-49cd-856c-b5d7b017f94d)
+
+
+
