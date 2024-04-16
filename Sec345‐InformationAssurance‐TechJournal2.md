@@ -22,7 +22,7 @@ Calculation for Risk:
   
 ***
 
-## [7 Steps:]()  
+## [7 Steps:](https://csrc.nist.gov/Projects/risk-management/about-rmf)  
 - prepare ---> This step is used to prepare organizational units to manage security and privacy. Some duties are as follows, Identifying key risk management roles, Risk Tolerance Determination, full scale risk assessment, creation/implamentation or continuous monitoring strategy, and identification of common controls.  
 - Categorize ---> With the key risks identified categorize them into sectors based on, risk, vulnerability, loss of CIA systems information proccessed, stored, and sent data. Some duties of this sector include the documentation of system characteristics, Categorization of the system and its information, and approval from a second party and or upper management.  
 - Select ---> Tailor a document with the specific controls that will be used to protect the system based on the companies risk. This includes selected and tailored controls, System-specific control documentation, allocation of controls by system components, Continuous monitoring strategy development, and approved documentation.  
