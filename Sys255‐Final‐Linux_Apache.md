@@ -16,7 +16,7 @@ AD Forest/Realm == connor.local;
 * [AD01-CBK](https://github.com/ConnorEast/Tech-Journal/wiki/Assessment-preparation:--2-19-24#setting-up-adds-through-server-manager) ---> IP:10.0.5.4 ---> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2
 * LCA1-CBK ---> IP:10.0.5.71 ---> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2
 * LWS1-CBK ---> IP:10.0.5.72 ---> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2
-* WRK1-CBk ---> IP:10.0.5.10 --> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2  
+* WRK1-CBk ---> IP:10.0.5.100 --> Subnet:255.255.255.0(/24) --> Gateway: 10.0.5.2 --> DNS: 10.0.5.2  
   
 ### General Network Diagram:
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/30c9891c-14bd-457d-ae7c-e8450ae99b16)  
