@@ -1,5 +1,6 @@
 ## Ports:   
-Ports are software-based virtual points that allows for network connection transfers. Each port is assigned to a specific service/Proccess. Ports increase network connection more efficient as it cuts down on overlapping requests. 
+Ports are software-based virtual points that allows for network connection transfers. Each port is assigned to a specific service/Proccess. Ports increase network connection more efficient as it cuts down on overlapping requests.   
+>  
 Port 25 ---> SMTP ---> Used for Email.  
 Port 465 ---> SMPTS ---> SSL encrypted SMTP.  
 Port 587 ---> MSA ---> Same as 465 but helps stop outgoing spam when port 25 is blocked.  
