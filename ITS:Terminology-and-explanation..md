@@ -20,6 +20,7 @@ Port 563 ---> NNTPS ---> Same as 119 but, with SSL encryption.
 Port 20:21 ---> FTP ---> Transfers content between client and server.    
 Port 23 ---> Telnet ---> Used to remotely access a terminal emulation   
 Port 22 ---> SSH/SCP/SFTP ---> Used for Secure Shell Tunneling Protocol.   
+>  
 Port 53 ---> DNS ---> Matches IP address to domain names, enabling users to not have to memorize IP addresses.  
 Port 123 ---> NTP ---> Allows clock computers to sync with each other. Necessary for encryption.   
 Port 179 ---> BGP ---> used for establishing data transfer routes. Broadcasts IP address control.  
