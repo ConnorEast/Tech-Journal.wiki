@@ -1,4 +1,4 @@
-## Ports:  
+## Ports:   
 Ports are software-based virtual points that allows for network connection transfers. Each port is assigned to a specific service/Proccess. Ports increase network connection more efficient as it cuts down on overlapping requests. 
 ----------   
 Port 25 ---> SMTP ---> Used for Email.  
