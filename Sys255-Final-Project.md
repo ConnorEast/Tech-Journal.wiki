@@ -38,7 +38,9 @@ Confirm all of your new pages are set as the owner being apache. I did this with
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/9dd51370-e8ae-4efb-b635-0e2a85b2ca40)
 
 
+***
 
+https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/jj717267(v=ws.11)
 
 
 
