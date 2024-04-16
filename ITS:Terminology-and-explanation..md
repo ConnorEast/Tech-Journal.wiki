@@ -1,22 +1,22 @@
 ## Ports:   
 Ports are software-based virtual points that allows for network connection transfers. Each port is assigned to a specific service/Proccess. Ports increase network connection more efficient as it cuts down on overlapping requests. 
-____________  
+_ _ _ _ _ _ _ _  
 Port 25 ---> SMTP ---> Used for Email.  
 Port 465 ---> SMPTS ---> SSL encrypted SMTP.  
 Port 587 ---> MSA ---> Same as 465 but helps stop outgoing spam when port 25 is blocked.  
-____________  
+_ _ _ _ _ _ _ _  
 Port 110 ---> POP3 ---> Allows individuals to connect to a mail server.   
 Port 995 ---> POP3S ---> POP3 but with added ssl encryption.  
-____________  
+_ _ _ _ _ _ _ _  
 Port 143 ---> IMAP ---> Used to access email messages from a mail server.  
 Port 993 ---> IMAPS ---> SSL encrypted version of port 143.    
-____________  
+_ _ _ _ _ _ _ _  
 Port 80 ---> HTTP ---> used for websites and the world wide web (insecure).  
 Port 443 ---> HTTPS ---> used for websites and the world wide web (Secure).  
-____________  
+_ _ _ _ _ _ _ _  
 Port 119 ---> NNTP ---> used to transport UseNet news articles.  
 Port 563 ---> NNTPS ---> Same as 119 but, with SSL encryption.
-____________  
+_ _ _ _ _ _ _ _  
 Port 20:21 ---> FTP ---> Transfers content between client and server.  
 Port 23 ---> Telnet ---> Used to remotely access a terminal emulation 
 Port 22 ---> SSH/SCP/SFTP ---> Used for Secure Shell Tunneling Protocol.  
