@@ -34,7 +34,7 @@
 * week 12    
   >  [Automation Setup ---> Ansible](https://github.com/ConnorEast/Tech-Journal/wiki/Sys255%E2%80%90AutomationLab)
 * week13 
-  > 
+  > [Installing Wordpress on AD](https://github.com/ConnorEast/Tech-Journal/wiki/Sys255%E2%80%90WordpressInstallation)
   
 ***
 * Final Project Documentation  
