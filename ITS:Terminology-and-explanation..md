@@ -19,9 +19,13 @@ Port 123 ---> NTP
 ***
 ## OSI Model:  
 The OSI model is a conceptual model which enables diverse communication systems to communicate using standard protocols. It consists of seven abstracted layers.  
-- Layer 7: Application layer --->
-- Layer 7: Application layer --->
-- Layer 7: Application layer --->
+- Layer 1: Physical Layer ---> Transmits raw bit stream over physical medium; ---> Cables, Switches, Binary.
+- Layer 2: Data-link layer ---> Defines data format on network; ---> Facilitates data transfer between devices on the same network
+- Layer 3: Network layer ---> Facilitates transfers between two different networks; ---> Protocols: ICMP/IGMP/IPsec
+- Layer 4: Transport layer ---> Transmits data using TCP, UDP, etc; ---> Responsible for flow Control
+- Layer 5: Session layer ---> Controls ports and sessions in order to maintain connections ---> this sector ensures communication between devices concludes before the session closes.
+- Layer 6: Presentation layer ---> Ensures data formatting in usable when data encryption occurs ---> Used for encryption, translation, and compression of data  
+- Layer 7: Application layer ---> Human-Computer Interactions, where applications gain access to network services. ---> Protocols: HTTP/SMTP  
 
 
 
