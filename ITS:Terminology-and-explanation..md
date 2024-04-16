@@ -1,20 +1,30 @@
 ## Ports:  
 Ports are software-based virtual points that allows for network connection transfers. Each port is assigned to a specific service/Proccess. Ports increase network connection more efficient as it cuts down on overlapping requests. 
-Port 20:21 ---> FTP  
-Port 25 ---> SMTP  
-Port 465 ---> SMPTS  
-Port 80 ---> HTTP  
-Port 443 ---> HTTPS  
-Port 110 ---> POP3   
-Port 995 ---> POP3S  
-Port 119 ---> NNTP  
-Port 563 ---> NNTPS  
-Port 143 ---> IMAP  
-Port 993 ---> IMAPS  
-Port 23 ---> Telnet  
-Port 22 ---> SSH/SCP/SFTP  
-Port 53 ---> DNS  
-Port 123 ---> NTP  
+----------   
+Port 25 ---> SMTP ---> Used for Email.  
+Port 465 ---> SMPTS ---> SSL encrypted SMTP.  
+Port 587 ---> MSA ---> Same as 465 but helps stop outgoing spam when port 25 is blocked.  
+----------  
+Port 110 ---> POP3 ---> Allows individuals to connect to a mail server.   
+Port 995 ---> POP3S ---> POP3 but with added ssl encryption.  
+----------  
+Port 143 ---> IMAP ---> Used to access email messages from a mail server.  
+Port 993 ---> IMAPS ---> SSL encrypted version of port 143.    
+----------  
+Port 80 ---> HTTP ---> used for websites and the world wide web (insecure).  
+Port 443 ---> HTTPS ---> used for websites and the world wide web (Secure).  
+----------  
+Port 119 ---> NNTP ---> used to transport UseNet news articles.  
+Port 563 ---> NNTPS ---> Same as 119 but, with SSL encryption.
+----------  
+Port 20:21 ---> FTP ---> Transfers content between client and server.  
+Port 23 ---> Telnet ---> Used to remotely access a terminal emulation 
+Port 22 ---> SSH/SCP/SFTP ---> Used for Secure Shell Tunneling Protocol.  
+Port 53 ---> DNS ---> Matches IP address to domain names, enabling users to not have to memorize IP addresses.  
+Port 123 ---> NTP ---> Allows clock computers to sync with each other. Necessary for encryption.  
+Port 179 ---> BGP ---> used for establishing data transfer routes. Broadcasts IP address control.
+Port 500 ---> ISAKMP ---> used for creating secure IPsec (VPN) connections.  
+
 
 ***
 ## OSI Model:  
