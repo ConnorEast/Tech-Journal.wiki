@@ -21,5 +21,11 @@ During the review it was found that Microsoft's corporate culture devalued secur
 - Transparency ---> The company must disclose practices to maximize transparency. This also includes notifying individuals who would have been effected.  
 - Security Standards and Compliance Frameworks ---> The government should establish a framework for doing special review of microsoft based cloud services.
 
-
+### How did they Remedy this failure?  
+1) They revoked the keys ability to sign tokens and they cleared caching data.  
+2) They updated the way Exchange Online accepted tokens, they blocked requests that would exploit the vulnerability.  
+3) They updated all system packages.  
+4) They rotated Signing keys.  
+5) Enhanced data monitoring to alert when suspicious activities occur on identity systems.  
+6) They made guides for organizations and users to follow to improve their safety.  
 ***
