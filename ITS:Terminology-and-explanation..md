@@ -1,4 +1,5 @@
 ## Ports:  
+Ports are software-based virtual points that allows for network connection transfers. Each port is assigned to a specific service/Proccess. Ports increase network connection more efficient as it cuts down on overlapping requests. 
 Port 20:21 ---> FTP  
 Port 25 ---> SMTP  
 Port 465 ---> SMPTS  
@@ -15,6 +16,12 @@ Port 22 ---> SSH/SCP/SFTP
 Port 53 ---> DNS  
 Port 123 ---> NTP  
 
+***
+## OSI Model:  
+The OSI model is a conceptual model which enables diverse communication systems to communicate using standard protocols. It consists of seven abstracted layers.  
+- Layer 7: Application layer --->
+- Layer 7: Application layer --->
+- Layer 7: Application layer --->
 
 
 
@@ -25,6 +32,7 @@ Port 123 ---> NTP
 
 
 
+***
 
 ## vCenter;   
 vCenter is a virtualization server installed directly onto a server. It acts as a central administration point for ESXi hosts and their virtual machines. a vCenter server consists of the following: vSphere Clients [ESXi host servers], vCenter Server database [Centralized Database for VCenter Server], vCenter Single Sign on [Only allows one authentification measure for AD/LDAP], and managed hosts [ESXI hosts and VM's].   
