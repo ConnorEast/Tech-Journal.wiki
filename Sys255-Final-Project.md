@@ -23,11 +23,21 @@ From there I then went to "var/www" and created 1 host folde3r with 4 sub folder
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/5a619c3d-ec1c-49cd-856c-b5d7b017f94d)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f8c05076-921c-464a-b484-56588ed0abef)  
   
-Next I went to "/etc/httpd/conf.d" and created a .conf file for each servername. In each of the .conf documents I inserted the following code:  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f980b1d9-8f55-4566-9243-77422273acde)
+Next I went to "/etc/httpd/conf.d" and created a .conf file for each servername. In each of the .conf documents I inserted the following code:   
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/ff4405ef-0ea5-4af4-a85c-01ecc5512a58)  
 
-Following that I went to my AD server and added the following to "C:\Windows\System32\Drivers\etc\Hosts"
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/d6a236d6-87b9-4331-af3a-7a81c138fb27)
+Following that I went to my AD server and added the following to "C:\Windows\System32\Drivers\etc\Hosts"  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/d6a236d6-87b9-4331-af3a-7a81c138fb27)  
+
+Confirm all of your new pages are set as the owner being apache. I did this with the command "chown apache:apache sys255*.com.conf" && "chown apache:apache sys255*.com".  
+  
+### **Deliverable 1: Each individual php site:**  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/233e8619-42cd-45da-89f5-cabb498006e2)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/713440f2-b671-470a-81b2-ace1cde1f5f9)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/66920fea-dfb0-49ea-b59d-babdf75e255d)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/9dd51370-e8ae-4efb-b635-0e2a85b2ca40)
+
+
 
 
 
