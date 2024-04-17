@@ -44,7 +44,7 @@ Confirm all of your new pages are set as the owner being apache. I did this with
 - user 2: Name: Lilly ---> Password: Test_Acc0unt2 ---> Group: ApUnneccessary  
 - User 3: Name: Sammy ---> Password: Test_Acc0unt3 ---> Group: ApUnneccessary  
 <img width="100%" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/00068783-328d-4116-a049-625829082ac3">  
-###Setting up the group management policy:  
+###Setting up the group management policy:   
 <img width="428" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/66246360-fb56-4076-a7ce-5e35e96b3265">  
 
 
