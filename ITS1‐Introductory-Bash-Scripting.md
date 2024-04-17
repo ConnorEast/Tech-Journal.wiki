@@ -14,8 +14,7 @@ Save the file and use the following commands:
   
 ***
 ### Deliverable 1: Self made script;  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/8b334b47-249e-47ab-96e6-0eb3302d2229)  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/6a497cab-bad1-44b7-9dce-6e7fb96f18d3)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/d9db270c-8329-43c4-8ed4-5fe249a0a24c)
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/2484a851-3716-4f13-a509-889d75ab62b5)
 
 ***
