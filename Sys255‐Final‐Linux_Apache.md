@@ -1,6 +1,9 @@
-# Sys-255 Final Project Stats: Apache PHP Web Server
+# Sys-255 Final Project Stats: Apache PHP Web Server  
+Team Name: Team PhpAP; (PHP Apache)  
+Team Members: Connor East, Benjamin Pond, Morgan Rees, Kerry Allen (Was given permission for a 4-man project.)  
+Team Topic: Setting up multiple PHP sites on a single Apache system with MySQL implementation.  
+
 ### Dictionary:  
-*  connor.local = Domain Forest;  
 *  FW01 == Firewall 1;  
 *  AD01 == Active Directory 1;  
 *  LWS1 == Linux Web Server 1;  
@@ -22,6 +25,27 @@ AD Forest/Realm == connor.local;
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/30c9891c-14bd-457d-ae7c-e8450ae99b16)  
 
   
+***
+## What has each individual done for the project:  
+### Connor East  
+- [Documentation for the start of the project](https://docs.google.com/document/d/1sxHZgbBzSnvyNh-h-MEXVDJl_yK1ObnzUZAVnvmydwY/edit)  
+- Group Creation  
+- [Implementation of Apache virtual hosts](https://github.com/ConnorEast/Tech-Journal/wiki/Sys255-Final-Project)  
+- [Implementation of Group rules, to remove access to apache for specific users](https://github.com/ConnorEast/Tech-Journal/wiki/Sys255-Final-Project)  
+### Morgan Rees  
+
+### Kerry Allen  
+
+### Benjamin Pond  
+
+
+
+
+***
+
+
+
+
   
 ### [Setting Up Apache, MySql, and Virtual Hosting:](https://github.com/ConnorEast/Tech-Journal/wiki/Virtual-Hosting)
 ### [Certificate Authority Creation](https://github.com/ConnorEast/Tech-Journal/wiki/Cert-Authority-Creation-Prep-and-Lab)  
