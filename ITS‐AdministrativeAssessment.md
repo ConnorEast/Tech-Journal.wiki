@@ -4,4 +4,8 @@
 
 
 ## Deliverable 2: 
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/b02d5c61-31c2-4e3d-bde4-b285f763dc65)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/b02d5c61-31c2-4e3d-bde4-b285f763dc65)  
+Even though its coming back with "Server unknown"; I am able to ping my ADDS server by name as seen in the image below:  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/bc883d95-2cdb-4035-8f27-070b1f61e4db)  
+  
+## Deliverable 3:
