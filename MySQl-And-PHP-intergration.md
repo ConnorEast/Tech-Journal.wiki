@@ -15,3 +15,4 @@
 ***
 
 ## Challenge 3: Sql injection
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/459f5057-177e-405e-93b9-accb12e2940b)
