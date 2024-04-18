@@ -18,5 +18,5 @@
   
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/73b154b0-2bc5-4397-96f1-7e6c58fdfda8)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/072cbabf-d986-49f6-abc4-46bee2dfbc39)
-
+https://www.google.com/search?q=sleep+mode+delayed+response&rlz=1C1GCEA_enUS1093US1093&oq=sleep+mode+delayed+response&gs_lcrp=EgZjaHJvbWUyCQgAEEUYORigATIHCAEQIRigATIHCAIQIRigATIHCAMQIRigAdIBCDQ2MDdqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8  
 https://www.stationx.net/nmap-cheat-sheet/
