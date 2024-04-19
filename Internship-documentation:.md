@@ -9,7 +9,9 @@
 - [Setting A static IP address](https://docs.google.com/document/d/1I6T2V4aHxca-kbYhZplmiul-lKYqpL3tNNihD8-7yYs/edit)   
 - [Media-Wiki Creation and implementation](https://github.com/ConnorEast/Tech-Journal/wiki/ITS:1%E2%80%90Setting_up_a_Media_Wiki_page)  
 - [ITS Technology Terminology](https://github.com/ConnorEast/Tech-Journal/wiki/ITS:Terminology-and-explanation.)  
-- [Interesting Articles and Notes:](https://github.com/ConnorEast/Tech-Journal/wiki/SlackDocumentReading)
+- [Interesting Articles and Notes:](https://github.com/ConnorEast/Tech-Journal/wiki/SlackDocumentReading)  
+- [ITS Administrative Assessment Notes](https://github.com/ConnorEast/Tech-Journal/wiki/ITS%E2%80%90AdministrativeAssessment)  
+- [Certificate Authority Setup](https://github.com/ConnorEast/Tech-Journal/wiki/ITS:1%E2%80%90CACert)
   
 ### Internship 2: Documentation _____________________ ---> No PII
 -  
