@@ -4,7 +4,7 @@
 
 ***
 
-## Deliverable 2: 
+## Deliverable 2: NSlooklup  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/b02d5c61-31c2-4e3d-bde4-b285f763dc65)  
 Even though its coming back with "Server unknown"; I am able to ping my ADDS server by name as seen in the image below:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/bc883d95-2cdb-4035-8f27-070b1f61e4db)    
@@ -14,4 +14,11 @@ I went through the troubleshooting steps listed [here](https://activedirectorypr
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/afb132fc-813d-42b5-8007-c233907074f0)  
 
 
-## Deliverable 3:
+***
+
+## Deliverable 3: Mounting the File share:
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/d1c5e786-a763-4f60-9598-410eb4baaff7)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/1b914db3-afc3-4edc-abb6-aa8fc5935df2)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/bd424f8c-ab7b-4f0f-beb4-d020f72d249d)
+
+
