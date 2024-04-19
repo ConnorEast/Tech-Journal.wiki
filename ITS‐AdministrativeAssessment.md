@@ -19,6 +19,6 @@ I went through the troubleshooting steps listed [here](https://activedirectorypr
 ## Deliverable 3: Mounting the File share:
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/d1c5e786-a763-4f60-9598-410eb4baaff7)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/1b914db3-afc3-4edc-abb6-aa8fc5935df2)  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/bd424f8c-ab7b-4f0f-beb4-d020f72d249d)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f60a6561-0bb0-4349-b4a5-d0d928a1f7af)
 
 
