@@ -84,7 +84,9 @@ _**Step 3 --->**_ Transfer the outputted file back to the apache web server/:
 _**Step 1: --->**_ Transfer the certificate and private key to the respective locations of"/etc/pki/tls/certs" && "/etc/pki/tls/private" as seen in the image below. Then set them to be owned by apache.  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/7b8e906b-bf8a-4b0b-87e4-3e30c313e7ff)  
 _**Step 2: --->**_ Install the ssl daemon for apache with the command "yum -y install mod_ssl".  
-_**Step 3: --->**_ next use the command "vi /etc/httpd/conf.d/ssl.conf" and locate the SSLCertificationFile and SSLCertificateKeyPath locations. Replace the information as seen in the images below.
+_**Step 3: --->**_ next use the command "vi /etc/httpd/conf.d/ssl.conf" and locate the SSLCertificationFile and SSLCertificateKeyPath locations. Replace the information as seen in the image below.  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/9d14e90b-0dc5-494f-8865-e0901ba2d1f4)
+
 
 
  
