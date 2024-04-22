@@ -48,15 +48,43 @@ Confirm all of your new pages are set as the owner being apache. I did this with
 ## Setting up the group management policy:  
   
 <img width="600" alt="image" src="https://github.com/ConnorEast/Tech-Journal/assets/157134218/66246360-fb56-4076-a7ce-5e35e96b3265">  
+- Connor East attempted to setup a group management policy regarding individuals abilities to access the apache site. This did not work and was ultimately scrapped from the project.
+
+
+## Setting up a certificate authority for the web server:  
+### On your CA device do the following:
+_**step 1 --->**_ use the command "sudo yum -y install openssl";
+_**step 2 --->**_ Create a folder named private in "/etc/pki/CA";  
+_**step 3 --->**_ Inside the folder "/etc/pki/CA" use the command "echo 1000 > serial". This will create a document that can will be used to assign serial #’s to certs.  
+_**step 4 --->**_ Use the command "openssl genrsa -des3 -out -private/cakey.pem":  
+> If this command doesn't work it may be because you do not have a private folder in which to store cakey.pem; if this is the case use the mkdir command to create a "private folder". Using the openssl command generates an RSA private key. Said private key is then encrypted using -des3 and saved to the file named cakey.pem located in the private folder.  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/13a9302f-9427-4598-b918-8715b55c1f5e)  
+    
+_**step 5 --->**_ Use the command "Openssl req -new -x509 -days 365 -key private/cakey.pem -out cacert.pem"  
+> This command uses the Openssl command to create a new/process certificates. The -new stands for new document. -x509 stands for the specified input needed to view documentation, it should be open for 365 days and should be saved to cacert.pem in connection with cakey.pem.  
+  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/4fe39553-22a8-45fa-b667-601ed0965c93)  
+  
+### On your Websrv do the following:  
+_**Step 1 --->**_ Use the command “openssl req -newkey rsa:2048 -keyout websrv.key -out websrv.csr”:   
+>This command uses openssl to request a newkey using rsa:2048 for encryption for our websrv.key file. This file should then be saved to a new document called websrv.csr. Once this command has been run you will have to insert the information relevant to the previous cacert.pem file we created.  
+  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/62e6893e-a84a-42a7-ad55-29a42e40973f)  
+Step 2: Trasfer the websrv.csr file to your CA cert using the following command: "scp websrv.crs root@10.0.5.71:~"  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/18d45c6f-63c5-49dd-ad6b-83ce172aadc4)  
+  
+### On your CA server do the following:  
+Step 1 ---> Transfer the .csr file to your CA folder using "mv ~/websrv.csr /etc/pki/CA"  
+Step 2 ---> Use the command "openssl ca -out websrv.crt -infiles websrv.csr". *If it gives you an error; confirm you have made a index.txt file.
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f2848233-76f8-4e95-b0e8-ea913a130926)  
+Step 3 ---> Transfer the outputted file back to the apache web server/:  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/199494ca-9763-480b-84bc-1c2e0171d384)  
 
 
 
+ 
 
 
-
-
-
-https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-r2-and-2012/jj717267(v=ws.11)
 
 
 
