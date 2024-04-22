@@ -74,13 +74,18 @@ Step 2: Trasfer the websrv.csr file to your CA cert using the following command:
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/18d45c6f-63c5-49dd-ad6b-83ce172aadc4)  
   
 ### On your CA server do the following:  
-Step 1 ---> Transfer the .csr file to your CA folder using "mv ~/websrv.csr /etc/pki/CA"  
-Step 2 ---> Use the command "openssl ca -out websrv.crt -infiles websrv.csr". *If it gives you an error; confirm you have made a index.txt file.
+_**Step 1 --->**_ Transfer the .csr file to your CA folder using "mv ~/websrv.csr /etc/pki/CA"  
+_**Step 2 --->**_ Use the command "openssl ca -out websrv.crt -infiles websrv.csr". *If it gives you an error; confirm you have made a index.txt file.
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/f2848233-76f8-4e95-b0e8-ea913a130926)  
-Step 3 ---> Transfer the outputted file back to the apache web server/:  
+_**Step 3 --->**_ Transfer the outputted file back to the apache web server/:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/199494ca-9763-480b-84bc-1c2e0171d384)  
 
-For next steps use: https://champlain.instructure.com/courses/2224196/assignments/32299608?module_item_id=103539063
+### On the webserver do the following:  
+_**Step 1: --->**_ Transfer the certificate and private key to the respective locations of"/etc/pki/tls/certs" && "/etc/pki/tls/private" as seen in the image below. Then set them to be owned by apache.  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/7b8e906b-bf8a-4b0b-87e4-3e30c313e7ff)  
+_**Step 2: --->**_ Install the ssl daemon for apache with the command "yum -y install mod-ssl".  
+_**Step 3: --->**_ next use the command "vi /etc/httpd/conf.d/ssl.conf"
+
 
  
 
