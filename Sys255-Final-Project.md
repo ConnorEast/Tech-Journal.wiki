@@ -80,7 +80,7 @@ Step 2 ---> Use the command "openssl ca -out websrv.crt -infiles websrv.csr". *I
 Step 3 ---> Transfer the outputted file back to the apache web server/:  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/199494ca-9763-480b-84bc-1c2e0171d384)  
 
-
+For next steps use: https://champlain.instructure.com/courses/2224196/assignments/32299608?module_item_id=103539063
 
  
 
