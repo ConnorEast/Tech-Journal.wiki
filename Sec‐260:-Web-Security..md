@@ -23,4 +23,5 @@ This folder is for the SEC-260 course WebSecurity run by David Ginter. Below you
 
   
   
-[Troubleshooting Document](https://github.com/ConnorEast/Tech-Journal/wiki/Troubleshooting-Document)
+[Troubleshooting Document](https://github.com/ConnorEast/Tech-Journal/wiki/Troubleshooting-Document)  
+[Finals notes](https://github.com/LPouliot/Soph-Spring-SEC-260-Web-Applications/wiki/Notes_01)  
