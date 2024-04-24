@@ -15,3 +15,8 @@ Copy the contents of your CSR file and paste it as seen in the image below: From
 Download the base 64 version, Copy and paste the file into a new crt file as seen in the image below.  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/d32eb927-fdf7-4c39-82c9-d0c77a748742)  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/efc4b200-d07f-4c23-9f4e-39d20ea7a413)  
+## Error handling:  
+--> If you get the error stating the "bind() to 0.0.0.0:80 failed (98: Address already in use)". Confirm that Apache is stopped and not online. Once its done use the systemctl restart nginx command and you should now be able to access your https: based website as seen below.
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/a16d053e-faaf-4c8c-9663-af704fe936c5)
+
+
