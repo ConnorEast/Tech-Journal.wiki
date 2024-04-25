@@ -90,9 +90,13 @@ _**Step 4: --->**_ reload httpd after allowing 443 through the linux ports.
 _**Step 5: --->**_ Go back through all of your ".conf" files and add the following.  
 ![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/55a636d7-3204-4247-a624-e83e4a7c4281)  
 _**Step 6: --->**_ Confirm this has worked by testing your site from your windows server as seen below.  
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/67b8d365-d471-4014-a8a7-cc8ff80cd1b5)
-![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/2feb1883-0014-4857-8a2f-f99e054cc3f7)
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/67b8d365-d471-4014-a8a7-cc8ff80cd1b5)  
+![image](https://github.com/ConnorEast/Tech-Journal/assets/157134218/2feb1883-0014-4857-8a2f-f99e054cc3f7)  
 
+***
+
+CA-CERT ISSUE // Server Reset mess:
+---> https://docs.aws.amazon.com/linux/al2023/ug/disable-option-selinux.html
 
 
 
