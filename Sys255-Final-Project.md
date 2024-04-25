@@ -95,7 +95,7 @@ _**Step 6: --->**_ Confirm this has worked by testing your site from your window
 
 ***
 
-CA-CERT ISSUE // Server Reset mess:
+## CA-CERT ISSUE // Server Reset mess:  
 ---> https://docs.aws.amazon.com/linux/al2023/ug/disable-option-selinux.html
 
 
