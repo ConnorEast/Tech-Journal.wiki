@@ -9,5 +9,7 @@ _**Brute Force Attacks**_ are attacks that is done by going through all potentia
 >  
   
 _**Rainbow Tables**_ use a list of password hashes and then attempts to decode accessible passwords themselves. This can only occur if the attacker has gained access to the password manager.  
-
+>  
+Source to learn with:  
+- https://github.com/ConnorEast/Tech-Journal/wiki/Tools-To-Learn-Research  
 ***
