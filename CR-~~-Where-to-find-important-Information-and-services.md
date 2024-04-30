@@ -1,3 +1,5 @@
+## Important Information Locations:  
+  
 _**Acronym / Name:**_ S.A.M --> Security Account Manager.  
 * Content: The S.A.M holds the password information associated with the device.  
 > _**Server:**_ Windows XP, Windows VISTA, Windows 7,8.1,10 && 11.  
@@ -39,6 +41,9 @@ _**Acronym / Name:**_
   
 
 
+***
+
+## Important Services location:  
 
 
 
