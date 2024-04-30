@@ -3,7 +3,11 @@ John the Ripper is a Kali Linux Penetration testing and hacking application that
 >  
   
 _**Dictionary attacks**_ takes a list of breached passwords and try's them against an account.  
+>  
+  
 _**Brute Force Attacks**_ are attacks that is done by going through all potential combinations of plain text that is set by parameters. Think randomization with rules.   
+>  
+  
 _**Rainbow Tables**_ use a list of password hashes and then attempts to decode accessible passwords themselves. This can only occur if the attacker has gained access to the password manager.  
 
 ***
