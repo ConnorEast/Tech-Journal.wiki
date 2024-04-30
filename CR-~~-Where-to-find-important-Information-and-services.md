@@ -13,8 +13,8 @@ _**Acronym / Name:**_ Shadow file
 _**Acronym / Name:**_ 
 * Content: 
 > _**Server:**_  
-> _**File Location:**_ 
-> _**Privileges to Access:**_ 
+> _**File Location:**_  
+> _**Privileges to Access:**_  
   
 
 
