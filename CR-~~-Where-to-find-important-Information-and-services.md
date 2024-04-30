@@ -31,11 +31,11 @@ _**Acronym / Name:**_
 
 ***
 
-_**Acronym / Name:**_ Shadow file  
-* Content: The Shadow file contains the content of all user accounts [Username ++ Passwords].  
-> _**Server:**_ All modern Linux variants  
-> _**File Location:**_ /etc/shadow  
-> _**Privileges to Access:**_ root  
+_**Acronym / Name:**_   
+* Content:   
+> _**Server:**_   
+> _**File Location:**_   
+> _**Privileges to Access:**_   
   
 
 
