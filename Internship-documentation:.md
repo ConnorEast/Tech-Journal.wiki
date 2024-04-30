@@ -13,8 +13,8 @@
 - [ITS Administrative Assessment Notes](https://github.com/ConnorEast/Tech-Journal/wiki/ITS%E2%80%90AdministrativeAssessment)  
 - [Certificate Authority Setup](https://github.com/ConnorEast/Tech-Journal/wiki/ITS:1%E2%80%90CACert)
   
-### Internship 2: Documentation _____________________ ---> No PII
--  
+### Internship 2: Unspecified ---> Non-Related Notes and Concepts:
+-  [Tool Documentation and Application.](https://github.com/ConnorEast/Tech-Journal/wiki/Tools-To-Learn-Research)
 -  
 -  
 -  
