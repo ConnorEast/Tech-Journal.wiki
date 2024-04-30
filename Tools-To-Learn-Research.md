@@ -13,3 +13,5 @@ _**Rainbow Tables**_ use a list of password hashes and then attempts to decode a
 Source to learn with:  
 - https://github.com/ConnorEast/Tech-Journal/wiki/Tools-To-Learn-Research  
 ***
+## Kerberos:  
+
