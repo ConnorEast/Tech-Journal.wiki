@@ -15,6 +15,6 @@
   
 ### Internship 2: Unspecified ---> Non-Related Notes and Concepts:
 -  [Tool Documentation and Application.](https://github.com/ConnorEast/Tech-Journal/wiki/Tools-To-Learn-Research)
--  
+-  [Where is important system information stored](https://github.com/ConnorEast/Tech-Journal/wiki/CR-~~-Where-to-find-important-Information-and-services)
 -  
 -  
