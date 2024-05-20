@@ -12,6 +12,8 @@
 >  
   
 
+***
+
 ## Linux Kernel/Daemon Commands Tools:  
 ### John the Ripper Kernel:  
 John the Ripper is a Kali Linux Penetration testing and hacking application that is typically used for decrypting passwords and or password cracking. It has three types of attacks. The first being a dictionary attack, the second being a brute force attack, and the final being Rainbow Tables.  
