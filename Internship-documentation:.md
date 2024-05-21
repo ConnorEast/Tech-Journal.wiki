@@ -18,3 +18,6 @@
 -  [Where is important system information stored](https://github.com/ConnorEast/Tech-Journal/wiki/CR-~~-Where-to-find-important-Information-and-services)
 -  [Task 0 ---> Tokens as Gold Article Summation](https://docs.google.com/document/d/1xmG50E_cJi-lt5CmnwoGOX5lVHIjPrhiOKTep0uOFY8/edit)
 -  [Task 0.1 ---> HTML Smuggling And Domain Wide RandsomWare documentation](https://docs.google.com/document/d/1q-2t2ZAty9UL-g0Mqc93khWZu3rQH7ohg0fDmsiw1a0/edit)  
+- [Task 2 ---> Virtualized Networking](https://docs.google.com/document/d/1MGciTlgaFn8SGcbO90HvGXa8dt-jRDLSmLiEu0n1VAA/edit)  
+- [Task 3 ---> VSphere Client; Access Control and Active Directory.](https://docs.google.com/document/d/11LW7oFAidgNCKtR4bW5m93dS4xMbd3fKc_kGo4Vwy8c/edit)
+
