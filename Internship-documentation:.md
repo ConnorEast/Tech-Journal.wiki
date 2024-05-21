@@ -16,5 +16,5 @@
 ### Internship 2: Unspecified ---> Non-Related Notes and Concepts:
 -  [Tool Documentation and Application.](https://github.com/ConnorEast/Tech-Journal/wiki/Tools-To-Learn-Research)
 -  [Where is important system information stored](https://github.com/ConnorEast/Tech-Journal/wiki/CR-~~-Where-to-find-important-Information-and-services)
--  
--  
+-  [Task 0 ---> Tokens as Gold Article Summation](https://docs.google.com/document/d/1xmG50E_cJi-lt5CmnwoGOX5lVHIjPrhiOKTep0uOFY8/edit)
+-  [Task 0.1 ---> HTML Smuggling And Domain Wide RandsomWare documentation](https://docs.google.com/document/d/1q-2t2ZAty9UL-g0Mqc93khWZu3rQH7ohg0fDmsiw1a0/edit)  
