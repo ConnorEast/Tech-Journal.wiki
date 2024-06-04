@@ -20,4 +20,5 @@
 -  [Task 0.1 ---> HTML Smuggling And Domain Wide RandsomWare documentation](https://docs.google.com/document/d/1q-2t2ZAty9UL-g0Mqc93khWZu3rQH7ohg0fDmsiw1a0/edit)  
 - [Task 2 ---> Virtualized Networking](https://docs.google.com/document/d/1MGciTlgaFn8SGcbO90HvGXa8dt-jRDLSmLiEu0n1VAA/edit)  
 - [Task 3 ---> VSphere Client; Access Control and Active Directory.](https://docs.google.com/document/d/11LW7oFAidgNCKtR4bW5m93dS4xMbd3fKc_kGo4Vwy8c/edit)
+- [Mimikatz Implementation and Documentaion](https://drive.google.com/drive/u/0/folders/1Wi7v_tkWj3Y-eVERtm9uZpW6uA6spF1v)
 
