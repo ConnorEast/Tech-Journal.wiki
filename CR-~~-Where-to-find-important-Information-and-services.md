@@ -8,16 +8,16 @@ _**Acronym / Name:**_ S.A.M --> Security Account Manager.
   
 ***
 
-_**Acronym / Name:**_ 
-* Content: 
-> _**Server:**_  
+_**Acronym / Name:**_ L.S.A --> Local Security Authority
+* Content: This Sector stores account passwords, private keys, local security policies, SIDs and other authentication information
+> _**Server:**_ Windows  
 > _**File Location:**_  
 > _**Privileges to Access:**_  
   
 ***
 
-_**Acronym / Name:**_   
-* Content:  
+_**Acronym / Name:**_ Microsoft Active Directory directory service.   
+* Content:   
 > _**Server:**_  
 > _**File Location:**_   
 > _**Privileges to Access:**_  
