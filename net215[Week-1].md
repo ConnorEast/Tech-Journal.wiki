@@ -27,5 +27,4 @@
 [Week13 Class 2 (8//24)]()  
 [Week14 Class 1 (8//24)]()  
 [Week14 Class 2 (8//24)]()  
-<hr>  
 ## **_ Final Project _**
