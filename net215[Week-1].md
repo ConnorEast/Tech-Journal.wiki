@@ -1,1 +1,1 @@
-etgfd
+[Week 1 Class 1 8/26/24](https://docs.google.com/document/d/1cdmRs_QVjwdpFnp-L3y8ImlBv8G793bW__Xglope5UY/edit)
