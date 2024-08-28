@@ -6,6 +6,7 @@ Week 1: 8/26/24 --> 8/29/24
 > [Class 1B:]()  
 > [Class 1B:]()  
 > [Class 1B:]()  
+  
 Week 2: 8/26/24 --> 8/29/24    
 > [Class 1A:]()  
 > [Class 1A:]()  
