@@ -56,19 +56,19 @@
     <td>shows the assigned vlan ports</td>
   </tr>
  <tr>
-    <td>Router #</td>
-    <td>Cell 2</td>
-    <td>Cell 3</td>
+    <td>Router(config)#</td>
+    <td>int vlan [insert vlan #]</td>
+    <td>go to the editing menu for the vlan of the specified number</td>
+  </tr>
+  <tr>
+    <td>Router(config-if) #</td>
+    <td>Ip address 179.68.X.X 255.255.X.X</td>
+    <td>Set the IP of the VLAN equal to the first IP address with hosts equal to the subnetmask</td>
   </tr>
   <tr>
     <td>Router #</td>
-    <td>Cell 5</td>
-    <td>Cell 6</td>
-  </tr>
-  <tr>
-    <td>Router #</td>
-    <td>Cell 8</td>
-    <td>Cell 9</td>
+    <td>show ip int br | inc Vlan</td>
+    <td>Shows the IP addressess assigned to the Vlans for comformation</td>
   </tr>
 </table>
 
