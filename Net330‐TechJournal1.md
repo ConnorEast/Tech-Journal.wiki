@@ -1,5 +1,15 @@
-
-
+1. Deliverable 1: Commands to navigate  
+> Commands 2,3,4,10, 11, and 13 all show ways to navigate to separate sections be it for information gathering or to edit something.
+  
+2. Deliverable 2: Commands to create VLANS  
+> See commands 11, 12, and 13 to create a VLAN and set its IP address.  
+  
+3. Deliverable 3: Setting Trunk/access  
+> See Commands 14, 15, and 16 in the command Table for Reference.   
+   
+4. Deliverable 4: Configuring in "Ranges"  
+> See Command 4 in the command Table for Reference.  
+  
 ## Command Table:
 <table>
   <tr>
@@ -85,6 +95,24 @@
     <td>Router #</td>
     <td>show ip int br | inc Vlan</td>
     <td>Shows the IP addressess assigned to the Vlans for comformation</td>
+  </tr>
+  <tr>
+    <td><b>14.</b></td>
+    <td>Router(config-if) #</td>
+    <td>switchport mode access</td>
+    <td>Switches specific VLAN port connections to access mode so only a single specific vlan can communicate across it</td>
+  </tr>
+  <tr>
+    <td><b>15.</b></td>
+    <td>Router(config-if) #</td>
+    <td>switchport mode trunk</td>
+    <td>Switches specific VLAN port connections to access mode so any vlan can communicate across it</td>
+  </tr>
+  <tr>
+    <td><b>16.</b></td>
+    <td>Router(config-if) #</td>
+    <td>switchport mode trunk</td>
+    <td>Switches specific VLAN port connections to access mode so any vlan can communicate across it</td>
   </tr>
 </table>
 
