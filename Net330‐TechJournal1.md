@@ -1,16 +1,17 @@
-1. Deliverable 1: Commands to navigate  
+**Deliverable 1:** Commands to navigate  
 > Commands 2,3,4,10, 11, and 13 all show ways to navigate to separate sections be it for information gathering or to edit something.
   
-2. Deliverable 2: Commands to create VLANS  
+**Deliverable 2:** Commands to create VLANS  
 > See commands 11, 12, and 13 to create a VLAN and set its IP address.  
   
-3. Deliverable 3: Setting Trunk/access  
+**Deliverable 3:** Setting Trunk/access  
 > See Commands 14, 15, and 16 in the command Table for Reference.   
    
-4. Deliverable 4: Configuring in "Ranges"  
+**Deliverable 4:** Configuring in "Ranges"  
 > See Command 4 in the command Table for Reference.  
   
-## Command Table:
+***
+
 <table>
   <tr>
     <th><b>#</b></th>
