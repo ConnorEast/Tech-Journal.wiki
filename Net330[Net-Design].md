@@ -5,8 +5,8 @@ Week 1: 8/26/24 --> 8/29/24
 > [Class 1A: Networking Lab](https://docs.google.com/document/d/1AObRJzOjn7CpjUTT1nZbSKHHiGvoiyzID-Kx9ezMOhM/edit)  
 
 Week 2: 8/26/24 --> 8/29/24    
-> [Class 1A: Student Design Lab](https://docs.google.com/document/d/1--LxmAJsJcuWI9VVtkD01jALTc_XeO5Zy0tcpWgR3gQ/edit)  
-> [Class 1A: Tech Journal](https://github.com/ConnorEast/Tech-Journal/wiki/Net330%E2%80%90TechJournal1)  
+> [Class 2A: Student Design Lab](https://docs.google.com/document/d/1--LxmAJsJcuWI9VVtkD01jALTc_XeO5Zy0tcpWgR3gQ/edit)  
+> [Class 2A: Tech Journal](https://github.com/ConnorEast/Tech-Journal/wiki/Net330%E2%80%90TechJournal1)  
 
 
 
