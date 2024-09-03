@@ -1,55 +1,72 @@
 
-<!DOCTYPE html>
-<html>
-<head>
-    <style>
-        table {
-            width: 50%;
-            border-collapse: collapse;
-        }
-        table, th, td {
-            border: 1px solid black;
-        }
-        th, td {
-            padding: 10px;
-            text-align: left;
-        }
-        th {
-            background-color: #f2f2f2;
-        }
-        tr:nth-child(even) {
-            background-color: #f9f9f9;
-        }
-        tr:nth-child(odd) {
-            background-color: #ffffff;
-        }
-        td.special {
-            background-color: #ffcccb;
-        }
-    </style>
-</head>
-<body>
-
-<h2>Colored Table</h2>
-
 <table>
   <tr>
-    <th>Header 1</th>
-    <th>Header 2</th>
-    <th>Header 3</th>
+    <th><b> Section: </b></th>
+    <th><b> Command: </b></th>
+    <th><b> Logic: </b></th>
   </tr>
   <tr>
-    <td>Cell 1</td>
-    <td class="special">Cell 2</td>
+    <td>Router#</td>
+    <td>enable</td>
+    <td>This command Enables the Router</td>
+  </tr>
+  <tr>
+    <td>Router#</td>
+    <td>Conf t</td>
+    <td>This command enters the config menu</td>
+  </tr>
+  <tr>
+    <td>Router(config)#</td>
+    <td>interface fastethernet0/0</td>
+    <td>Go to the fastethernet0/0 port config menu</td>
+  </tr>
+  <tr>
+    <td>Router(config)#</td>
+    <td>interface range fastethernet0/0-4</td>
+    <td>Allows you to edit ports 0-4 at the same time</td>
+  </tr>
+ <tr>
+    <td>Router(config-if)#</td>
+    <td>Ip address 192.168.3.1 255.255.255.0</td>
+    <td>Set the fastethernet ip to 192.168.3.1/24</td>
+  </tr>
+  <tr>
+    <td>Router(config-if)#</td>
+    <td>no shutdown</td>
+    <td>Keep fastethernet 0/0 up no matter what</td>
+  </tr>
+  <tr>
+    <td>Router(config-if)#</td>
+    <td>exit</td>
+    <td>exits the current editing menu</td>
+  </tr>
+ <tr>
+    <td>Router#</td>
+    <td>show ip int</td>
+    <td>This shows the interface including the IP address spaces leased</td>
+  </tr>
+  <tr>
+    <td>Router #</td>
+    <td>copy run start</td>
+    <td>This saves the status of the router</td>
+  </tr>
+  <tr>
+    <td>Router #</td>
+    <td>show vlan</td>
+    <td>shows the assigned vlan ports</td>
+  </tr>
+ <tr>
+    <td>Router #</td>
+    <td>Cell 2</td>
     <td>Cell 3</td>
   </tr>
   <tr>
-    <td>Cell 4</td>
+    <td>Router #</td>
     <td>Cell 5</td>
-    <td class="special">Cell 6</td>
+    <td>Cell 6</td>
   </tr>
   <tr>
-    <td class="special">Cell 7</td>
+    <td>Router #</td>
     <td>Cell 8</td>
     <td>Cell 9</td>
   </tr>
