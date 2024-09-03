@@ -1,6 +1,3 @@
-Sure! Here’s an example of an HTML table with colored cells:
-
-HTML
 
 <!DOCTYPE html>
 <html>
