@@ -5,7 +5,7 @@
 > See commands 11, 12, and 13 to create a VLAN and set its IP address.  
   
 **Deliverable 3:** Setting Trunk/access  
-> See Commands 14, 15, and 16 in the command Table for Reference.   
+> See Commands 14 and 15 in the command Table for Reference.   
    
 **Deliverable 4:** Configuring in "Ranges"  
 > See Command 4 in the command Table for Reference.  
@@ -109,12 +109,7 @@
     <td>switchport mode trunk</td>
     <td>Switches specific VLAN port connections to access mode so any vlan can communicate across it</td>
   </tr>
-  <tr>
-    <td><b>16.</b></td>
-    <td>Router(config-if) #</td>
-    <td>switchport mode trunk</td>
-    <td>Switches specific VLAN port connections to access mode so any vlan can communicate across it</td>
-  </tr>
+
 </table>
 
 </body>
