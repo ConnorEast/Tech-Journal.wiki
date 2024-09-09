@@ -8,5 +8,9 @@ Week 2: 8/26/24 --> 8/29/24
 > [Class 2A: Student Design Lab](https://docs.google.com/document/d/1--LxmAJsJcuWI9VVtkD01jALTc_XeO5Zy0tcpWgR3gQ/edit)  
 > [Class 2A: Tech Journal](https://github.com/ConnorEast/Tech-Journal/wiki/Net330%E2%80%90TechJournal1)  
 
+Week 3: 9/9/24  
+> [Class 3A: Class Notes](https://docs.google.com/document/d/1m8K-FeSZlpfQeD9UeoeNJGvNjEms5BiEOgCwPMD82U0/edit)  
+> [Class 3A: Tech Journal](https://github.com/ConnorEast/Tech-Journal/wiki/Net330%E2%80%90TechJournal2)  
+
 
 
