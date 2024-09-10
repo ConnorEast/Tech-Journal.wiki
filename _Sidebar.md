@@ -9,4 +9,4 @@ Links:
 ### [Champlain](https://github.com/ConnorEast/Tech-Journal/wiki/Champlain) 
 
  ### [ --> Spring 2024 - Champ](https://github.com/ConnorEast/Tech-Journal/wiki/Spring-2024-%E2%80%90-Champlain)  
- ### [ ---> Fall 2024 - Champ](https://github.com/ConnorEast/Tech-Journal/wiki/Fall-2024)
+ ### [ --> Fall 2024 - Champ](https://github.com/ConnorEast/Tech-Journal/wiki/Fall-2024)
