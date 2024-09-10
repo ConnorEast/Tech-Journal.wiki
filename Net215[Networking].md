@@ -11,7 +11,7 @@ Week 2: 9/2/24 --> 8/5/24
 > [Class 2B: Traceroute Observation Analysis](https://docs.google.com/document/d/1H2zz2BWSFkeFltShfaqIXVfKEGJ7mJsd95GYMunzEYg/edit)  
   
 Week 3: 9/9/24 --> 8/12/24    
-> [Class 2A: Week 3 class notes](https://docs.google.com/document/d/1ATTc_FlHglK-0KHTR-T82fLySELvvQVQEMQhcsQ0IUQ/edit)  
-> [Class 2A: ARP Observation Lab](https://docs.google.com/document/d/1kFxqfpozqpn8EZ2OExQpEQ5dwGUpJwnEHakIykWQgu8/edit)  
-> [Class 2B: ]() 
-> [Class 2B: ]()
+> [Class 3A: Week 3 class notes](https://docs.google.com/document/d/1ATTc_FlHglK-0KHTR-T82fLySELvvQVQEMQhcsQ0IUQ/edit)  
+> [Class 3A: ARP Observation Lab](https://docs.google.com/document/d/1kFxqfpozqpn8EZ2OExQpEQ5dwGUpJwnEHakIykWQgu8/edit)  
+> [Class 3B: ]() 
+> [Class 3B: ]()
