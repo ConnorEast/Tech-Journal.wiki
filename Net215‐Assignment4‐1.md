@@ -1,4 +1,4 @@
-**# Routing Internet Protocol (RIPV2):**  
+# **Routing Internet Protocol (RIPV2):**  
 ### Section 1: Describe the mechanisms that make RIP.  
 RIP, a distance vector protocol using UDP,  is used to transfer routing tables between localized routers. This means that each router will have a full list of all destinations and routers it knows. Then it broadcasts, periodically,  the full list to each of the routers directly connected to them.This allows all hosts to have the same routing path information (Brush).  
 ### Section 2: Describe RIP & Route Distance Metric.  
@@ -13,21 +13,23 @@ This process probably would use a realistic transient link as its main connector
 OSPF cost is essentially a protocol used to determine the shortest path available between networks. The calculation for cost is as follows: reference bandwidth /interface bandwidth (Arvey).  
 # Router Networking (OSPF / RIP):  
 <img width="334" alt="image" src="https://github.com/user-attachments/assets/b3b19158-3f48-4bd9-975d-3e050b5a709e">  
+>  
+  
 Question 1: How many hops to reach Burlington from SanFrancisco (RIP)  
->Total Hops: 5  
+> Total Hops: 5  
 > ---> Router to San Francisco;  
 > ---> San Francisco To Seattle;  
 > ---> Seattle to Chicago;  
 > ---> Chicago to Boston;  
 > ---> Boston to Burlington;  
-  
-Question 2: How many hops to reach Burlington from SanFrancisco (OSPF)
-> Total Hops: 6 (Cost: 105) 
-> ---> Router to San Francisco;
-> ---> San Francisco To Denver;
-> ---> Denver to Kansas;
-> ---> Kansas to NewYork;
-> ---> NewYork to Boston;
-> ---> Boston to Burlington;
+   
+Question 2: How many hops to reach Burlington from SanFrancisco (OSPF)  
+> Total Hops: 6 (Cost: 105)  
+> ---> Router to San Francisco;  
+> ---> San Francisco To Denver;  
+> ---> Denver to Kansas;  
+> ---> Kansas to NewYork;  
+> ---> NewYork to Boston;  
+> ---> Boston to Burlington;  
 
 
