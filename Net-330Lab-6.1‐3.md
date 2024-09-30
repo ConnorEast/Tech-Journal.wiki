@@ -1,22 +1,25 @@
-## Lab 1:  
+Assignment Specificaltions:  
+-- Configure IP addressing/gateways on all PC's.  
+-- Configure PAT on CC Border Router so that both subnet PC's can ping the BT server.  
+-- demonstrate that NAT is working by showing ip nat translation table.    
+-- Configure Static NAT on Border Router so that BT Server can access the Ireland Pub Web Server  
+-- Web Server is assigned a 192.168.7.0/24 address use Nat to set it to a 219.93.144.0 address for external use.  
+
+***
 
 
 
-### Deliverables:  
+
+## Lab 1 Deliverable:  
 ![proof](https://github.com/user-attachments/assets/6cf03478-d366-4834-b9ce-a22e82266cea)  
 
 
-## Lab 2:  
-
-
-
-
-### Deliverables:  
+## Lab 2 Deliverable:  
 ![proof2](https://github.com/user-attachments/assets/aaa1a380-5b96-4471-a4ee-be23367fdee4)  
   
 
 ## Lab 3:  
-Step1: Using the IP table in the corner set the IP space and router information for each of the machines on the network. Routers are already configured. 
+Routers were preconfigured. Devices needed to have IP's assigned to them.
 ![image](https://github.com/user-attachments/assets/25860055-9814-483f-a445-b696aa3503fe)  
 Step 2: Configure PAT.
 
