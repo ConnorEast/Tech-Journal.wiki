@@ -14,7 +14,7 @@
 </div>
 <br>
 <p><b>Network Table used</b></p>
-<table>
+<table style="border:3px solid black;">
   <tr>
     <th>Vlan Name</th>
     <th>Vlan #</th>
