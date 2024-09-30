@@ -125,7 +125,7 @@
 </table>
 
 <br>
-<p><b>Cisco Access Switch 1 commands</b></p>
+<p><b>Cisco Access Switch 2 commands</b></p>
 <table>
 <tr><td>
 <p> >East-Admin>enable</p>
