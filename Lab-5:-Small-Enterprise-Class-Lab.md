@@ -74,25 +74,25 @@
 <p>> switch (config-if)# ip address 10.10.6.1 255.255.255.0</p>
 <p>> switch (config-if)# no shut</p>
 <p>> switch (config-if)#exit</p>
-
+</tr></td><tr><td>
 <p>> switch (config)# int vlan 100</p>
 <p>> switch (config-if)# ip address 10.10.0.1 255.255.254.0</p>
 <p>> switch (config-if)# ip helper-address 10.10.6.2</p>
 <p>> switch (config-if)# no shut</p>
 <p>> switch (config-if)#exit</p>
-
+</tr></td><tr><td>
 <p>> switch (config)# int vlan 110</p>
 <p>> switch (config-if)# ip address 10.10.2.1 255.255.254.0</p>
 <p>> switch (config-if)# ip helper-address 10.10.6.2</p>
 <p>> switch (config-if)# no shut</p>
 <p>> switch (config-if)#exit</p>
-
+</tr></td><tr><td>
 <p>> switch (config)# int vlan 120</p>
 <p>> switch (config-if)# ip address 10.10.4.1 255.255.254.0</p>
 <p>> switch (config-if)# ip helper-address 10.10.6.2</p>
 <p>> switch (config-if)# no shut</p>
 <p>> switch (config-if)#exit</p>
-
+</tr></td><tr><td>
 <p>> switch (config)# int vlan 130</p>
 <p>> switch (config-if)# ip address 10.10.7.1 255.255.255.0</p>
 <p>> switch (config-if)# ip helper-address 10.10.6.2</p>
