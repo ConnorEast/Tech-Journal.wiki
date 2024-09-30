@@ -20,9 +20,12 @@ Step1: Using the IP table in the corner set the IP space and router information 
 ![image](https://github.com/user-attachments/assets/25860055-9814-483f-a445-b696aa3503fe)  
 Step 2: Configure PAT.
 
-
-
-
-
+Major Commands:  
+---> "ip nat inside source list 1 interface fastethernet0/1 overload"  
+---> "sh ip nat stat"  
+---> "show ip nat translations"  
+---> "show access-lists"  
+---> "ip nat inside source static 192.168.7.6 219.93.144.15"  
 
 ### Deliverables:  
+![image](https://github.com/user-attachments/assets/363807c2-0bfe-4401-a2bf-f80abecf4e2a)
