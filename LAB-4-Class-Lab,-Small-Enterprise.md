@@ -1,7 +1,13 @@
 
 <html>
 <body>
-## Equipment used
+<p></b>Equipment used</b><p>
+<div>
+<ul>
+<li></li>
+<li></li>
+<li></li>
+</div>
 <table>
   <tr>
     <th>Vlan Name</th>
