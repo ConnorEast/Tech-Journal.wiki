@@ -2,7 +2,7 @@
 <html>
 <body>
 <p><b>Equipment used</b><p>
-<div style="border:3px solid black;">
+<div styles="border:3px solid black;">
 <ul>
 <li>1 Cisco CORE Switch </li>
 <li>2 Cisco Access Switches (3750s)</li>
