@@ -123,3 +123,7 @@
 </table>
 
 <h3>Deliverables</h3>
+<h4>A1: Proper Leasing: </h4>
+![image](https://github.com/user-attachments/assets/9c7fe355-c0c1-403e-a112-7eb64a65157a)
+<h4>A2: ICMP ping subnet: </h4>
+![image](https://github.com/user-attachments/assets/6189cc51-25bc-42f7-9966-602b221e554d)
