@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/6d1ef732-f850-49d7-898b-ba0ab65c4709)
+
 Assignment Specificaltions:  
 -- Configure IP addressing/gateways on all PC's.  
 -- Configure PAT on CC Border Router so that both subnet PC's can ping the BT server.  
@@ -32,3 +35,4 @@ Major Commands:
 
 ### Deliverables:  
 ![image](https://github.com/user-attachments/assets/363807c2-0bfe-4401-a2bf-f80abecf4e2a)
+
