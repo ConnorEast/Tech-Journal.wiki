@@ -12,6 +12,7 @@
 <li>4 Ethernet Cables</li>
 <li>1 Power Strip</li>
 </div>
+<br>
 <p><b>Network Table used</b><p>
 <table>
   <tr>
