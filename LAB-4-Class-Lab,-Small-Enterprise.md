@@ -2,7 +2,7 @@
 <html>
 <body>
 <p><b>Equipment used</b><p>
-<table">
+<table>
 <tr><th><ul>
 <li>1 Cisco CORE Switch </li>
 <li>2 Cisco Access Switches (3750s)</li>
@@ -77,7 +77,8 @@
 </table>
 <br>
 <p><b>Cisco Core Switch commands</b></p>
-<div> 
+<table>
+<tr><th>
 <p>General Notes: Do not go into startup wizard -- If there is already data on the switch, run the command ‘write erase’ then ‘reload’</p>
 <p> >Switch[config]# hostname East-MLS</p>
 <p> > East-MLS(config)#ip routing</p>
@@ -96,7 +97,8 @@
 <p> >East-MLS(config-if)#switchport mode access</p>
 <p> >East-MLS(config-if)#switchport mode encapsulation dot1q</p>
 <p> >East-MLS(config-if)#switchport mode trunk</p>
-</div>
+</tr></th>
+</table>
 
 
 
