@@ -1,7 +1,7 @@
 
 <html>
 <body>
-<p></b>Equipment used</b><p>
+<p><b>Equipment used</b><p>
 <div>
 <ul>
 <li>1 Cisco CORE Switch </li>
@@ -12,6 +12,7 @@
 <li>4 Ethernet Cables</li>
 <li>1 Power Strip</li>
 </div>
+<p><b>Network Table used</b><p>
 <table>
   <tr>
     <th>Vlan Name</th>
