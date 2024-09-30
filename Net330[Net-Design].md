@@ -17,5 +17,8 @@ Week 4:
   
 Week 5:  
 >[Lab 5](https://github.com/ConnorEast/Tech-Journal/wiki/Lab-5:-Small-Enterprise-Class-Lab)  
+  
+Week 6:  
+>[Lab 6](https://github.com/ConnorEast/Tech-Journal/wiki/Net-330Lab-6.1%E2%80%903)
 
 
