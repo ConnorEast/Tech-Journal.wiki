@@ -65,6 +65,7 @@
 <li>Default: 10.10.6.0 - 10.10.6.254</li>
 </ul>
 ![image](https://github.com/user-attachments/assets/406296bf-f267-4c2c-a612-726c9ec238bd)
+</br>
 <h3><b>CLI Commands</b></h3>
 <h4><b>Vlan IP Assignments</b></h4>
 <table>
@@ -98,6 +99,27 @@
 <p>> switch (config-if)# ip helper-address 10.10.6.2</p>
 <p>> switch (config-if)# no shut</p>
 <p>> switch (config-if)#exit</p>
-
 </td></tr>
 </table>
+
+<h4><b>Enabling Routing</b></h4>
+<table>
+<tr><td>
+<p>> Switch# Conf t </p>
+<p>> switch (config)# ip routing </p>
+<p>> switch(config)# router rip </p>
+<p>> switch(config-router)# version 2 </p>
+</tr></td>
+</table>
+
+<h4><b>Config North Switch</b></h4>
+<table>
+<tr><td>
+<p>> Switch# Conf t </p>
+<p>> switch (config)# ip routing </p>
+<p>> switch(config)# router rip </p>
+<p>> switch(config-router)# version 2 </p>
+</tr></td>
+</table>
+
+<h3>Deliverables</h3>
