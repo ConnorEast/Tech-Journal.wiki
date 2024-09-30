@@ -4,9 +4,13 @@
 <p></b>Equipment used</b><p>
 <div>
 <ul>
-<li></li>
-<li></li>
-<li></li>
+<li>1 Cisco CORE Switch </li>
+<li>2 Cisco Access Switches (3750s)</li>
+<li>1 Windows Desktop</li>
+<li>2 Kali VMs</li>
+<li>One Console Cable</li>
+<li>4 Ethernet Cables</li>
+<li>1 Power Strip</li>
 </div>
 <table>
   <tr>
