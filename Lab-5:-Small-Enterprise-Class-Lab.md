@@ -64,3 +64,40 @@
 <li>Counseling: 10.10.7.1 - 10.10.7.254</li>
 <li>Default: 10.10.6.0 - 10.10.6.254</li>
 </ul>
+![image](https://github.com/user-attachments/assets/406296bf-f267-4c2c-a612-726c9ec238bd)
+<h3><b>CLI Commands</b></h3>
+<h4><b>Vlan IP Assignments</b></h4>
+<table>
+<tr><td>
+<p>> Switch#Conf t</p>
+<p>> switch (config)# int vlan 1</p>
+<p>> switch (config-if)# ip address 10.10.6.1 255.255.255.0</p>
+<p>> switch (config-if)# no shut</p>
+<p>> switch (config-if)#exit</p>
+
+<p>> switch (config)# int vlan 100</p>
+<p>> switch (config-if)# ip address 10.10.0.1 255.255.254.0</p>
+<p>> switch (config-if)# ip helper-address 10.10.6.2</p>
+<p>> switch (config-if)# no shut</p>
+<p>> switch (config-if)#exit</p>
+
+<p>> switch (config)# int vlan 110</p>
+<p>> switch (config-if)# ip address 10.10.2.1 255.255.254.0</p>
+<p>> switch (config-if)# ip helper-address 10.10.6.2</p>
+<p>> switch (config-if)# no shut</p>
+<p>> switch (config-if)#exit</p>
+
+<p>> switch (config)# int vlan 120</p>
+<p>> switch (config-if)# ip address 10.10.4.1 255.255.254.0</p>
+<p>> switch (config-if)# ip helper-address 10.10.6.2</p>
+<p>> switch (config-if)# no shut</p>
+<p>> switch (config-if)#exit</p>
+
+<p>> switch (config)# int vlan 130</p>
+<p>> switch (config-if)# ip address 10.10.7.1 255.255.255.0</p>
+<p>> switch (config-if)# ip helper-address 10.10.6.2</p>
+<p>> switch (config-if)# no shut</p>
+<p>> switch (config-if)#exit</p>
+
+</td></tr>
+</table>
