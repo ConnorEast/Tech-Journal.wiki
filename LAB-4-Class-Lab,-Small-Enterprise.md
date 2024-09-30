@@ -78,7 +78,7 @@
 <br>
 <p><b>Cisco Core Switch commands</b></p>
 <table>
-<tr><th>
+<tr><td>
 <p>General Notes: Do not go into startup wizard -- If there is already data on the switch, run the command ‘write erase’ then ‘reload’</p>
 <p> >Switch[config]# hostname East-MLS</p>
 <p> > East-MLS(config)#ip routing</p>
@@ -97,10 +97,58 @@
 <p> >East-MLS(config-if)#switchport mode access</p>
 <p> >East-MLS(config-if)#switchport mode encapsulation dot1q</p>
 <p> >East-MLS(config-if)#switchport mode trunk</p>
-</tr></th>
+</tr></td>
+</table>
+<br>
+<p><b>Cisco Access Switch 1 commands</b></p>
+<table>
+<tr><td>
+<p> >Router: Enable</p>
+<p> >Switch[config]# hostname East-Clinic</p>
+<p> >eastClinic>enable</p>
+<p> >eastClinic#show run</p>
+<p> >eastClinic(config)#interface GigabitEthernet1/0/1</p>
+<p> >eastClinic(config-if)#no switchport access vlan 300</p>
+<p> >eastClinic(config-if)#switchport trunk encapsulation dot1q</p>
+<p> >eastClinic(config-if)#switchport mode trunk</p>
+<p> >eastClinic(config-if)#no shut</p>
+<p> >eastClinic(config-if)#exit</p>
+<p> >eastClinic(config)#interface GigabitEthernet1/0/2</p>
+<p> >eastClinic(config-if)#switchport mode access</p>
+<p> >eastClinic(config-if)#switchport access vlan 300</p>
+<p> >eastClinic(config-if)#no shut</p>
+<p> >eastClinic(config-if)#exit</p>
+<p> >eastClinic(config)#exit</p>
+<p> >eastClinic#copy run</p>
+
+</tr></td>
 </table>
 
-
+<br>
+<p><b>Cisco Access Switch 1 commands</b></p>
+<table>
+<tr><td>
+<p> >East-Admin>enable</p>
+<p> >East-Admin#show run</p>
+<p> >East-Admin#conf t</p>
+<p> >East-Admin(config)#interface GigabitEthernet1/0/1</p>
+<p> >East-Admin(config-if)#no switchport access vlan 310</p>
+<p> >East-Admin(config-if)#no switchport trunk allowed vlan 1</p>
+<p> >East-Admin(config-if)#$llowed vlan 1,100,110,200,210,300,310,400,410</p>
+<p> >East-Admin(config-if)#exit</p>
+<p> >East-Admin(config)#interface GigabitEthernet1/0/2</p>
+<p> >East-Admin(config-if)#$rt trunk allowed vlan 100,110,200,210,300,310,400,410</p>
+<p> >East-Admin(config-if)#exit</p>
+<p> >East-Admin(config)#interface GigabitEthernet1/0/1</p>
+<p> >East-Admin(config-if)#exit</p>
+<p> >East-Admin(config)#interface GigabitEthernet1/0/2</p>
+<p> >East-Admin(config-if)#switchport access vlan 310</p>
+<p> >East-Admin(config-if)#no shut</p>
+<p> >East-Admin(config-if)#exit</p>
+<p> >East-Admin(config)#exit</p>
+<p> >East-Admin#show run</p>
+</tr></td>
+</table>
 
 
 
