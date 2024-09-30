@@ -13,7 +13,7 @@
 <li>1 Power Strip</li>
 </div>
 <br>
-<p><b>Network Table used</b><p>
+<p><b>Network Table used</b></p>
 <table>
   <tr>
     <th>Vlan Name</th>
@@ -75,7 +75,29 @@
     <td>192.168.50.0/24</td>
   </tr>
 </table>
-
+<br>
+<p><b>Cisco Core Switch commands</b></p>
+<div> 
+<p>Do not go into startup wizard</p>
+<p>If there is already data on the switch, run the command ‘write erase’ then ‘reload’</p>
+<p>Switch[config]# hostname East-MLS</p>
+<p>East-MLS(config)#ip routing</p>
+<p>int vlan300 </p>
+<p>ip address 192.168.30.1 255.255.255.0</p>
+<p>no shut</p>
+<p>int vlan310</p>
+<p>ip address 192.168.31.1 255.255.255.0</p>
+<p>no shut</p>
+<p>East-MLS(config)# vlan 300</p>
+<p>East-MLS(config-vlan)# name EastClinic</p>
+<p>East-MLS(config)# vlan 310</p>
+<p>East-MLS(config-vlan)# name EastAdmin</p>
+<p>East-MLS(config)#interface <interface name></p>
+<p>East-MLS(config-if)#switchport access vlan 310</p>
+<p>East-MLS(config-if)#switchport mode access</p>
+<p>East-MLS(config-if)#switchport mode encapsulation dot1q</p>
+<p>East-MLS(config-if)#switchport mode trunk</p>
+</div>
 
 
 
