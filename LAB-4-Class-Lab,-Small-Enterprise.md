@@ -2,7 +2,7 @@
 <html>
 <body>
 <p><b>Equipment used</b><p>
-<div>
+<div style="border:3px solid black;">
 <ul>
 <li>1 Cisco CORE Switch </li>
 <li>2 Cisco Access Switches (3750s)</li>
@@ -14,7 +14,7 @@
 </div>
 <br>
 <p><b>Network Table used</b></p>
-<table styles="border:3px solid black;">
+<table>
   <tr>
     <th>Vlan Name</th>
     <th>Vlan #</th>
