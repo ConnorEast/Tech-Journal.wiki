@@ -15,5 +15,8 @@ Week 3:
 > [Class 3A: ARP Observation Lab](https://docs.google.com/document/d/1kFxqfpozqpn8EZ2OExQpEQ5dwGUpJwnEHakIykWQgu8/edit)  
 
 Week 4:  
-> [Class Notes A](https://docs.google.com/document/d/1oujwYCmFnk3w4YCJkk5MyL_JGvyG-NsgMC7udkrnCf8/edit)
+> [Class Notes A](https://docs.google.com/document/d/1oujwYCmFnk3w4YCJkk5MyL_JGvyG-NsgMC7udkrnCf8/edit)  
 > [Lab 4-1](https://github.com/ConnorEast/Tech-Journal/wiki/Net215%E2%80%90Assignment4%E2%80%901)  
+
+Week 5:
+> [Lab 5-1 Subnetting](https://docs.google.com/document/d/17-JvlmGgkBk-x4bfENu-5Bdb1Dsjw16Un_OUQMhdbh8/edit)
