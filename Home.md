@@ -1,11 +1,6 @@
 ## Welcome to the tech journal of Connor East.  
- Below will be two links, one section will be too my work from CCV (Community college of Vermont) and Champlain College Respectively.  
+ My name is Connor East. I am a current Champlain College Cybersecurity Student who originally attended CCV for his associate's degree in computer informatics. Below is a link to my Champlain github.  
   
-  
-> [Community College of Vermont](https://github.com/ConnorEast/Tech-Journal/wiki/CCV).  
-
-
-
 > [Champlain College](https://github.com/ConnorEast/Tech-Journal/wiki/Champlain).    
 
 
