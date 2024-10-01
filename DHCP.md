@@ -1,4 +1,7 @@
+# Dynamic Host Configuration Protocol (DHCP):   
 
+Definition: A Network Protocol responsible for the allocation of IP addresses contained in a specified schema. It uses the seventh Layer of the OSI model and uses ports 68 and 67 respectively.  
+Usage: Typically used for larger networks where new device IP’s would need to be allocated on the fly to ensure each device has connectivity to the net. Some small networks will use it as well; however, in larger corporations it's a necessity.  
 ## Attack Vector 1: DHCP Spoofing [AITM]  
 > Attackers may set up their own devices to be a spoofed version of the DHCP server on a secondary network. An example would be someone goes to StarBucks and forces traffic to redirect to their DHCP server thus stealing passed Credentials. This works by sending DORA packets so they go through a provided adversary owned DNS server. ([MITRE](https://attack.mitre.org/techniques/T1557/003/))  
 > The Answer to DHCP Spoofing is known as DHCP Snooping. DHCP Snooping ios a security feature which allows switches to check whether or not a DORA packet is being sent from the appropriate device to the appropriate device. It does this by confirming the IP and Mac address of the sender and comparing it against the actual message. Another way to prevent this would be to use DHCP reservations. ([CodeSpindle](https://www.codespindle.com/Ethical/dhcp-spoofing.html#:~:text=DHCP%20snooping%3A%20This%20network%20security%20feature%20allows%20switches,limit%20the%20potential%20damage%20from%20a%20successful%20attack.))   
