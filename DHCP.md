@@ -1,4 +1,4 @@
-# Dynamic Host Configuration Protocol (DHCP):   
+# **Dynamic Host Configuration Protocol (DHCP):**   
 
 Definition: A Network Protocol responsible for the allocation of IP addresses contained in a specified schema. It uses the seventh Layer of the OSI model and uses ports 68 and 67 respectively.  
 >  
@@ -6,7 +6,7 @@ Definition: A Network Protocol responsible for the allocation of IP addresses co
 Usage: Typically used for larger networks where new device IP’s would need to be allocated on the fly to ensure each device has connectivity to the net. Some small networks will use it as well; however, in larger corporations it's a necessity.  
 
 ***
-Given DHCP’s usage in the field of networking it is important to understand the vulnerabilities associated with it and how individuals may take advantage of the vulnerabilities present to attack a network  
+> ** _Given DHCP’s usage in the field of networking it is important to understand the vulnerabilities associated with it and how individuals may take advantage of the vulnerabilities present to attack a network_ **  
 ***
 
 ## Attack Vector 1: DHCP Spoofing [AITM]  
