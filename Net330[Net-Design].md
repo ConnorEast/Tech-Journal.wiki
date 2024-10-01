@@ -13,7 +13,8 @@ Week 3:
 > [Class 3A: Tech Journal](https://github.com/ConnorEast/Tech-Journal/wiki/Net330%E2%80%90TechJournal2)  
   
 Week 4:
-> [Lab 4](https://github.com/ConnorEast/Tech-Journal/wiki/LAB-4-Class-Lab,-Small-Enterprise)
+> [Lab 4](https://github.com/ConnorEast/Tech-Journal/wiki/LAB-4-Class-Lab,-Small-Enterprise)  
+>[Routing Notes](https://github.com/ConnorEast/Tech-Journal/wiki/Net330-%E2%80%90-Routing-and-Routing-Protocols)  
   
 Week 5:  
 >[Lab 5](https://github.com/ConnorEast/Tech-Journal/wiki/Lab-5:-Small-Enterprise-Class-Lab)  
