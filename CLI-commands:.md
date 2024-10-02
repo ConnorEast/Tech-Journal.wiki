@@ -25,23 +25,13 @@
     <td>Accesses the interface of fastethernet 0/0. This by proxy allows for the implementation of IP space.</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
     <td>Router(config) #</td>
     <td>interface range fa0/0-6</td>
     <td>Access the first 6 FA ports for further configuration</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
+    <td>Router(config) #</td>
+    <td>int vlan [vlan #]</td>
     <td></td>
   </tr>
   <tr>
@@ -58,10 +48,15 @@
     <td></td>
     <td></td>
     <td></td>
+  </tr>
+  <tr>
+    <td>Any</td>
+    <td>exit</td>
+    <td>Brings you to the previous menu.</td>
   </tr>
 </table>
 
-<h2>Higher Level Setup CLI commands</h2>
+<h2>Higher Level Setup / assignment CLI commands</h2>
 <table>
 <tr>
     <th>CLI Section</th>
@@ -75,18 +70,23 @@
   </tr>
   <tr>
     <td></td>
-    <td></td>
-    <td></td>
+    <td>switchport access vlan 100</td>
+    <td>Sets a specified port / port range to be subject to rules relating to vlan 100. This includes ip specifications and is used for DHCP allocation.</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Router#</td>
+    <td>"show ip int" &OR "show ip interface"</td>
+    <td>this shows all configured interfaces and their leased IP address space.</td>
   </tr>
+<tr>
+<td> Router# </td>
+<td> show ip int br | inc Vlan </td>
+<td> This command shows all current VLAN configurations relating to the interfaces present on the router.</td>
+</tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Router#</td>
+    <td>copy run start</td>
+    <td>This saves a copy of the current status of the router.</td>
   </tr>
 </table>
 </body>
