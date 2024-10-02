@@ -32,7 +32,7 @@
   <tr>
     <td>Router(config) #</td>
     <td>int vlan [vlan #]</td>
-    <td></td>
+    <td>Goes to the setup interface of the Vlan allowing for further modifications.</td>
   </tr>
   <tr>
     <td>Router(config) #</td>
@@ -96,9 +96,9 @@
 <h2> DHCP/DNS commands
 <table>
 <tr>
-<th> </th>
-<th></th>
-<th></th>
+    <th>CLI Section</th>
+    <th>CLI command</th>
+    <th>Purpose</th>
 </tr>
 <tr>
 <td> Router(config-if)  </td>
