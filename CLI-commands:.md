@@ -35,9 +35,9 @@
     <td></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
+    <td>Router(config) #</td>
+    <td>router rip</td>
+    <td>transfers you to the routing section</td>
   </tr>
   <tr>
     <td></td>
@@ -69,6 +69,11 @@
     <td>Sets the ip of a specified port / vlan to a specified network ID.</td>
   </tr>
   <tr>
+<td>switch(config-router)# <td>
+<td>version 2</td>
+<td>This sets RIP to Version 2 which may fix potential issues.</td>
+  </tr>
+  <tr>
     <td></td>
     <td>switchport access vlan 100</td>
     <td>Sets a specified port / port range to be subject to rules relating to vlan 100. This includes ip specifications and is used for DHCP allocation.</td>
@@ -87,7 +92,24 @@
     <td>Router#</td>
     <td>copy run start</td>
     <td>This saves a copy of the current status of the router.</td>
-  </tr>
 </table>
+<h2> DHCP/DNS commands
+<table>
+<tr>
+<th>
+<th>
+<th>
+</tr>
+<tr>
+<td> Router(config-if)  </td>
+<td>ip helper-address 10.10.6.2 </td>
+<td>When set on Vlans, it helps identify a singular ip space all devices should communicate with for IP allocation regardless of network.</td>
+</tr>
+
+</table>
+
+
+
+
 </body>
 </html>
