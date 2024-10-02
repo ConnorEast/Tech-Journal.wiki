@@ -69,7 +69,7 @@
     <td>Sets the ip of a specified port / vlan to a specified network ID.</td>
   </tr>
   <tr>
-<td>switch(config-router)# <td>
+<td>switch(config-router)# </td>
 <td>version 2</td>
 <td>This sets RIP to Version 2 which may fix potential issues.</td>
   </tr>
