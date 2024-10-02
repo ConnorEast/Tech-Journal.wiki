@@ -96,9 +96,9 @@
 <h2> DHCP/DNS commands
 <table>
 <tr>
-<th>
-<th>
-<th>
+<th> </th>
+<th></th>
+<th></th>
 </tr>
 <tr>
 <td> Router(config-if)  </td>
