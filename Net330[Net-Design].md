@@ -18,10 +18,10 @@ Week 4:
 > [Routing Notes](https://github.com/ConnorEast/Tech-Journal/wiki/Net330-%E2%80%90-Routing-and-Routing-Protocols)  
   
 Week 5:  
-> [Lab 5](https://github.com/ConnorEast/Tech-Journal/wiki/Lab-5:-Small-Enterprise-Class-Lab)  
+> [Lab 5: Small Enterprise Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Lab-5:-Small-Enterprise-Class-Lab)  
   
 Week 6:  
-> [Lab 6](https://github.com/ConnorEast/Tech-Journal/wiki/Net-330Lab-6.1%E2%80%903)
+> [Lab 6: NAT assignment](https://github.com/ConnorEast/Tech-Journal/wiki/Net-330Lab-6.1%E2%80%903)
   
 Week 7:  
-> [lab 7](https://github.com/ConnorEast/Tech-Journal/wiki/Net-330Lab-7)  
+> [lab 7: DHCP Relay Hardware Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Net-330Lab-7)  
