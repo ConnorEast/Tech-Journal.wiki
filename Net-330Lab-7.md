@@ -18,7 +18,7 @@
 </tr><tr>
 <td>(config)#</td>
 <td>int vlan 1</td>
-</tr>ip address 153.104.1.0 255.255.255.0<tr>
+</tr><tr>
 <td>(config-if)#</td>
 <td>no shut</td>
 </tr><tr>
