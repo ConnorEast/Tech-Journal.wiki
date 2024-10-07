@@ -22,5 +22,6 @@ Week 5:
   
 Week 6:  
 > [Lab 6](https://github.com/ConnorEast/Tech-Journal/wiki/Net-330Lab-6.1%E2%80%903)
-
-
+  
+Week 7:  
+> [lab 7](https://github.com/ConnorEast/Tech-Journal/wiki/Net-330Lab-7)  
