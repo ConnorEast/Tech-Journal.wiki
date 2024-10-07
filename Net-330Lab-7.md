@@ -4,7 +4,7 @@
 <img width="433" styles="margin:0 auto;" alt="image" src="https://github.com/user-attachments/assets/bd801ea9-8341-4992-8761-209fa3048eb5">
 <h2>Class Hardware Lab Goal:</h2>
 <table><tr>
-<td>Configure VLAN so that the booted kali linux devices in different IP spaces can ping one another. Then connect it to an external Ethernet port to gain access to an external IP's web page.</td>
+<td>Configure VLAN capabilities on the distribution switch so that the booted kali Linux devices, in different IP spaces, can ping one another. Then connect it to an external Ethernet port to gain access to an external IP's web page.</td>
 </tr></table>
 <h3>Equipment Used in Class Lab:</h3>
 <table><tr>
