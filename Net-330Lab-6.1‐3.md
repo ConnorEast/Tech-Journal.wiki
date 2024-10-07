@@ -27,6 +27,8 @@ Routers were preconfigured. Devices needed to have IP's assigned to them.
 Step 2: Configure PAT.
 
 Major Commands:  
+> ---> "ip route 30.0.0.0 255.0.0.0 20.0.0.1" _Allows for internal networs to access an external 20.0.0.1 address_  
+> ---> "access-list 1 permit 192.168.0.0 0.0.0.255" _This command allows for internal networks to access the external test pool_  
 > ---> "ip nat inside source list 1 interface fastethernet0/1 overload"  
 > ---> "sh ip nat stat"  
 > ---> "show ip nat translations"  
