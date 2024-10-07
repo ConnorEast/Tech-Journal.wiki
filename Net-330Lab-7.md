@@ -10,7 +10,7 @@
 <table><tr>
 <td>1. Multi-Layer Switch; 1.Switch; 5 Ethernet Cables; 2 Kali Linux devices; Web Server</td>
 </tr></table>
-</br>
+<br>
 <h4>Distribution Switch Commands:</h4>
 <table><tr>
 <th>Router Section:</th>
