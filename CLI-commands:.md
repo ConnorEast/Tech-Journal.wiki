@@ -108,8 +108,64 @@
 
 </table>
 
+<h2>Configuring NAT [Network Address Translation]</h2>
+<table>
+  <tr>
+    <th>CLI Section</th>
+    <th>CLI command</th>
+    <th>Purpose</th>
+  </tr><tr>
+<td>(config)#</td>
+<td>interface serial 0/0/0</td>
+<td>After setting interfaces, you must confirm the serial ports have addresses leased. The command used to access the interface is as such</td>
+</tr><tr>
+<td>(config-if)#</td>
+<td>clock rate 64000</td>
+<td> </td>
+</tr><tr>
+<td>(config-if)#</td>
+<td>bandwidth 64</td>
+<td> </td>
+</tr><tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr><tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr><tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr><tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr><tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr><tr>
+<td> </td>
+<td> </td>
+<td> </td>
+</tr>
 
 
 
+</table
+<h2>Configuring PAT [Port Address Translation]</h2>
+<table>
+  <tr>
+    <th>CLI Section</th>
+    <th>CLI command</th>
+    <th>Purpose</th>
+  </tr>
+
+
+
+
+</table
 </body>
 </html>
