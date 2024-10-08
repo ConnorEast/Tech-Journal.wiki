@@ -121,11 +121,11 @@
 </tr><tr>
 <td>(config-if)#</td>
 <td>clock rate 64000</td>
-<td> </td>
+<td>This sets the data transfer rate for the serial cabling to 64000</td>
 </tr><tr>
 <td>(config-if)#</td>
 <td>bandwidth 64</td>
-<td> </td>
+<td></td>
 </tr><tr>
 <td> </td>
 <td> </td>
