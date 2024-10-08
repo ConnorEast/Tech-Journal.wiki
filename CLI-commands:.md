@@ -125,11 +125,11 @@
 </tr><tr>
 <td>(config-if)#</td>
 <td>bandwidth 64</td>
-<td></td>
+<td>This command sets the bandwidth of the serial cable to 64.</td>
 </tr><tr>
-<td> </td>
-<td> </td>
-<td> </td>
+<td>(config)#</td>
+<td>ip nat pool [insert-pool-name] [Public-facing-IP] [Public-facing-IP] 255.0.0.0</td>
+<td>sets the ip face for the wens ips</td>
 </tr><tr>
 <td> </td>
 <td> </td>
