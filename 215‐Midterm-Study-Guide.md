@@ -45,12 +45,12 @@
   
 **Question 3:** why do we need layer 2 and layer 3 address resolution?     
    
-**Answer 3:**   
+**Answer 3:** Without layer 2 address resolution, for IEEE802 Mac Addresses, Devices wouldn't be able to route data back to the original recipient. Without layer 3 address resolution, IP based, devices would not be able to communicate outside of their networks.  
    
   
 **Question 4** What is ARPs order of request?    
    
-**Answer 4:**   
+**Answer 4:** Source device wants to send a IP datagram. Device must decide if it is on the network or off the network. If it is on the network it broadcasts asking for the mac address of the destination IP. If it is on a distant network it broadcasts the default gateways mac address. Originally query uses the mac address FF:FF:FF:FF:FF:FF   
    
   
 **Question 5:** ARP general message Format:   
