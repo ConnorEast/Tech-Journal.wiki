@@ -61,5 +61,30 @@
 **Question 6:** ARP and Default Gateway   
    
 **Answer 6:**   
-
+   
   
+**Question 7:** ARP Bandwidth and performance issues:   
+   
+**Answer 7:**   
+   
+  
+**Question 8:** What is ARP caching:  
+   
+**Answer 8:**   
+   
+  
+**Question 9:** What security concerns are associated with MAC spoofing   
+   
+**Answer 9:**   
+    
+  
+**Question 10:** What security concerns are associated with ARP spoofing   
+   
+**Answer 10:**  
+     
+  
+**Question 11:** General ARP spoofing Mitigation Methods   
+   
+**Answer 11:**  
+ 
+***
