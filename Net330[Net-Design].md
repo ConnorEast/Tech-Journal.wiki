@@ -25,3 +25,4 @@ Week 6:
   
 Week 7:  
 > [lab 7: DHCP Relay Hardware Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Net-330Lab-7)  
+> [Pre-Midterm study guide](https://github.com/ConnorEast/Tech-Journal/wiki/Net330%E2%80%90MidtermNotes)
