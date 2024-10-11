@@ -32,3 +32,19 @@
 **Answer 5:** Encapsulation is the process of appending data at each layer of the osi model. This is essentially how packets are created and is done to confirm the packets have all of the neccessary information for internal and external routing.  
 
 ***
+## Ethernet & ARP:  
+**Question 1:** Frame Format:   
+  
+**Answer 1:** A frame format is the way in which a packet is organized. The first 6 bytes are the destination address, the Second 6 bytes are the source address and the final 2 bytes states what's in the header.   
+   
+  
+**Question 2:** MAC address format and OUI.     
+   
+**Answer 2:** MAC addresses are written in hex. the first 3 bytes are the OUI, Organization Unit Identifier, while the final 3 are used to uniquely identify the device.  
+   
+  
+**Question 3:** why do we need layer 2 and layer 3 address resolution?     
+   
+**Answer 3:**   
+
+  
