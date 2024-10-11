@@ -46,5 +46,20 @@
 **Question 3:** why do we need layer 2 and layer 3 address resolution?     
    
 **Answer 3:**   
+   
+  
+**Question 4** What is ARPs order of request?    
+   
+**Answer 4:**   
+   
+  
+**Question 5:** ARP general message Format:   
+   
+**Answer 5:**   
+   
+  
+**Question 6:** ARP and Default Gateway   
+   
+**Answer 6:**   
 
   
