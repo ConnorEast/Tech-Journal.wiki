@@ -148,3 +148,21 @@
 
 ***  
   
+**Question 1:** IPv6 Formatting:     
+   
+**Answer 1:** Version, Traffic Class, Flow Label, Payload Length, Next Header, Hop limit, Source Address, Destination Address. 
+   
+  
+**Question 2:** IPv6 Standard Subnetting:      
+   
+**Answer 2:** There is no set standard. Generally subnetting an IPv6 is not neccessary as it has a total of  eighteen quintillion hosts on a /24. However should you subnet it is the same as IPv4 
+   
+  
+**Question 3:** IPv6 Header and differences with IPv4         
+   
+**Answer 3:**  128 bits to IPv4s 32 Header. IPv6 is consistent and therefore faster. IPv6 is less complicated header wise.
+   
+  
+**Question 4** Creating an IPv6 address using SLACC/EUI-64   
+   
+**Answer 4:** SLACC [Stateless Address Autoconfiguration] assigns a host IP by getting a net ID from the local router and appending it to the begining of the IP [Often Mac Address, could also be random]. ---> EUI-64 setsa FEFE in between the mac address and the ipv6 address in order to differentiate between the two sections of the 64 bit address field. Example: MAC ---> 02-OC-42-FE-FE-28-79-45 <---IP
