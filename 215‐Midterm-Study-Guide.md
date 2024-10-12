@@ -88,6 +88,7 @@
 **Answer 11:** Use MAC to Port mapping, use switch features that protect against ARP spoofing, use static IP to MAC mapping, Dynamic ARP inspection/DHCP spoofing. 
  
 ***
+## IPv4:  
 **Question 1:** Important IP functions     
    
 **Answer 1:** Layer 3 protocol which allows for communication between devices on separate networks. Without an IP devices wouldn't be able to send packets back to the recipient. The major functions are; Addressing, Routing, Fragmentation and reasembly (Layer 1/2).  
@@ -127,6 +128,7 @@
    
 **Answer 8:** Interior: RIP [Routing internet protocol], OSPF [Open Shortest Path First], ISIS ----> Exterior: BGP [Border Gateway Protocol]  
 ***
+## NAT:  
 **Question 1:** Purpose of NAT:     
    
 **Answer 1:** Allows private IP's to access external content while bouncing any traffic that did not begin from inside the network.   
@@ -147,7 +149,7 @@
 **Answer 4:** Sets IP's equal to a specific port on a public network so that external to internal routing is possible. Typically this would be used in order to create / set a front facing web browser.   
 
 ***  
-  
+  ## IPv6:  
 **Question 1:** IPv6 Formatting:     
    
 **Answer 1:** Version, Traffic Class, Flow Label, Payload Length, Next Header, Hop limit, Source Address, Destination Address. 
