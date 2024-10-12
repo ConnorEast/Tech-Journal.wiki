@@ -167,4 +167,37 @@
   
 **Question 4** Creating an IPv6 address using SLACC/EUI-64   
    
-**Answer 4:** SLACC [Stateless Address Autoconfiguration] assigns a host IP by getting a net ID from the local router and appending it to the begining of the IP [Often Mac Address, could also be random]. ---> EUI-64 setsa FEFE in between the mac address and the ipv6 address in order to differentiate between the two sections of the 64 bit address field. Example: MAC ---> 02-OC-42-FE-FE-28-79-45 <---IP
+**Answer 4:** SLACC [Stateless Address Autoconfiguration] assigns a host IP by getting a net ID from the local router and appending it to the begining of the IP [Often Mac Address, could also be random]. ---> EUI-64 setsa FEFE in between the mac address and the ipv6 address in order to differentiate between the two sections of the 64 bit address field. Example: MAC ---> 02-OC-42-FE-FE-28-79-45 <---IP  
+
+***
+
+
+## Test Prep Questions:
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-9a9dd3bf-7fff-55f4-3972-5ab374f65483"><div dir="ltr" style="margin-left:0pt;" align="left">
+1. “Layer 4 of the OSI model is” [Dataling, application,. Transport, network]Answer: “Transport”
+--
+2. “If you ping 8.8.8.8 from a skiff pc, what is the destination mac address of the icmp packet”Answer: “The skiff halls router Mac Address”
+3. “Router operate at which OSI model” [Network, data link, transport, application]Answer: “Network”
+4. “The first 24 bits of a mac address identify“ [Nic manufacturer, network ID, serial adapter]Answer: “The Nic Manufacturer”
+5. “Computer A “Arps” for computer B’s Address. What would the mac address be in the request”Answer: FF;FF;FF;FF;FF;FF;FF
+6. “How many bytes are in a mac address”Answer: “6”
+7. “Which of the following is not a benefit of the layered protocol model”Answer: Design focuses on all aspects of communication in one protocol.
+8. “True/false; the attacker must change the MAC address of their NIC in an ARP spoofing Attack”Answer: False
+9. “Indirect delivery of a packet requires” [Broadcast, Routing, Switching, DHCP]Answer: Routing
+10. “What information is not required in a routing table entry” [Network Address, Next Hop, Subnet Mask, Port Number]Answer: Port Number
+11. “Routing Protocols are used for”Answer: Sharing information between routers to build dynamic routing tables.
+12. “If using rip, what path will a packet take to get between west and east campus”Answer: Whichever takes less hops
+13. “Which of the following is not true of NAT” [Occurs on layer 3, Remaps IP space. Modifies, layer 3 boundary, uses private addresses]Answer: It does not require the use of private addresses
+14. A common form of NAT that shares a single IP for many private IP clients is called Answer: PAT (Port Access Translation)
+15. How many bits are in an IPv6 Address: [48, 32, 128, 96]Answer: 128
+16. The ___ Protocol broadcasts a full routing table every 30-60s [Rip, Ospf, NDP, BGP]Answer: RIP
+17. What is the dotted decimal subnet mask that represents /25Answer: 255.255.255.128
+18. What is the 16-bit subnet ID of the IPv6 address 2620:E4:C00:12:44:123:4657:f9Answer:  12
+19.Given 129.170.34.0/23, what is the last usable IP”Answer: 129.170.35.254
+20. True/False, am IPv6 base header has fewer fields then an IPv4 AddressAnswer: True
+
+</div></b><!--EndFragment-->
+</body>
+</html>
