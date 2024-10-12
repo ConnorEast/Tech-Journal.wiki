@@ -88,3 +88,60 @@
 **Answer 11:** Use MAC to Port mapping, use switch features that protect against ARP spoofing, use static IP to MAC mapping, Dynamic ARP inspection/DHCP spoofing. 
  
 ***
+**Question 1:** Important IP functions     
+   
+**Answer 1:** Layer 3 protocol which allows for communication between devices on separate networks. Without an IP devices wouldn't be able to send packets back to the recipient. The major functions are; Addressing, Routing, Fragmentation and reasembly (Layer 1/2).  
+   
+  
+**Question 2:** IP header Fields     
+   
+**Answer 2:** Version, Header Length, Type of Service  , Total Length, Identification, IP Flags, Fragment OFfset, TTL, Protocol, Header Checksum, Source Address, Destination Address, IP option.
+   
+  
+**Question 3:** Time to Live (TTL)      
+   
+**Answer 3:** upon each successful or unsuccessful hop, the TTL ticks down. Once it hits 0 then the packet    
+   
+  
+**Question 4** Routing Princibles    
+   
+**Answer 4:**    
+   
+  
+**Question 5:** Routing Tables    
+   
+**Answer 5:**   
+   
+  
+**Question 6:** Need for Routing Protocols   
+   
+**Answer 6:**   
+   
+  
+**Question 7:** Distance Vector VS Link state Routing Protocol  
+   
+**Answer 7:**   
+   
+  
+**Question 8:** Interior VS Exterior Gateway routing protocols.  
+   
+**Answer 8:** 
+***
+**Question 1:** Purpose of NAT:     
+   
+**Answer 1:**    
+   
+  
+**Question 2:** Functions of NAT'ing router:      
+   
+**Answer 2:**   
+   
+  
+**Question 3:** IP masquerading:      
+   
+**Answer 3:**   
+   
+  
+**Question 4** Port-Address-Translation:    
+   
+**Answer 4:**    
