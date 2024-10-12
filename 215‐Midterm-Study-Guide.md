@@ -55,36 +55,36 @@
   
 **Question 5:** ARP general message Format:   
    
-**Answer 5:**   
+**Answer 5:** 16:Hard Address Type, 16: Protocol Address Type, 8: Header length, 8: Paddr Length, 16: Operation, 31: Sender HADDR, 16: Sender HADDR 16: Sender PADDR,16 Sender PADDR,16: Target HADDR,31: Target HADDR, 31: Target PADDR.  
    
   
 **Question 6:** ARP and Default Gateway   
    
-**Answer 6:**   
+**Answer 6:** Communication on a secondary network requires the mac address of the default gateway. ARP will send out a message with a MAC address of FF:FF:FF:FF:FF:FF  
    
   
 **Question 7:** ARP Bandwidth and performance issues:   
    
-**Answer 7:**   
+**Answer 7:** While ARP messages are not large they do cause performance issues as it requires constant broadcasting which eats up the CPU.  
    
   
 **Question 8:** What is ARP caching:  
    
-**Answer 8:**   
+**Answer 8:** ARP Caching is the proccess of saving pre-routed location into the table per jump, this effectively decreases the broadcasting needs required.   
    
   
 **Question 9:** What security concerns are associated with MAC spoofing   
    
-**Answer 9:**   
+**Answer 9:** Bypassing MAC based security rules, Impersonation, Denial of Service attacks, and redirecting traffic.   
     
   
 **Question 10:** What security concerns are associated with ARP spoofing   
    
-**Answer 10:**  
+**Answer 10:** Someone sets their IP to a legitimate server so that their device can recieve traffic intended for the original recipient. 
      
   
 **Question 11:** General ARP spoofing Mitigation Methods   
    
-**Answer 11:**  
+**Answer 11:** Use MAC to Port mapping, use switch features that protect against ARP spoofing, use static IP to MAC mapping, Dynamic ARP inspection/DHCP spoofing. 
  
 ***
