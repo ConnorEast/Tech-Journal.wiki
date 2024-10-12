@@ -100,22 +100,22 @@
   
 **Question 3:** Time to Live (TTL)      
    
-**Answer 3:** upon each successful or unsuccessful hop, the TTL ticks down. Once it hits 0 then the packet    
+**Answer 3:** upon each successful or unsuccessful hop, the TTL ticks down. Once it hits 0 then the packet will be dropped to save bandwidth. If linux/MAC TTL is 64, If windows TTL is 128.  
    
   
 **Question 4** Routing Princibles    
    
-**Answer 4:**    
+**Answer 4:** The governing concepts and strategies for determining the most efficient, reliable and scalable network environment.   
    
   
 **Question 5:** Routing Tables    
    
-**Answer 5:**   
+**Answer 5:** Routers have tables which contain the following information for all devices connected and functional on the network: Network address, subnet mask, next hop, interface. In some cases hop count and route preference may also be in the table  
    
   
 **Question 6:** Need for Routing Protocols   
    
-**Answer 6:**   
+**Answer 6:** Without routing protocols devices could only communicate on their central network. Even then on the network traffic would be incredibly congested.  
    
   
 **Question 7:** Distance Vector VS Link state Routing Protocol  
@@ -125,23 +125,26 @@
   
 **Question 8:** Interior VS Exterior Gateway routing protocols.  
    
-**Answer 8:** 
+**Answer 8:** Interior: RIP [Routing internet protocol], OSPF [Open Shortest Path First], ISIS ----> Exterior: BGP [Border Gateway Protocol]  
 ***
 **Question 1:** Purpose of NAT:     
    
-**Answer 1:**    
+**Answer 1:** Allows private IP's to access external content while bouncing any traffic that did not begin from inside the network.   
    
   
 **Question 2:** Functions of NAT'ing router:      
    
-**Answer 2:**   
+**Answer 2:** IP remaping, modifying network address information, routing said IP in and out of network.  
    
   
 **Question 3:** IP masquerading:      
    
-**Answer 3:**   
+**Answer 3:** Changes the layer 3 IP address header to a public IP so that routing can occur. It also keeps a note of the device that asked the question so that it can properly return the data to the recipient.  
    
   
-**Question 4** Port-Address-Translation:    
+**Question 4** Port-Address-Translation [PAT]:    
    
-**Answer 4:**    
+**Answer 4:** Sets IP's equal to a specific port on a public network so that external to internal routing is possible. Typically this would be used in order to create / set a front facing web browser.   
+
+***  
+  
