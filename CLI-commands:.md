@@ -129,43 +129,53 @@
 </tr><tr>
 <td>(config)#</td>
 <td>ip nat pool [insert-pool-name] [Public-facing-IP] [Public-facing-IP] 255.0.0.0</td>
-<td>sets the ip face for the wens ips</td>
+<td>sets the ip face for the outfacing web connection</td>
 </tr><tr>
-<td> </td>
-<td> </td>
-<td> </td>
+<td>(config)#</td>
+<td>ip route [Destination-Address] [Subnet-Mask] [Next-Hop]</td>
+<td>This command manually configures and edits a specified routing table in order to tell it to send traffic meant for the destination address to a specified hop location (in this case a serial connector)</td>
 </tr><tr>
-<td> </td>
-<td> </td>
-<td> </td>
+<td>(Config-if)#</td>
+<td>ip nat inside</td>
+<td>This command translates IP's from public to private so external devices can communicate with internal devices</td>
 </tr><tr>
-<td> </td>
-<td> </td>
-<td> </td>
+<td>(Config-if)#</td>
+<td>ip nat outside</td>
+<td>This command translates IP's from private to public so internal devices can contact external devices.</td>
 </tr><tr>
-<td> </td>
-<td> </td>
-<td> </td>
-</tr><tr>
-<td> </td>
-<td> </td>
-<td> </td>
+<td>(config)#</td>
+<td>ip nat inside source static [Private-IP] [Public-IP]</td>
+<td>this command forces nat to use the static public-IP of X when the private IP wishes to communicate with a device on another network.</td>
 </tr>
-
-
-
-</table
+</table>
 <h2>Configuring PAT [Port Address Translation]</h2>
 <table>
   <tr>
     <th>CLI Section</th>
     <th>CLI command</th>
     <th>Purpose</th>
-  </tr>
+  </tr><tr>
+<td>(config)#</td>
+<td>ip route 0.0.0.0 0.0.0.0 [Gateway-IP]</td>
+<td>This sets all traffic as being able to access the default route/Gateway</td>
+</tr><tr>
+<td>(config)#</td>
+<td>ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0</td>
+<td> This creates an IP pool of a singular IP for devices to be able to pool from. </td>
+</tr><tr>
+<td>(config)#</td>
+<td>access-list 1 permit [Private-IP] [Reflected-SubMask]</td>
+<td>This command states that the Private-IP space should be added to a list of IP's.</td>
+</tr><tr>
+<td>(config)#</td>
+<td>ip nat inside source list 1 pool test overload</td>
+<td>This command takes the contents of your "access-list" [the private IP space] and sets it to use the pool created for its outgoing network.</td>
+</tr><tr>
+<td>#</td>
+<td>Show ip nat translations</td>
+<td>This command shows all of the IPs that have communicated with outgoing networks and on what port they have communicated from</td>
+</tr>
 
-
-
-
-</table
+</table>
 </body>
 </html>
