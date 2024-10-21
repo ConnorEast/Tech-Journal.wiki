@@ -1,17 +1,16 @@
-## Unit 1 -  
-
-***
-## Unit 2 -  
-### Section 1:
-### Section 2:
-### Section 3:
-### Section 4: Lipids
 <!DOCTYPE html>
 <html>
 <body>
+<h2> Unit 1 - Basics </h2>
+
+<hr>
+<h2>Unit 2 -  Macronutrients</h3>
+<h3> Section 1: Carbohydrates</h3>
+<h3> Section 2: Lipids </h3>
+
 <h5>Major Classes of Lipids</h5>
 <table><tr><td>
-<b>Triglycerides</b>: [essential fatty acid] - 3 carbon, 2 oxygen - Difficult to break down based on chain size
+<b>Triglycerides</b>: [essential fatty acid] - 3 carbon, 2 oxygen - Difficult to break down based on chain size  
 
 <b>Phospholipids</b>: [Non-essential fatty acid.] - Creates & Repairs cell membranes, assists in fat transportation in Blood. 
 
@@ -44,19 +43,19 @@ Bile: Keeps fats dispersed in particles increasing surface area.
 </td></tr></table>
 
 <h5>Identify the function of lipoproteins</h5>
-<table><tr><td>
+<table><tr><td><ul><li>
 Lipoproteins are water-soluble structures which are meant to transfer lipids through the bloodstream.
-</td></tr></table>
+</li></ul></td></tr></table>
 
 <h5>Describe gallstones and strategies for dietary management</h5>
-<table><tr><td>
+<table><tr><td><ul><li>
 Gallstones are hardened deposits of bile located in the gallbladder which consists of Cholesterol. 
-</td></tr></table>
+</li></ul></td></tr></table>
 
 <h5>Lipid consumption patterns. —> List recommended fat and cholesterol intake</h5>
-<table><tr><td>
+<table><tr><td><ul><li>
 Americans consume approximately 80g of fat per day.  Fat should be 20-35% of your daily intake. 80 * 9 = 720. 720/2000*10 = 36%
-</td></tr></table>
+</li></ul></td></tr></table>
 
 <h5> Distinguish between HDL and LDL </h5>
 <table><tr><td>
