@@ -94,6 +94,48 @@ The sources of fats for fitness are: Plasma Free fatty acids (ffas), Intramuscul
 </td></tr></table>
 
 <h5>Describe dietary fat recommendations for athletes.</h5>
-</td></tr></table>
+<table><tr><td>
  20-35% of energy should supplement an athlete's fat needs. Athletes should focus on Monounsaturated fatty acids & Omega-3 Fatty Acids
-</td></tr></table></body></html>
+</td></tr></table>
+
+<h3> Section 3: Proteins</h3>
+<h5>Primary function of proteins in the body:</h5>
+<table><tr><td><ul>
+<li><b>Structural:</b> Building material for cells and tissues;</li>
+<li><b></b></li>
+<li><b></b></li>
+<li><b></b></li>
+<li><b></b></li>
+<li><b></b></li>
+<li><b></b></li>
+</ul></td></tr></table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body></html>
+
