@@ -8,13 +8,6 @@
 ### Section 4: Lipids
 <!DOCTYPE html>
 <html>
-<head>
-<style>
-b {
-  color: red;
-}
-</style>
-</head>
 <body>
 <h5>Major Classes of Lipids</h5>
 <table><tr><td>
@@ -25,6 +18,18 @@ b {
 <b>Sterols</b>: [Non-essential fatty acid.] - multiple rings of carbon atoms, typical form: Cholesterol
 </td></tr></table>
 
+<h5>Fatty Acid differences</h5>
+<table><tr>
+<td>Saturated:/td> <td>Saturated with hydrogens,</td></tr>
+<td>Monosaturated:</td> <td>Has only a singular double bond linking two carbon atoms</td></tr>
+<td>Polyunsaturated:</td> <td>Has more than one double bond in the hydrocarbon chains</td></tr>
+</td></tr></table>
+
+
+<h5>TransFats</h5>
+<table><tr>
+<td>Description:/td> <td>A monounsaturated fat which has been chemically manipulated to introduce a double bond.</td></tr>
+<td>Differences:</td> <td><ul><li>Hydrogen atoms added to an unsaturated fatty food.</li><li>Increases risk of cardiovascular disease</li><li>Reduces the oxidation and rancidity of the product.</li></ul></td></tr> </table>
 
 
 <h5>Major steps in lipid digestion and absorption:</h5>
