@@ -9,7 +9,11 @@
 <!DOCTYPE html>
 <html>
 <head>
-<style> b{color: red;}</style>
+<style>
+b {
+  color: red;
+}
+</style>
 </head>
 <body>
 <h5>Major Classes of Lipids</h5>
