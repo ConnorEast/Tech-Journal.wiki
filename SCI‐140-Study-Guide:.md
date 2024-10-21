@@ -102,21 +102,72 @@ The sources of fats for fitness are: Plasma Free fatty acids (ffas), Intramuscul
 <h5>Primary function of proteins in the body:</h5>
 <table><tr><td><ul>
 <li><b>Structural:</b> Building material for cells and tissues;</li>
-<li><b></b></li>
-<li><b></b></li>
-<li><b></b></li>
-<li><b></b></li>
-<li><b></b></li>
-<li><b></b></li>
+<li><b>Enzyme:</b> Speeds up chemical reactions</li>
+<li><b>Transport:</b> moves substances in and out of cells</li>
+<li><b>Movement:</b> contracts muscles.</li>
+<li><b>Regulation:</b> adjusts cell activity</li>
+<li><b>Receptor:</b> binds molecules</li>
+<li><b>Defense:</b> assists in immune responses</li>
 </ul></td></tr></table>
 
+<h5>Chemical Structure of an Amino Acid</h5>
+<table><tr><td>
+Central carbon connected to an acid group, An amino group and an R group. R groups change which differentiates between different amino acids. Nitrogen is the main thing to look out for
+</td></tr></table>
+ 
+<h5>Essential Versus Non Essential</h5>
+<table><tr>
+<td> 9 Essential: 
+<ol><li>Histidine</li><li>Isoleucine</li><li>Leucine</li><li>Lysine</li><li>Methionine</li><li>Phenylalanine</li></td>
+<td>11 Non-Essential: <ol><li>Alanine</li><li>Aspartic Acid</li><liasparagine></li><li>Glutanic Acid</li><li>Serine</li><li>Arginine</li><li>Cysteine</li><li>Glutamine</li><li>Glycine</li><li>Proline</li><li>Tysonine</li></ol></td>
+</tr></table>
+<table><tr><td>Amino Acids can be used to form compounds.
+<ul>
+<li>Creatine: Used for ATP recycling</li>
+<li>Melanin: Pigmentation.</li>
+<li>Serotonin: Neurotransmitter / mood regulation.</li>
+<li>Epinephrine: Adrenaline</li>
+<li>Histamine: Immune response chemical.</li>
+</ul>
+</td></tr></table>
 
+<h5>Basic steps of protein synthesis:</h5>
+<table><tr><td>
+Step 1: DNA unwinds inside a nucleus in order to expose the gene region.
+Step 2: Messenger RNA copies the gene instructions to move the instruction. Occurs in nucleus.
+Step 3: RNA moves from nucleus to cytoplasm to locate ribosomes.
+Step 4: Ribosomes translate and read the RNA instruction.
+Step 5: Each Transfer RNA locates and collects particular amino acids.
+Step 6: Amino acids are delivered to the ribosome
+Step 7:  Once the creation of the protein has been completed, the polypeptide is released
+</td></tr></table>
 
+<h5>Foods with Complete/incomplete proteins:</h5>
+<table><tr><td>
+<b>Complete Protein:</b> contains all essential amino acids to support deposition of protein in tissue.
+<ul>
+<li>Soy</li>
+<li>Animal Meat</li>
+<li>Quinoa</li>
+<li>Egg white</li>
+</ul>
+<b>Incomplete Protein:</b> lacks/(inadequate-amount-of) one or more essential amino acids.
+<ul>
+<li>The limiting amino acid is the most concerning as it is the one with the lowest quantity</li>
+<li>Most plant sources</li></ul>
+</td></tr></table>
 
+<h5>Dietary Protein Recommendation</h5>
+<table><tr><td><ul>
+<li>10-35% of total kcals</li>
+<li>0.8 g/kg of body weight</li>
+<li>Used for growth + Recovery</li>
+</ul></td></tr></table>
 
-
-
-
+<h5>How are proteins digested in the digestive tract:</h5>
+<table><tr><td>
+pepsin breaks down proteins into smaller polypeptides. The trypsin and chymotrypsin breaks down say polypeptides into smaller peptide ands amino acids. When Di/tri-ceptides encounter microvilli, they are broken down further.
+</td></tr></table>
 
 
 
