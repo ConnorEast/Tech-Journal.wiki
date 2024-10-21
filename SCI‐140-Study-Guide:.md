@@ -8,7 +8,7 @@
 <h3> Section 1: Carbohydrates</h3>
 <h3> Section 2: Lipids </h3>
 
-<h5>Major Classes of Lipids</h5>
+<h5>Three Major Classes of Lipids</h5>
 <table><tr><td>
 <b>Triglycerides</b>: [essential fatty acid] - 3 carbon, 2 oxygen - Difficult to break down based on chain size  
 
@@ -24,6 +24,14 @@
 <td>Polyunsaturated:</td> <td>Has more than one double bond in the hydrocarbon chains</td></tr>
 </td></tr></table>
 
+<h5>Function of lipids</h5>
+<table><tr><td><ul>
+<li><b>Lipids:</b> Source of food energy:</li>
+<li><b>Lipids:</b> Needed for the absorption of fat-soluble vitamins:</li>
+<li><b>Body Fat:</b> Increases Energy reserve</li>
+<li><b>Body Fat:</b> Regulates body function</li>
+<li><b>Body Fat:</b> Used for body Insulation:</li>
+</ul></td></tr></table>
 
 <h5>TransFats</h5>
 <table><tr>
