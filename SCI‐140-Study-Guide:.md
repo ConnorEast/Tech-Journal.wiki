@@ -21,7 +21,7 @@
 <h5>Fatty Acid differences</h5>
 <table><tr>
 <td>Saturated:/td> <td>Saturated with hydrogens,</td></tr>
-<td>Monosaturated:</td> <td>Has only a singular double bond linking two carbon atoms</td></tr>
+<td>Monosaturated:</td> <td>Has only a singular double bond linking two carbon atoms</td></tr><tr>
 <td>Polyunsaturated:</td> <td>Has more than one double bond in the hydrocarbon chains</td></tr>
 </td></tr></table>
 
