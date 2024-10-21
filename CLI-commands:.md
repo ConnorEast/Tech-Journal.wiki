@@ -175,7 +175,25 @@
 <td>Show ip nat translations</td>
 <td>This command shows all of the IPs that have communicated with outgoing networks and on what port they have communicated from</td>
 </tr>
-
 </table>
+<hr>
+<h2>Configuring OSPF</h2>
+
+<table>
+  <tr>
+    <th>CLI Section</th>
+    <th>CLI command</th>
+    <th>Purpose</th>
+  </tr>
+  <tr>
+    <td>#(config)</td>
+    <td>router ospf [Insert-Instance]</td>
+    <td>This command enables OSPF on a router. Where it states [Insert-Instance] replace that with a number such as 1</td>
+  </tr>
+  <tr>
+    <td>#(config-router)</td>
+    <td>network [destination-network] [inverted-CIDR] area 0</td>
+    <td>This command enables the destination address to be routed to as it is a member of area 0. area is simply a location to state where devices can listen and talk to each other</td>
+  </tr>
 </body>
 </html>
