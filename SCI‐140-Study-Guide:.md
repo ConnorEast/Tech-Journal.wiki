@@ -6,10 +6,25 @@
 ### Section 2:
 ### Section 3:
 ### Section 4: Lipids
-
 <!DOCTYPE html>
-<h5>Major steps in lipid digestion and absorption:</h5>
+<html>
+<head>
+<style> b{color: red;}</style>
+</head>
 <body>
+<h5>Major Classes of Lipids</h5>
+<table><tr><td>
+<b>Triglycerides</b>: [essential fatty acid] - 3 carbon, 2 oxygen - Difficult to break down based on chain size
+
+<b>Phospholipids</b>: [Non-essential fatty acid.] - Creates & Repairs cell membranes, assists in fat transportation in Blood. 
+
+<b>Sterols</b>: [Non-essential fatty acid.] - multiple rings of carbon atoms, typical form: Cholesterol
+</td></tr></table>
+
+
+
+<h5>Major steps in lipid digestion and absorption:</h5>
+
 <table><tr><td>
 <b>Step 1</b>: Inactive lipase in your mouth gets mixed with food.
 
@@ -65,4 +80,4 @@ The sources of fats for fitness are: Plasma Free fatty acids (ffas), Intramuscul
 <h5>Describe dietary fat recommendations for athletes.</h5>
 </td></tr></table>
  20-35% of energy should supplement an athlete's fat needs. Athletes should focus on Monounsaturated fatty acids & Omega-3 Fatty Acids
-</td></tr></table>
+</td></tr></table></body></html>
