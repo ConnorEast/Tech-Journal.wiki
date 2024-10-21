@@ -1,0 +1,68 @@
+## Unit 1 -  
+
+***
+## Unit 2 -  
+### Section 1:
+### Section 2:
+### Section 3:
+### Section 4: Lipids
+
+<!DOCTYPE html>
+<h5>Major steps in lipid digestion and absorption:</h5>
+<body>
+<table><tr><td>
+<b>Step 1</b>: Inactive lipase in your mouth gets mixed with food.
+
+<b>Step 2</b>: When the inactive lipase enters your stomach becomes activated allowing for some minor lipid breakdown
+
+<b>Step 3</b>: The pancreas creates pancreatic lipase which is used in conjunction with the bile in the small intestine to increase digestion.
+Bile: Keeps fats dispersed in particles increasing surface area.
+</td></tr></table>
+
+<h5>Identify the function of lipoproteins</h5>
+<table><tr><td>
+Lipoproteins are water-soluble structures which are meant to transfer lipids through the bloodstream.
+</td></tr></table>
+
+<h5>Describe gallstones and strategies for dietary management</h5>
+<table><tr><td>
+Gallstones are hardened deposits of bile located in the gallbladder which consists of Cholesterol. 
+</td></tr></table>
+
+<h5>Lipid consumption patterns. —> List recommended fat and cholesterol intake</h5>
+<table><tr><td>
+Americans consume approximately 80g of fat per day.  Fat should be 20-35% of your daily intake. 80 * 9 = 720. 720/2000*10 = 36%
+</td></tr></table>
+
+<h5> Distinguish between HDL and LDL </h5>
+<table><tr><td>
+<b>LDL</b>: Low-Density Lipoproteins: Carries cholesterol to cells, more = <CVD%
+<b>HDL</b>: High-Density Lipoproteins: Carries cholesterol from tissue to the liver. Less = <CVD%
+</td></tr></table>
+<h5>Risk factors for developing cardiovascular disease:</h5>
+<table><tr><td>
+NonModifiable Risk Factors: Family History, Age, race, being male.
+Modifiable Risk Factors: Hypertension, Diabetes mellitus, High blood cholesterol [LDL], Excess Body Fat, Physical inactivity, Tobacco use, Untreated sleep apnea.
+</td></tr></table>
+<h5>Summarize dietary and lifestyle factors that reduce the risk of atherosclerosis</h5>
+<table><tr><td>
+Limit Saturated Fat intake: less than 10% kcals;
+Limit Trans fats as much as possible;
+Consume 5-10% of total energy in omega 6 fatty acids
+Eat 8 ounces of cold water fatty fish per week
+Limit consumption of animal foods.
+</td></tr></table>
+
+
+<h5>Explain how fats stored in muscle and adipose tissue is used as an energy source during exercise</h5>
+<table><tr><td>
+<ul>
+<li>Hormone-Sensitive Lipase (HSL) facilitates the breakdown of adipose cell triglycerides into glycerol and FFA. FFA use is used for moderate-intensity physical activities. Major consideration is FFA is not stored in plasma.</li></ul>
+
+The sources of fats for fitness are: Plasma Free fatty acids (ffas), Intramuscular triglycerides, Plasma triglycerides, Chylomicrons, Very-low-density lipoprotein
+</td></tr></table>
+
+<h5>Describe dietary fat recommendations for athletes.</h5>
+</td></tr></table>
+ 20-35% of energy should supplement an athlete's fat needs. Athletes should focus on Monounsaturated fatty acids & Omega-3 Fatty Acids
+</td></tr></table>
