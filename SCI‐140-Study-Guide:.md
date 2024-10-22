@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
 <body>
-<h2>Enzymes:</h2>
+<h2>Terminology:</h2>
+<h3>Enzymes:</h3>
 <ul>
 <li>Amylase: <i>[Pancreatic / Salivary]</i>: Carbohydrate Digestion</li>
 <li>Lipase: <i>[Pancreatic / Inactive]</i>: Fat Digestion</li>
