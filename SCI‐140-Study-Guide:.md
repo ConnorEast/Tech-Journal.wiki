@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html>
 <body>
+<h2>Enzymes:</h2>
+<ul>
+<li>Amylase: <i>[Pancreatic / Salivary]</i>: Carbohydrate Digestion</li>
+<li>Lipase: <i>[Pancreatic / Inactive]</i>: Fat Digestion</li>
+<li>pepsin: Starts protein break down into polypeptides</li>
+<li>Typsin: Breaks down protein into tripeptides</li>
+<li>Chymotrypsin: Breaks down protein into tripetides</li>
+</ul>
+<hr>
 <h2> Unit 1 - Basics </h2>
 
 <hr>
