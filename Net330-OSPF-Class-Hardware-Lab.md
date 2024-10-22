@@ -50,9 +50,9 @@
 <td>West Router</td></tr>
 </table>
 <hr>
-<h3><b>DataCenter Notes</b></h3>
-<h4><b>Cli Commands:</b></h4>
-<h4><i>- Section 1: Define Vlans</i></h4>
+<h2><b>DataCenter Notes</b></h2>
+<h3><b>Cli Commands:</b></h3>
+<h3><i>- Section 1: Define Vlans</i></h3>
 <table><tr>
 <td>(Config-if)#</td>
 <td><ol><li>Ip address 10.17.1.2/29</li>
@@ -60,7 +60,7 @@
 <li>Ip address 10.17.1.33/30</li></ol></td></tr><tr>
 <td>(Config-if)#</td>
 <td>No shut</td></tr></table>
-<h4><i>- Section 2: Interface Setup</i></h4>
+<h3><i>- Section 2: Interface Setup</i></h3>
 <table><tr>
 <td>(config)#</td>
 <td>Interface ge1/0/1</td>
@@ -72,7 +72,7 @@
 <td>Interface ge1/0/3</td>
 <td>Switchport access vlan 120</td></tr>
 </table>
-<h4><i>- Section 3: OSPF Setup</i></h4>
+<h3><i>- Section 3: OSPF Setup</i></h3>
 <table>
 <tr><td>Switch(config)#</td>
 <td>router ospf 1</td></tr>
@@ -80,6 +80,6 @@
 <td>network 10.17.1.1 0.0.0.7 area 0
 </td></tr><tr>
 <td>Switch(config-router)#</td><td>network 10.17.1.20 0.0.0.3 area 0</td></tr><tr>
-<td>Switch(config-router)#</td><td>10.17.1.32 0.0.0.3 area 0</td>
+<td>Switch(config-router)#</td><td>10.17.1.32 0.0.0.3 area 0</td></table>
 </body>
 </html>
