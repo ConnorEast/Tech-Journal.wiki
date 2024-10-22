@@ -1,15 +1,13 @@
 <!DOCTYPE html>
 <html>
 <head>
-<style>
-b{color: #800000}
-</style>
+
 </head>
 <body>
 <h2>Terminology:</h2>
 <h3>Enzymes:</h3>
 <ul>
-<li><b>Amylase:</b> <i>[Pancreatic / Salivary]</i>: Carbohydrate Digestion</li>
+<li><b style="color:#800000">Amylase:</b> <i>[Pancreatic / Salivary]</i>: Carbohydrate Digestion</li>
 <li><b>Lipase:</b> <i>[Pancreatic / Inactive]</i>: Fat Digestion</li>
 <li><b>pepsin:</b> Starts protein break down into polypeptides</li>
 <li><b>Typsin:</b> Breaks down protein into tripeptides</li>
