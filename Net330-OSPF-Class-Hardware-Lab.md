@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<body>
+<div><h1>~~ Network Protocol 330: ~~</h1>
+<h6>Lab 8-1A OSPF Class Hardware Lab</h6></div>
+<hr>
+<h3><b>Network Diagram</b></h3>
+<img width="329" alt="image" src="https://github.com/user-attachments/assets/a6d5fa43-9c9f-4a17-a29c-5f384b8b518e">
+<table><tr><th>VLAN</th>
+<th>Network Name</th>
+<th>Net Address</th>
+<th>Subnet</th>
+<th>Slash</th>
+<th>Default</th>
+<th>Gateway Router </th></tr>
+<tr><td>100</td>
+<td>Border to DC</td>
+<td>10.17.1.0</td>
+<td>255.255.255.248</td>
+<td>/29</td>
+<td>10.17.1.1</td>
+<td>Border</td></tr>
+<tr><td>110</td>
+<td>East-Router2 to DC</td>
+<td>10.17.1.20</td>
+<td>255.255.255.252</td>
+<td>/30</td>
+<td>10.17.1.21</td>
+<td>East-Router</td></tr>
+<tr><td>120</td>
+<td>DC to WestRouter</td>
+<td>10.17.1.32</td>
+<td>255.255.255.252</td>
+<td>/30</td>
+<td>10.17.1.33</td>
+<td>Data Center Router</td></tr>
+<tr><td>130</td>
+<td>East</td>
+<td>10.17.20.0</td>
+<td>255.255.255.0</td>
+<td>/24</td>
+<td>10.17.20.1</td>
+<td>East Router</td></tr>
+<tr><td>140</td>
+<td>West</td>
+<td>10.17.40.0</td>
+<td>255.255.255.0</td>
+<td>/24</td>
+<td>10.17.40.1</td>
+<td>West Router</td></tr>
+</table>
+<hr>
+<h3><b>DataCenter Notes</b></h3>
+<h4><b>Cli Commands:</b></h4>
+<h5>- Section 1: Define Vlans</h5>
+<table><tr>
+<td>(Config-if)#</td>
+<td><ol><li>Ip address 10.17.1.2/29</li>
+<li>Ip address 10.17.1.22/30</li>
+<li>Ip address 10.17.1.33/30</li></ol></td></tr><tr>
+<td>(Config-if)#</td>
+<td>No shut</td></tr></table>
+</body>
+</html>
