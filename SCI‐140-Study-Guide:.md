@@ -6,6 +6,47 @@
 <hr>
 <h2>Unit 2 -  Macronutrients</h3>
 <h3> Section 1: Carbohydrates</h3>
+<h5>Brief Digestion:</h5>
+<table><tr><td>
+Starting in the mouth, carbohydrates are broken down by Salivary Amylase. Then it goes to the stomach where it is compressed. Following the stomach it goes to the small intestine where it is then further broken down by pancreatic Amylase before the maltase, sucrase, and lactase breaks down and absorbs the chemicals.
+</td></tr></table>
+<h5>Absorption:</h5>
+<table><tr><td>
+Monosaccharides are exclusively absorbed in the small intestine. Intestinal cells absorb glucose and galactose by active transport. Fructose is absorbed by facilitated diffusion. Monosaccharides are transported to the lived for conversion to glucose.
+</td></tr></table>
+<table><tr><td>
+<h5><b>Obesity Statistics:</b></h5>
+<ul>
+<li>41% of Americans are obese causing 173 billion US dollars. Americans consume an excess of calories from all foods.</li>
+</ul>
+</td></tr></table>
+<h5>Carbohydrate Loading:</h5>
+<table><tr><td>
+<ul>
+<li>Male Athletes: 50kcal/kg/day; Female: 45-50 kcal/kg/day</li>
+<li>Delays fatigue in Athletes participating in events lasting 90+ minutes</li>
+<li>3g’s of water are incorporated into muscle tissue along with each gram of glycogen.
+</li>
+<li>Athletes can delay reaching “the wall” by consuming 30-60g of carbohydrates per hour of activity.</li>
+</ul>
+</td></tr></table>
+
+<table><tr><td>
+<h5><b>Fiber Statistics:</b></h5>
+<ul>
+<li>For every 7g/day of dietary fiber, there may be a 9% reduced risk of cardiovascular disease</li>
+<li>Going beyond the recommended 25 g/38g does not provide additional benefit.</li>
+</ul>
+</td></tr></table>
+
+<b><i>To maintain muscle glycogen, athletes engaging in 1-3 hours / day of moderate to high-intensity exercise should consume 6 to 10 g of carbohydrate per kg of body weight daily.</i></b>
+
+
+
+
+
+
+
 <h3> Section 2: Lipids </h3>
 
 <h5>Three Major Classes of Lipids</h5>
