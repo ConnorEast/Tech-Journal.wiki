@@ -1,5 +1,10 @@
 <!DOCTYPE html>
 <html>
+<head>
+<style>
+b{color: #800000}
+</style>
+</head>
 <body>
 <h2>Terminology:</h2>
 <h3>Enzymes:</h3>
