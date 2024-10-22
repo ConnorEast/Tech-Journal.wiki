@@ -51,6 +51,7 @@
 </table>
 <hr>
 <h2><b>DataCenter Notes</b></h2>
+<div><i>This section doesn't function in the lab in packet tracer due to the fact that the router doesn't have switching functionality. The IP's must be assigned via ports for the packet tracer lab.</i></div>
 <h3><b>Cli Commands:</b></h3>
 <h3><i>- Section 1: Define Vlans</i></h3>
 <table><tr>
