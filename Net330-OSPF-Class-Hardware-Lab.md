@@ -82,5 +82,9 @@
 </td></tr><tr>
 <td>Switch(config-router)#</td><td>network 10.17.1.20 0.0.0.3 area 0</td></tr><tr>
 <td>Switch(config-router)#</td><td>10.17.1.32 0.0.0.3 area 0</td></table>
+<h2><b>East/West Router</b></h2>
+Step 1: Select the port interfaces which will be plugged in and set them equal to their respective and set their port interfaces = to the default gateway. Examples: East Router FA0/0 = IP address 10.17.1.21.
+Step 2: Confirm each interface is set to no shut
+Step 3: Configure OSPF using the NET ID and the reversed Subnet mask: Example - Network 10.0.17.1.21  0.0.0.7 area 0
 </body>
 </html>
