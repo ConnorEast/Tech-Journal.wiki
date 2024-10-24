@@ -224,11 +224,48 @@ pepsin breaks down proteins into smaller polypeptides. The trypsin and chymotryp
 </td></tr></table>
 
 
+<h5>Explain the importance of protein in Excersize:</h5>
+<table><tr><td>
+<b>Prior to exercise:</b>
+<ul><li>
+Protein and Carbohydrates should be eaten in tandem pre workout
+</li></ul>
+</td></tr><tr><td>
+<b>During Exercise:</b>
+<ul><li>Muscles lose protein during prolonged physical activity, </li>
+<li>Exercising while eating Carbs and protein has been shown to promote optimal recovery.</li>
+</ul>
+</td></tr><tr><td>
+<b>After Exercise:</b>
+<ul>
+<li>Muscle cells repair themselves by synthesizing new protein</li><li>Recommends .25 to .3g protein/kg body weight</li><li>Low-fat Chocolate milk is good.</li>
+</td></tr></table>
+
+<h5>Identify Protein Recommendations</h5>
+<table><tr><td><ul>
+<li><b>RDA:</b> 0.8 g/kg of Body Weight</li>
+<li><b>Endurance Athletes:</b> 1-1.6g/kg</li>
+<li><b>Strength Training:</b>1.6-2g/kg</li>
+</ul></td></tr></table>
+
+<h5>Choose your own adventure:</h5>
+<table><tr><td>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<ul>
 
 
 
 
 
+</ul>
+</td></tr></table>
 
 
 
