@@ -2,12 +2,12 @@
 <body>
 <h2>Challenge 1: Set up OSPF on the direct Network</h2>
 <h4><b>Setting up VLANS</b></h4>
-<table><th>
-<td>Router Section</td>
-<td>CLI Command</td>
-<td>Router Section</td>
-<td>CLI Command</td>
-</th>
+<table><tr>
+<th>Router Section</th>
+<th>CLI Command</th>
+<th>Router Section</th>
+<th>CLI Command</th>
+</tr>
 <tr>
 <td>router(config)#</td>
 <td>int vlan 5</td>
