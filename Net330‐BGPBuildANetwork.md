@@ -97,18 +97,34 @@
 <li>Router(config)#interface FastEthernet0/0</li>
 <li>Router(config-if)#ip address 192.168.1.2 255.255.255.252</li></ul></td></tr>
 <tr><td>Vermont ISP</td><td><ul>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>Router(config)# interface FastEthernet0/0</li>
+<li>Router(config-if)# ip address 192.168.1.1 255.255.255.252</li>
+<li>Router(config-if)# exit</li>
+<li>Router(config)# interface FastEthernet0/1</li>
+<li>Router(config-if)# ip address 192.168.2.1 255.255.255.252</li>
+<li>Router(config-if)# exit</li>
+<li>Router(config)# router bgp 1010</li>
+<li>Router(config-router)# bgp router-id 192.168.200.1</li>
+<li>Router(config-router)#neighbor 192.168.1.2 remote-as 2054</li>
+<li>Router(config-router)#neighbor 192.168.2.2 remote-as 3033</li>
+</ul></td></tr>
+<tr><td>BTV Router</td><td><ul>
+<li>Router(config)#int fa0/1</li>
+<li>Router(config-if)#ip address 192.168.2.2 255.255.255.252</li>
+<li>Router(config-if)# no shut</li>
+<li>Router(config-if)# exit</li>
+<li>Router(config)#ip route 0.0.0.0 0.0.0.0 192.168.2.1</li>
+<li>Router(config)#exit</li>
+<li>Router#write memory</li>
+<li>Router(config)#router ospf 1</li>
+<li>Router(config-router)#default-information originate</li>
+<li>Router(config-router)#exit</li>
+<li>Router(config)#router bgp 3033</li>
+<li>Router(config-router)#network 172.16.0.0 mask 255.255.255.0</li>
+<li>Router(config-router)#network 172.16.10.0 mask 255.255.255.0</li>
+<li>Router(config-router)#network 172.16.0.0 mask 255.255.255.252</li>
+<li>Router(config-router)#neighbor 192.168.2.1 remote-as 1010</li>
+<li>Router(config-router)#redistribute ospf 1</li>
 </ul></td></tr>
 
 
