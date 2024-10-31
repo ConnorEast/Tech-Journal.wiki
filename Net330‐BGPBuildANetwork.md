@@ -1,5 +1,7 @@
 <!DOCTYPE html><html>
 <body>
+![Build-a-Ne-Challenge2-BGP](https://github.com/user-attachments/assets/f060bd5d-e4c1-4f68-93af-5944c95f293f)
+
 <h2>Challenge 1: Set up OSPF on the direct Network</h2>
 <h4><b>Setting up VLANS</b></h4>
 <table><tr>
@@ -47,7 +49,7 @@
 <li>#network 172.16.0.0 255.255.255.0 area 0</li></ul></td></tr>
 </table>
 
-<h2><b>Challenge 2 Commands</b></h2>
+<h2><b>Challenge 2: Set up BGP</b></h2>
 <table><tr>
 <th>Device</th>
 <th>CLI Command</th></tr>
