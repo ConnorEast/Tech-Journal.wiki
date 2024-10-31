@@ -1,6 +1,7 @@
 <!DOCTYPE html><html>
 <body>
-![Build-a-Ne-Challenge2-BGP](https://github.com/user-attachments/assets/f060bd5d-e4c1-4f68-93af-5944c95f293f)
+
+![Build-a-Ne-Challenge2-BGP](https://github.com/user-attachments/assets/409e2770-1292-4439-8eaf-d5b752472490)
 
 <h2>Challenge 1: Set up OSPF on the direct Network</h2>
 <h4><b>Setting up VLANS</b></h4>
