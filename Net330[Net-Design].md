@@ -28,4 +28,7 @@ Week 7:
 > [Pre-Midterm study guide](https://github.com/ConnorEast/Tech-Journal/wiki/Net330%E2%80%90MidtermNotes)  
   
 Week 9:  
-> [Lab 9: OSPF Hardware Lab ](https://github.com/ConnorEast/Tech-Journal/wiki/Net330-OSPF-Class-Hardware-Lab)
+> [Lab 9: OSPF Hardware Lab ](https://github.com/ConnorEast/Tech-Journal/wiki/Net330-OSPF-Class-Hardware-Lab)  
+  
+Week 10:
+> [Lab 10](https://github.com/ConnorEast/Tech-Journal/wiki/Net330%E2%80%90BGPBuildANetwork)
