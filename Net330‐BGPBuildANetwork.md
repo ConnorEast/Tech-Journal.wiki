@@ -39,14 +39,14 @@
 <li>#network 172.16.6.0  0.0.0.255 area 0</li></ul></td></tr>
 <tr><td>BTV-Router</td> <td><ul>
 <li>#router ospf 1</li>
-<li>#network 172.16.0.0 255.255.255.0 area 0</li>
-<li>#network 172.16.10.0 255.255.255.0 area 0</li>
+<li>#network 172.16.0.0 0.0.0.255 area 0</li>
+<li>#network 172.16.10.0 0.0.0.255 area 0</li>
 </ul></td></tr>
 <tr><td>MTL-Router</td>
 <td><ul>
 <li>#router ospf 1</li>
-<li>#network 172.16.20.0 255.255.255.0 area 0</li>
-<li>#network 172.16.0.0 255.255.255.0 area 0</li></ul></td></tr>
+<li>#network 172.16.20.0 0.0.0.255 area 0</li>
+<li>#network 172.16.0.0 0.0.0.255 area 0</li></ul></td></tr>
 </table>
 
 <h2><b>Challenge 2: Set up BGP</b></h2>
