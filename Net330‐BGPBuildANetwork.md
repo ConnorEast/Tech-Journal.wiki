@@ -34,9 +34,9 @@
 <td>MultiLayer Switch</td>
 <td><ul>
 <li>#Router ospf 1</li>
-<li>#network 172.16.10.0 255.255.255.0 area 0</li>
-<li>#network 172.16.5.0 255.255.255.0 area 0</li>
-<li>#network 172.16.6.0 255.255.255.0 area 0</li></ul></td></tr>
+<li>#network 172.16.10.0 0.0.0.255 area 0</li>
+<li>#network 172.16.5.0  0.0.0.255 area 0</li>
+<li>#network 172.16.6.0  0.0.0.255 area 0</li></ul></td></tr>
 <tr><td>BTV-Router</td> <td><ul>
 <li>#router ospf 1</li>
 <li>#network 172.16.0.0 255.255.255.0 area 0</li>
@@ -55,7 +55,6 @@
 <th>CLI Command</th></tr>
 <tr><td>Customer Co</td><td><ul>
 <li>Router(config-if)#router bgp 5132</li>
-<li>Router(config-router)#bgp router-id 192.168.5.1</li>
 <li>Router(config-router)#neighbor 192.168.4.1 remote-as 2054</li>
 <li>Router(config-router)#network 10.200.24.0 mask 255.255.255.0</li>
 <li>Router(config-router)#exit</li>
@@ -70,7 +69,6 @@
 <tr><td>Partner Co</td><td><ul>
 <li>Router(config-if)#exit</li>
 <li>Router(config-if)#router bgp 34908</li>
-<li>Router(config-router)#bgp router-id 10.15.5.1</li>
 <li>Router(config-router)#neighbor 192.168.3.1 remote-as 2054</li>
 <li>Router(config-router)#network 10.15.6.0 mask 255.255.255.0</li>
 <li>Router(config-router)#exit</li>
@@ -81,7 +79,6 @@
 <li></li></ul></td></tr>
 <tr><td>Pacific Router</td><td><ul>
 <li>Router(config)#router bgp 2054</li>
-<li>Router(config-router)#bgp router-id 192.168.16.1</li>
 <li>Router(config-router)#neighbor 192.168.3.2 remote-as 34908</li>
 <li>Router(config-router)#neighbor 192.168.4.2 remote-as 5132</li>
 <li>Router(config-router)#neighbor 192.168.1.1 remote-as 1010</li>
@@ -102,7 +99,6 @@
 <li>Router(config-if)# ip address 192.168.2.1 255.255.255.252</li>
 <li>Router(config-if)# exit</li>
 <li>Router(config)# router bgp 1010</li>
-<li>Router(config-router)# bgp router-id 192.168.200.1</li>
 <li>Router(config-router)#neighbor 192.168.1.2 remote-as 2054</li>
 <li>Router(config-router)#neighbor 192.168.2.2 remote-as 3033</li>
 </ul></td></tr>
