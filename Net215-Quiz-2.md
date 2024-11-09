@@ -71,8 +71,9 @@
 <ul><li></li></ul>
 <h4>Configuring Vlans</h4>
 <ul><li></li></ul>
-
+<hr>
 <div>
+<h2>General info:</h2>
 <ul>
 <li><b>Fin-ACK: </b>Sent when closing a three way handshake.</li>
 
