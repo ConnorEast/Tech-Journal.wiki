@@ -45,18 +45,17 @@
 </ul>
 <h4>IP Forwarding</h4>
 <ul>
-<li></li>
-<li></li>
+<li>Upon packet recieval the destination address is inspected and matched via interface information to determine internal or external usage. The routing table is checked to confirm longest-match before the route is chosen and the item is forwarded based on the next-hop mac address or it is forwarded to the default route.</li>
 </ul>
 <h4>Routing / Forwarding tables</h4>
 <ul>
-<li></li>
-<li></li>
+<li><b>Routing Table:</b> [Layer 3] Destination Network, Subnet, next Hop, prefered path, Route/Protocol</li>
+<li><b>Forwarding Table:</b> [Layer 2] Destination Network, Next Hop, Mac Address, Outgoing interface</li>
 </ul>
 <h4>IGB VS EGP</h4>
 <ul>
-<li></li>
-<li></li>
+<li><b>Interior Gateway Protocol [IGP]:</b></li>
+<li><b>Exterior Gateway Protocol [EGP]:</b></li>
 </ul>
 <h4>Dynamic IGP Types</h4>
 <ul>
