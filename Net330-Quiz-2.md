@@ -112,13 +112,13 @@
 <h2>Network Address Translation (NAT)</h2>
 <h4>NAT definition:</h4>
 <ul>
-<li></li>
-<li></li>
+<li>a layer 3 protocol which focuses on translating and remapping private to public ip spaces. Nat primarily is used in conjunction with VPNs. The headers change would be that of the layer 4 & 3 layer headers.</li>
 </ul>
 <h4>NAT use cases:</h4>
 <ul>
-<li></li>
-<li></li>
+<li>Security: Reduces front facing applications while allowing for internal to external IP conversion and conversations.</li>
+<li>VPN Connections</li>
+<li>Network remapping</li>
 </ul>
 <h4>Ip Masquerading</h4>
 <ul>
@@ -127,40 +127,31 @@
 </ul>
 <h4>Types of NAT</h4>
 <ul>
-<li></li>
-<li></li>
+<li><b>Static Nat:</b> maps a single IP to a public IP.</li>
+<li><b>Dynamic Nat:</b> Maps multiple ip address to a pool of public ip addresses</li>
+<li><b>Pat [Port Access Translation]:</b> Allows for individuals to be able to access internal resources through the use of the companies IP in conjunction with the port number for said resource.</li>
 </ul>
 <hr>
 <h2>Zoning</h2>
 <h4>Reasons to Segment a network</h4>
 <ul>
-<li></li>
-<li></li>
-</ul>
+<li>Reduces BroadCast Traffic</li>
+<li>Decreases traffic to internal networks</li>
+<li>Application of least priviledge</li></ul>
 <h4>Least privilege</h4>
-<ul>
-<li></li>
-<li></li>
-</ul>
+<ul><li>Individuals should have the bare minimum permissions / access in order to complete their jobs. Someone in sales doesn't need access to the entirety of the companies financial documentation</li></ul>
 <h4>Router ACLs as Defense</h4>
-<ul>
-<li></li>
-<li></li>
-</ul>
+<ul><li>Used for blocking traffic from broadcasts, DHCP, Multicast, Private IP’s, Internal Network IP’s, Unencrypted protocol [Telnet, FTP, rsh, echo, MS Networking].</li></ul>
 <h4>Layer 4 firewalls</h4>
-<ul>
-<li></li>
-<li></li>
-</ul>
+<ul><li>Layer 4 firewalls Allows for internal and external network traffic over only specific ports. </li></ul>
 <h4>Layer 7 Firewalls</h4>
 <ul>
-<li></li>
-<li></li>
+<li>Layer 7 Firewalls allows for you to block specific URL's/DNS sites. This can be good for decreasing traffic to risky channels</li>
 </ul>
 <h4>Network Zoning Goals</h4>
 <ul>
-<li></li>
-<li></li>
+<li>simplification of the rule set for ease of Admin access, Services, and User Access. </li>
+<li>improves troubleshooting capabilities, incident response, and improves intrusion prevention and monitoring.</li>
 </ul>
 <hr>
 
