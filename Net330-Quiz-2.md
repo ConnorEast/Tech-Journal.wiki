@@ -5,7 +5,7 @@
 <img src="https://github.com/user-attachments/assets/b6de9275-d445-4e97-8013-ff7aa93bdc6a">
 
 <h4>Access(Edge Layer) [Layer 2]</h4>
-<ul><li></li></ul>
+<ul><li>Handles communication between devices on the same network + Broadcasts.</li></ul>
 <ol>
 <li>Handles: VLANS</li>
 <li>Switching Platforms</li>
