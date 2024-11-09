@@ -1,5 +1,6 @@
 <!DOCTYPE html><html><head></head><body>
 <h2> TCP </h2>
+![image](https://github.com/user-attachments/assets/ad035262-364d-4453-9827-794a8a97424e)
 <h4>Features of TCP</h4>
 <ul><li><b>Connection Oriented:</b> requires a connection for data transfer</li>
 <li><b>Point-to-Point communication:</b> Each TCP connection has two end points</li>
@@ -16,13 +17,13 @@
 <h4>Acknowledgement Numbers</h4>
 <ul><li></li></ul>
 <h4>TCP Window Size</h4>
-<ul><li></li></ul>
+<ul><li>A number set between 0 & 65,000. Used for data handling </li></ul>
 <h4>TCP Sliding Window</h4>
-<ul><li></li></ul>
+<ul><li>However many bytes are set in the window size is how many bytes of data the device will be accepted in packets attempting to transfer to the source</li></ul>
 <h4>TCP Zero Window</h4>
-<ul><li></li></ul>
+<ul><li>If the window is set to zero, any and all data packets will be dropped upon arrival. A response will be sent notifing the source that its packet was seen but was dropped.</li></ul>
 <h4>TCP Retransmission</h4>
-<ul><li></li></ul>
+<ul><li>If the source does not receive a response within the time allotted by the stop watch then the source will resend the previously sent packet.</li></ul>
 <hr>
 <h2>UDP</h2>
 <h4>Applications using udp</h4>
