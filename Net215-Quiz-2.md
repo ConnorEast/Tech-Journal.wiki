@@ -13,9 +13,9 @@
 <li><b>Syn-Ack:</b> The Synchronize Acknowledgement should be set in the servers packet. It essentially states; "I acknowledge your syn, heres mine"</li>
 <li><b>Ack:</b> The Client responds back to the server with the Servers sent ACK Number thus oppening the communication chain between server and client.</li></ol>
 <h4>Sequence Numbers</h4>
-<ul><li></li></ul>
+<ul><li>32 bit number, Set by the client, used for data handling and packet organization. This number will increase by the amount of bytes sent.</li></ul>
 <h4>Acknowledgement Numbers</h4>
-<ul><li></li></ul>
+<ul><li>32 bit number, Set by the Server, used for data handling and packet organization. This number will increase by the amount of bytes sent.</li></ul>
 <h4>TCP Window Size</h4>
 <ul><li>A number set between 0 & 65,000. Used for data handling </li></ul>
 <h4>TCP Sliding Window</h4>
