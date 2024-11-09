@@ -58,26 +58,26 @@
 </ul>
 <h4>DORA</h4>
 <div> 
-<b><i>Discover Packet: </i></b>
-> Layer 2: Ethernet → DST: ff:ff:ff:ff:ff:ff
-> Layer 3: IP → 0.0.0.0; DST: 255:255:255:255
-> Layer 4: UDP  → Port 68 (client), Port 67 (Server)
-> Layer 5: DHCP → Option 53, DHCP:Discover (1)
-<b><i>Offer Packet: </i></b>
-> Layer 2: Ethernet → DST: 00:0c:29:59:fd:21
-> Layer 3: IP → src:[DHCP-IP], dst: [Offered-IP]
-> Layer 4: UDP  → Port 67 (Server)
-> Layer 5: DHCP → Option 53, DHCP:Offer (2) [BootP Info]
-<b><i>Request Packet: </i></b>
-> Layer 2: Ethernet → DST: ff:ff:ff:ff:ff:ff
-> Layer 3: IP → 0.0.0.0; DST: 255:255:255:255
-> Layer 4: UDP  → Port 68 (client)
-> Layer 5: DHCP → Option 53, DHCP:Request (3)
-<b><i>Acknowledge Packet: </i></b>
-> Layer 2: Ethernet → DST: ff:ff:ff:ff:ff:ff
-> Layer 3: IP → src:[DHCP-IP], dst: [Offered-IP]
-> Layer 4: UDP  → Port 67 (Server)
-> Layer 5: DHCP → Option 53, DHCP:Acknowledge (4)
+<p><b><i>Discover Packet: </i></b></p>
+<p>> Layer 2: Ethernet → DST: ff:ff:ff:ff:ff:ff</p>
+<p>> Layer 3: IP → 0.0.0.0; DST: 255:255:255:255</p>
+<p>> Layer 4: UDP  → Port 68 (client), Port 67 (Server)</p>
+<p>> Layer 5: DHCP → Option 53, DHCP:Discover (1)</p>
+<p><b><i>Offer Packet: </i></b></p>
+<p>> Layer 2: Ethernet → DST: 00:0c:29:59:fd:21</p>
+<p>> Layer 3: IP → src:[DHCP-IP], dst: [Offered-IP]</p>
+<p>> Layer 4: UDP  → Port 67 (Server)</p>
+<p>> Layer 5: DHCP → Option 53, DHCP:Offer (2) [BootP Info]</p>
+<p><b><i>Request Packet: </i></b></p>
+<p>> Layer 2: Ethernet → DST: ff:ff:ff:ff:ff:ff</p>
+<p>> Layer 3: IP → 0.0.0.0; DST: 255:255:255:255</p>
+<p>> Layer 4: UDP  → Port 68 (client)</p>
+<p>> Layer 5: DHCP → Option 53, DHCP:Request (3)</p>
+<p><b><i>Acknowledge Packet: </i></b></p>
+<p>> Layer 2: Ethernet → DST: ff:ff:ff:ff:ff:ff</p>
+<p>> Layer 3: IP → src:[DHCP-IP], dst: [Offered-IP]</p>
+<p>> Layer 4: UDP  → Port 67 (Server)</p>
+<p>> Layer 5: DHCP → Option 53, DHCP:Acknowledge (4)</p>
 </div>
 <h4>DHCP Leases</h4>
 <ul><li></li></ul>
