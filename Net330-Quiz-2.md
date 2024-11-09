@@ -54,13 +54,13 @@
 </ul>
 <h4>IGB VS EGP</h4>
 <ul>
-<li><b>Interior Gateway Protocol [IGP]:</b></li>
-<li><b>Exterior Gateway Protocol [EGP]:</b></li>
+<li><b>Interior Gateway Protocol [IGP]:</b> Used when attempting to create a internal routing table. Used in controlled enviornments. Examples: OSPF & rip</li>
+<li><b>Exterior Gateway Protocol [EGP]:</b> Used when connecting to the outside network IE: Internet/ISP. Routes traffic through external Autonomous systems [AS].</li>
 </ul>
 <h4>Dynamic IGP Types</h4>
 <ul>
-<li></li>
-<li></li>
+<li>Distance Vector Protocol:</li>
+<li>Link State Protocol:</li>
 </ul>
 <h4>OSPF Basics</h4>
 <ul>
