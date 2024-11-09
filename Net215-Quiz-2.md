@@ -30,8 +30,8 @@
 <h4>Applications using udp</h4>
 <ul><li>Streaming platforms, DHCP/DNS request/reply exchanges</li></ul>
 <h4>Layer 4 multiplexing/de-multiplexing</h4>
-<ul><li><b>MultiPlexing:</b> </li>
-<li><b>De-Multiplexing:</b> </li></ul>
+<ul><li><b>MultiPlexing:</b> Multi-socket communication allowing for data transferance in both directions. Uses an ephemeral port as well as the port which is used for the specific task IE:80[HTMl], 8006[Proxmox]. The same ip can both recieve and send packets using seperate ports.</li>
+<li><b>De-Multiplexing:</b> Seperates data which has been combined by multiplexing into individual datastreams.</li></ul>
 <h4>Layer 4 ports</h4>
 <ul>
 <li>Most common APPs are on port #’s 0:1023</li>
@@ -39,15 +39,46 @@
 <li>Private/Dynamic Ports that can be used are 49152:65535</li>
 </ul>
 <h4>Sockets</h4>
-<ul><li></li></ul>
+<ul><li>Sockets are when an IP Port pair has been established. 192.168.2.5:80 [Website on IP], 192.168.2.5:8006 [Base proxmox server], et;all</li></ul>
 <h4>UDP Header</h4>
-<ul><li></li></ul>
+<ul><li><b>Source Port:</b> Where does the packet come from? [2 bytes/16bits]</li>
+<li><b>Destination Port:</b> Where is the packet going to? [2 bytes/16bits]</li>
+<li><b>Length:</b> How big is the packet? [2 bytes/16bits]</li>
+<li><b>Checksum</b> Checks for errors. [2 bytes/16bits]</li>
+<li><b>Data:</b> What is sent in the packet</li></ul>
 <hr>
 <h2>DHCP</h2>
 <h4>Operation phases</h4>
-<ul><li></li></ul>
+<ul>
+<li><b>Discover:</b> Client Uses a broadcast [IP:"255.255.255.255"] to locate the DHCP server (67)</li>
+<li><b>Offer:</b> Server sees the broadcast and offers an IP [sent to "source MAC"] from its range (68)</li>
+<li><b>Request:</b> Client responds with a "yes I want that address" (67)</li>
+<li><b>Acknowledge:</b> Server Acknowledges the IP assignment and leases it to the device (68)</li>
+<li><b>DHCP Pack:</b> Server Acknowledges renewal requests.</li>
+</ul>
 <h4>DORA</h4>
-<ul><li></li></ul>
+<div> 
+<b><i>Discover Packet: </i></b>
+> Layer 2: Ethernet → DST: ff:ff:ff:ff:ff:ff
+> Layer 3: IP → 0.0.0.0; DST: 255:255:255:255
+> Layer 4: UDP  → Port 68 (client), Port 67 (Server)
+> Layer 5: DHCP → Option 53, DHCP:Discover (1)
+<b><i>Offer Packet: </i></b>
+> Layer 2: Ethernet → DST: 00:0c:29:59:fd:21
+> Layer 3: IP → src:[DHCP-IP], dst: [Offered-IP]
+> Layer 4: UDP  → Port 67 (Server)
+> Layer 5: DHCP → Option 53, DHCP:Offer (2) [BootP Info]
+<b><i>Request Packet: </i></b>
+> Layer 2: Ethernet → DST: ff:ff:ff:ff:ff:ff
+> Layer 3: IP → 0.0.0.0; DST: 255:255:255:255
+> Layer 4: UDP  → Port 68 (client)
+> Layer 5: DHCP → Option 53, DHCP:Request (3)
+<b><i>Acknowledge Packet: </i></b>
+> Layer 2: Ethernet → DST: ff:ff:ff:ff:ff:ff
+> Layer 3: IP → src:[DHCP-IP], dst: [Offered-IP]
+> Layer 4: UDP  → Port 67 (Server)
+> Layer 5: DHCP → Option 53, DHCP:Acknowledge (4)
+</div>
 <h4>DHCP Leases</h4>
 <ul><li></li></ul>
 <h4>DHCP Renewal and Rebinding</h4>
