@@ -23,3 +23,6 @@ Week 5:
   
 Week 7:
 > [Midterm Study Guide](https://github.com/ConnorEast/Tech-Journal/wiki/215%E2%80%90Midterm-Study-Guide)
+
+Week 10: 
+> [Quiz 2 Study Guide](https://github.com/ConnorEast/Tech-Journal/wiki/Net215-Quiz-2)
