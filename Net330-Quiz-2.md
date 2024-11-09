@@ -74,39 +74,40 @@
 <h2>Exterior Routing with BGP</h2>
 <h4>Autonomous System</h4>
 <ul>
-<li></li>
-<li></li>
+<li>A collection of IP routing prefixes under a single administrative entity which has a defined routing policy.</li>
 </ul>
 <h4>AS Numbers</h4>
 <ul>
-<li></li>
-<li></li>
+<li>An IANA assigned identification number, up to 32 bits, for use in BGP routing.</li>
 </ul>
 <h4>BGP General Operation</h4>
 <ul>
-<li></li>
-<li></li>
+<li>BGP Neighbors, known as peers, are manually configured between routers. It features the creation of a TCP session on port 179. Every 60 seconds a 19-byte keep-alive message is sent out to maintain connections. BGP is unique as it uses TCP.</li>
 </ul>
 <h4>BGP Peering</h4>
 <ul>
-<li></li>
-<li></li>
+<li>Peers must have their ISP’s linked using an external link</li>
+<li>Allows for multi-homed networks,</li>
+<li>Advertisements for your AS will occur through peers.</li>
+<li>Other Routers pick the best “path” to your network</li>
 </ul>
 <h4>PATH vector VS DISTANCE vector protocol</h4>
 <ul>
-<li></li>
-<li></li>
+<li>Path Vector uses the entire route to ensure packets make it to their destination. See BGP Best Path Algorithm below</li>
 </ul>
 <h4>BGP Best Path Algorithm</h4>
 <ul>
-<li></li>
-<li></li>
+<li>BGP route selection uses the following attributes: Weight, Local, Shortest Path, Lowest Origin, Lowest Multi-Exit Discriminator</li>
 </ul>
 <h4>General configuration Steps</h4>
-<ul>
-<li></li>
-<li></li>
-</ul>
+<ol>
+<li>enable BGP</li>
+<li>Set the AS number on your router</li>
+<li>Set the neighbor port IP and the AS number</li>
+<li>Confirm same configuration has been done on the opposing AS.</li>
+<li>Set the internal network space if applicable.</li>
+<li>Test Network traffic and confirm network functionality between both AS</li>
+</ol>
 <hr>
 <h2>Network Address Translation (NAT)</h2>
 <h4>NAT definition:</h4>
