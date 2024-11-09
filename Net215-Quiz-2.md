@@ -8,7 +8,7 @@
 <li><b>Full Duplex Communication:</b> Allows concurrent data flow between devices</li></ul>
 <h4>3-Way Handshake</h4>
 <ul><li>The 3-way handshake is, put simply, the establishment of a connection between server and browser for reliable use.</li></ul>
-<h4>TCP "Flags"</h4>
+<h4>TCP 3-way handshake "Flags"</h4>
 <ol><li><b>Syn:</b> The synchronize flag is set in the tcp header to allow for error handling. This should only be sent from the client.</li>
 <li><b>Syn-Ack:</b> The Synchronize Acknowledgement should be set in the servers packet. It essentially states; "I acknowledge your syn, heres mine"</li>
 <li><b>Ack:</b> The Client responds back to the server with the Servers sent ACK Number thus oppening the communication chain between server and client.</li></ol>
