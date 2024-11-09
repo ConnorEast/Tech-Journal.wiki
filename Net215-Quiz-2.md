@@ -26,12 +26,18 @@
 <ul><li>If the source does not receive a response within the time allotted by the stop watch then the source will resend the previously sent packet.</li></ul>
 <hr>
 <h2>UDP</h2>
+<img src="https://github.com/user-attachments/assets/4e987766-b775-4a70-a658-1fd34632f283">
 <h4>Applications using udp</h4>
-<ul><li></li></ul>
+<ul><li>Streaming platforms, DHCP/DNS request/reply exchanges</li></ul>
 <h4>Layer 4 multiplexing/de-multiplexing</h4>
-<ul><li></li></ul>
+<ul><li><b>MultiPlexing:</b> </li>
+<li><b>De-Multiplexing:</b> </li></ul>
 <h4>Layer 4 ports</h4>
-<ul><li></li></ul>
+<ul>
+<li>Most common APPs are on port #’s 0:1023</li>
+<li>Registered Ports are between 1024:49151</li>
+<li>Private/Dynamic Ports that can be used are 49152:65535</li>
+</ul>
 <h4>Sockets</h4>
 <ul><li></li></ul>
 <h4>UDP Header</h4>
