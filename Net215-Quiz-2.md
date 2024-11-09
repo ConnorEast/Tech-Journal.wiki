@@ -80,9 +80,10 @@
 <p>> Layer 5: DHCP → Option 53, DHCP:Acknowledge (4)</p>
 </div>
 <h4>DHCP Leases</h4>
-<ul><li></li></ul>
+<ul><li>DHCP leases are the TTL of DHCP. Essentially they force reconnection between client and server every [insert specified time here]. IF the Lease runs out; the device will no longer be able to use the specified IP given to it</li></ul>
 <h4>DHCP Renewal and Rebinding</h4>
-<ul><li></li></ul>
+<ul><li><b>DHCP Renewal:</b> Uses DHcP Request & DHCP Pack </li>
+<li><b></b> </li></ul>
 <h4>Parsing DHCP headers</h4>
 <ul><li></li></ul>
 <hr>
