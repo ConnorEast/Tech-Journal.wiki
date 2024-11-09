@@ -83,45 +83,39 @@
 <ul><li>DHCP leases are the TTL of DHCP. Essentially they force reconnection between client and server every [insert specified time here]. IF the Lease runs out; the device will no longer be able to use the specified IP given to it</li></ul>
 <h4>DHCP Renewal and Rebinding</h4>
 <ul><li><b>DHCP Renewal:</b> Uses DHcP Request & DHCP Pack </li>
-<li><b></b> </li></ul>
+<li><b>DHCP Rebinding: </b> After 50% of the lease period [T1] renewal requests begin. If it does not here back by 87.5% of the lease period [T2] it will increase frequency of renewal requests</li></ul>
 <h4>Parsing DHCP headers</h4>
-<ul><li></li></ul>
+<ul>
+<li>OpCode: Indicates whether the packet is a request or a reply</li>
+<li>Hardware Type: The type of hardware address</li>
+<li>Hardware Length:The length of the hardware address</li>
+<li>Hops: Used by relay agents to assist in finding a DHCP server</li>
+<li>Transaction ID: A random number to pair requests with responses</li>
+<li>Seconds Elapsed: Seconds since the client first requested an address from the DHCP server</li>
+<li>Flags: The types of traffic the DHCP client can accept (unicast, broadcast, and so on)</li>
+</ul>
 <hr>
 <h2>DNS</h2>
 <h4>Address Resolution</h4>
 <ul><li></li></ul>
 <h4>DNS Hierarchy / Levels</h4>
-<ol><li></li>
-<li></li>
-<li></li></ol>
+<ol><li><b>Root:</b> Highest on the hierarchy, has all top-level domains cached for communication.</li>
+<li><b>Top-level-domain:</b> Second highest on the hierarchy, has all Authoritative domains cached for its sect [.edu/.com./.gov/et;all]</li>
+<li><b>Authoritative Servers:</b> The final item in the hierarchy, contains specific DNS records which are stored and saved laterally between servers for higher reliability.</li></ol>
 <h4>Role of Resource Records</h4>
-<ul><li></li></ul>
+<ul><li>Contains the information neccessary to resolve a named address. Includes: Domain Name [FQDN], Type [A,AAAA, et;all], TTL, and Value [IP]</li></ul>
 <h4>Iterative and Recursive Queries</h4>
-<ol><li></li>
-<li></li></ol>
-<h4>Parsing DNS requests & Response</h4>
-<ul><li></li></ul>
+<ol><li><b>Iterative:</b> DNS query sent from client to root which then searches for DNS information, from each Authoratative server in the specified domain, before returning it to the client</li>
+<li><b>Recursive:</b> DNS queries root. Root responds "I don't know ask this server". Source queries server and gets the response "I dont know ask my neighbor". This occurs until an answer has been found.</li></ol>
 <hr>
 <h2>VLAN</h2>
 <h4>Access/Trunk Ports</h4>
-<ul><li></li>
-<li></li></ul>
+<ul><li><b>Access Ports: </b> these ports only allow for data transfer from a specific IP/VLAN interface </li>
+<li><b>Trunk ports:</b> These ports allow for communication between multiple vlans/IP spaces over a single crossover/serial connection.</li></ul>
 <h4>Communication between vlans</h4>
-<ul><li></li></ul>
-<h4>Configuring Vlans</h4>
-<ul><li></li></ul>
+<ul><li>VLANs, unless otherwise specified, should not be accessible to one another. A device on VLAN 10 should not be able to communicate with a device on VLAN 30.</li></ul>
 <hr>
-<div>
-<h2>General info:</h2>
-<ul>
-<li><b>Fin-ACK: </b>Sent when closing a three way handshake.</li>
 
 
-
-
-
-
-</ul>
-</div>
 
 </body></html>
