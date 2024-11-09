@@ -1,6 +1,6 @@
 <!DOCTYPE html><html><head></head><body>
 <h2> TCP </h2>
-![image](https://github.com/user-attachments/assets/ad035262-364d-4453-9827-794a8a97424e)
+<img src="https://github.com/user-attachments/assets/ad035262-364d-4453-9827-794a8a97424e">
 <h4>Features of TCP</h4>
 <ul><li><b>Connection Oriented:</b> requires a connection for data transfer</li>
 <li><b>Point-to-Point communication:</b> Each TCP connection has two end points</li>
