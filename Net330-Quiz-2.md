@@ -2,43 +2,46 @@
 <html><head></head><body>
 
 <h2>Hierarchical Internetworking Model</h2>
-<h4>Access(Edge Layer)</h4>
-<ul><li></li></ul>
-<ol>
-<li></li>
-<li></li>
-</ol>
-<h4>Distribution Layer</h4>
-<ul><li></li></ul>
-<ol>
-<li></li>
-<li></li>
-</ol>
-<h4>Core Layer</h4>
-<ul><li></li></ul>
-<ol>
-<li></li>
-<li></li>
-</ol>
-<h4>Border Layer</h4>
-<ul><li></li></ul>
-<ol>
-<li></li>
-<li></li>
-</ol>
+<img src="https://github.com/user-attachments/assets/b6de9275-d445-4e97-8013-ff7aa93bdc6a">
 
+<h4>Access(Edge Layer) [Layer 2]</h4>
+<ul><li></li></ul>
+<ol>
+<li>Handles: VLANS</li>
+<li>Switching Platforms</li>
+<li>Laptops/Computers</li>
+</ol>
+<h4>Distribution Layer [Layer 3]</h4>
+<ul><li>The main goal of this layer is to facilitate routing, filter and Qos Policy execution</li></ul>
+<ol>
+<li>Handled by Multi-Layer Switched</li>
+<li>handles cabling to ACCESS from core</li>
+<li>Switches</li>
+</ol>
+<h4>Core Layer [Layer 2]</h4>
+<ul><li>High Speed, High Redundancy Forwarding, doesn't require significan configuration</li></ul>
+<ol>
+<li>Handles Dumb Switches;</li>
+<li>Handles data flow from border to distribution.</li>
+</ol>
+<h4>Border Layer [Layer 3+]</h4>
+<ul><li>This section connects to ISP's for internet access.</li></ul>
+<ol>
+<li>Routers,</li>
+<li>Firewalls / Security Devices,</li>
+<li>Load Balancers,</li>
+</ol>
 <hr>
 
 <h2>Interior Routing with OSPF</h2>
 <h4>Routing VS Forwarding</h4>
 <ul>
-<li></li>
-<li></li>
+<li><b>Routing:</b> The proccess of creating and maintaining a routing table of the internal network topology [hop Count, Shortest path, IP, et;all]</li>
+<li><b>Forwarding:</b>The proccess of using the routing table to transfer packets from one device to another. In other words, we are executing routing via forwarding.</li>
 </ul>
 <h4>IP Routing - Longest Match</h4>
 <ul>
-<li></li>
-<li></li>
+<li>Longest Match is used to determine the most specific route possible for proper forwarding. An item on the 192.168.1.0 network would rather use 192.178.1.0/24 then 192.178.0.0/26</li>
 </ul>
 <h4>IP Forwarding</h4>
 <ul>
