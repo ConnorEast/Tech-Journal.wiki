@@ -44,30 +44,28 @@
 <ul><li></li></ul>
 <hr>
 <h2>DNS</h2>
-<h4></h4>
+<h4>Address Resolution</h4>
 <ul><li></li></ul>
-<h4></h4>
+<h4>DNS Hierarchy / Levels</h4>
+<ol><li></li>
+<li></li>
+<li></li></ol>
+<h4>Role of Resource Records</h4>
 <ul><li></li></ul>
-<h4></h4>
-<ul><li></li></ul>
-<h4></h4>
-<ul><li></li></ul>
-<h4></h4>
-<ul><li></li></ul>
-<h4></h4>
+<h4>Iterative and Recursive Queries</h4>
+<ol><li></li>
+<li></li></ol>
+<h4>Parsing DNS requests & Response</h4>
 <ul><li></li></ul>
 <hr>
 <h2>VLAN</h2>
-<h4></h4>
+<h4>Access/Trunk Ports</h4>
+<ul><li></li>
+<li></li></ul>
+<h4>Communication between vlans</h4>
 <ul><li></li></ul>
-<h4></h4>
+<h4>Configuring Vlans</h4>
 <ul><li></li></ul>
-<h4></h4>
-<ul><li></li></ul>
-<h4></h4>
-<ul><li></li></ul>
-
-
 
 
 </body></html>
