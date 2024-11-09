@@ -59,18 +59,16 @@
 </ul>
 <h4>Dynamic IGP Types</h4>
 <ul>
-<li>Distance Vector Protocol:</li>
-<li>Link State Protocol:</li>
+<li><b>Distance Vector Protocol:</b> DVP's rely almost solely on hop count to determine the correct path accrossed a network. Example: RIP</li>
+<li><b>Link State Protocol:</b> LSP's rely on finding the shortest path possible, IE transfer speed. Example: OSPF</li>
 </ul>
 <h4>OSPF Basics</h4>
 <ul>
-<li></li>
-<li></li>
+<li>Not enough information to understand the concept of basic.</li>
 </ul>
 <h4>OSPF Area</h4>
 <ul>
-<li></li>
-<li></li>
+<li>OSPF Area simply states, if your on a network located in Area X; any and all traffic must be confirmed against the X table. Routers on Area 0 can only locate other items on Area 0. Area 1 would be inaccessible to every area but 1.</li>
 </ul>
 <hr>
 <h2>Exterior Routing with BGP</h2>
