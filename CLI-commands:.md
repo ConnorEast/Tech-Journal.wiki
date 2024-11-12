@@ -224,7 +224,7 @@
 </tr><tr>
 <td>(config-if)#</td>
 <td>ipv6 rip process[insert#] enable</td>
-<td></td>
+<td>Used to enable RIP routing with ipv6. This will allow for the creation of an ipv6 routing table</td>
 </tr>
 
 </table>
