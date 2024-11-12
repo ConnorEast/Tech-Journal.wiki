@@ -195,5 +195,38 @@
     <td>network [destination-network] [inverted-CIDR] area 0</td>
     <td>This command enables the destination address to be routed to as it is a member of area 0. area is simply a location to state where devices can listen and talk to each other</td>
   </tr>
+</table>
+
+<h2></h2>
+
+<table>
+<tr> 
+    <th>CLI Section</th>
+    <th>CLI command</th>
+    <th>Purpose</th>
+</tr><tr>
+<td>#(config)</td>
+<td>ipv6 general-prefix [Prefix-Name] [IPV6-Network-Adress::64]</td>
+<td>Sets the general IPv6 network for a specific router. Must be done in CLI</td>
+</tr>
+<tr>
+<td>#(config)#</td>
+<td>ipv6 unicast-routing</td>
+<td>Enables IPv6 Routing on the network router.</td>
+</tr><tr>
+<td>(config-if)#</td>
+<td>ipv6 address [IPV6-Network-Address::64]</td>
+<td>When done on a FA/GE port, it sets the IP of the connection to a IPv6 network address.</td>
+</tr><tr>
+<td>(config-if)#</td>
+<td>ipv6 address autoconfig</td>
+<td>When done on a FA/GE that has had the general-prefix set; the IPv6 address will be automatically configured</td>
+</tr><tr>
+<td>(config-if)#</td>
+<td>ipv6 rip process[insert#] enable</td>
+<td></td>
+</tr>
+
+</table>
 </body>
 </html>
