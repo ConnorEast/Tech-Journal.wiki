@@ -64,7 +64,7 @@
 <th>CLI section</th>
 <th>Command Used</th>
 <th>Reason</th></tr>
-<tr><td></td>
+<tr><td>(config)#</td>
 <td></td>
 <td></td></tr>
 <tr><td></td>
