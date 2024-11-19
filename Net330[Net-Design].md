@@ -38,4 +38,7 @@ Week 11:
 > [Access-List Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Net330%E2%80%90AccessListAssignment)  
   
 Week 12:  
-> [IPv6 Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Net330-IPv6-Setup)
+> [IPv6 Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Net330-IPv6-Setup)  
+  
+Week 13:
+> [IPSEC Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Net330:-IPSEC)
