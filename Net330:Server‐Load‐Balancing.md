@@ -3,8 +3,9 @@
 <head></head>
 <body>
 <h2><b><i>Definitions</i></b></h2>
-<ul><li>RAID [Redundant Array of Independent Devices]:</li><li>SLB [Server Load Balancing]:</li>
-<li></li>
+<ul><li>RAID [Redundant Array of Independent Devices]:</li>
+<li>SLB [Server Load Balancing]:</li>
+<li>VIP [Virtual Server / Front End]: A term created to specify a website</li>
 <li></li>
 <li></li>
 <li></li>
@@ -31,13 +32,13 @@
 <h2><b><i>Layer 3 SLB</i></b></h2>
 <p>Layer 3 SLB's work with IP addresses. They only use the IP addresses of different servers</p>
 <p>DNS RoundRobin is an example of Layer 3 SLB</p>
-<img src="https://github.com/user-attachments/assets/853627c1-48b1-49b9-8573-b8265fa57e88">
 <ul>
 <li>Multiple A records for same hostname</li>
 <li>Queries yield different answers so different servers are contacted</li>
 <li>Do an nslookup on google.com. You should get different IP's then your neighbor.</li>
 </ul>
-<hr>
+<img src="https://github.com/user-attachments/assets/853627c1-48b1-49b9-8573-b8265fa57e88">
+<br>
 <h2><b><i>Layer 4 SLB</i></b></h2>
 <ul>
 <li>TCP/UDP ports operate at layer 4</li>
@@ -45,11 +46,11 @@
 <li>Load balanacers host "virtual IPs"(aka front-end) with the ip and port that end user uses to access a server</li>
 <li>The load-Balancer than broker the connection with a server in the "backend"</li>
 </ul>
-
-
-
-
-
+<img src="https://github.com/user-attachments/assets/41f2b2d4-7978-4e07-a8e8-9410fd9bb0ce">
+<br>
+<h2><b><i>Layer 7 SLB</i></b></h2>
+<ul><li>Does a full-packet inspection to parse URL's and or Headers/Content-Metadata</li>
+</ul>
 
 </body>
 </html>
