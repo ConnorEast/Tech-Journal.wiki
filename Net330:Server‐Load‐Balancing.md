@@ -38,7 +38,7 @@
 <li>Do an nslookup on google.com. You should get different IP's then your neighbor.</li>
 </ul>
 <img src="https://github.com/user-attachments/assets/853627c1-48b1-49b9-8573-b8265fa57e88">
-<br>
+<hr>
 <h2><b><i>Layer 4 SLB</i></b></h2>
 <ul>
 <li>TCP/UDP ports operate at layer 4</li>
@@ -47,10 +47,11 @@
 <li>The load-Balancer than broker the connection with a server in the "backend"</li>
 </ul>
 <img src="https://github.com/user-attachments/assets/41f2b2d4-7978-4e07-a8e8-9410fd9bb0ce">
-<br>
+<hr>
 <h2><b><i>Layer 7 SLB</i></b></h2>
 <ul><li>Does a full-packet inspection to parse URL's and or Headers/Content-Metadata</li>
 </ul>
+<img src="https://github.com/user-attachments/assets/e59640cc-9d6c-47e7-93fc-a51afacc7ea2">
 
 </body>
 </html>
