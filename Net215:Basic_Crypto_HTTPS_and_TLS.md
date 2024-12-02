@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head></head>
-<body style="display:flex; align-items:center;">
+<body styles="display:flex; align-items:center;">
 <h2><b><i>Terminology</i><b></h2>
 <ul>
 <li><b>Cryptography:</b> "lock and key", protects data by disguising it as something else</li>
