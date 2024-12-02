@@ -43,13 +43,14 @@
 <ul>
 <li>TCP/UDP ports operate at layer 4</li>
 <li>Layer 4 SLB's use dedicated load balancers</li>
-<li>Load balanacers host "virtual IPs"(aka front-end) with the ip and port that end user uses to access a server</li>
+<li>Load balancers host "virtual IPs"(aka front-end) with the ip and port that end user uses to access a server</li>
 <li>The load-Balancer than broker the connection with a server in the "backend"</li>
 </ul>
 <img src="https://github.com/user-attachments/assets/41f2b2d4-7978-4e07-a8e8-9410fd9bb0ce">
 <hr>
 <h2><b><i>Layer 7 SLB</i></b></h2>
 <ul><li>Does a full-packet inspection to parse URL's and or Headers/Content-Metadata</li>
+<li>Can be used to create a sacrificial lamb server to improve the reliability and security of internal systems.</li>
 </ul>
 <img src="https://github.com/user-attachments/assets/e59640cc-9d6c-47e7-93fc-a51afacc7ea2">
 
