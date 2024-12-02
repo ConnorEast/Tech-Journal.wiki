@@ -44,4 +44,5 @@ Week 13:
 > [IPSEC Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Net330:-IPSEC)  
   
 Week 14:
-> [Server Load Balancing](https://github.com/ConnorEast/Tech-Journal/wiki/Net330:Server%E2%80%90Load%E2%80%90Balancing)
+> [Server Load Balancing](https://github.com/ConnorEast/Tech-Journal/wiki/Net330:Server%E2%80%90Load%E2%80%90Balancing)  
+> [Load Balancing Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Net330:Server%E2%80%90Load%E2%80%90Balancing%E2%80%90Lab)
