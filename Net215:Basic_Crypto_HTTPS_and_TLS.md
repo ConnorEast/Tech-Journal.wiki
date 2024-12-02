@@ -32,12 +32,14 @@
 <li>Uses "key pairs": Public Key + Private Key</li>
 <li>Devices encrypted using the public key can only be decrypted by the matching private key</li>
 <li>Any message encrypted using the private key can only be decrypted by the matching private key</li>
+<hr>
 <li><b><i>Pros:</i></b> Easy key exchange!</li>
 <li><b><i>Cons:</i></b> Slower, more complex</li>
 </ul></td>
 <td><ul>
 <li>A secret key (alphanumeric string) is applied to a message to change the content</li>
 <li>The same key is used to encrypt/decrypt messages</li>
+<hr>
 <li><b><i>Pros:</i></b> Simple/Fast/Effective.</li>
 <li><b><i>Cons:</i></b> Exchanging the private key is challenging.</li>
 </ul></td>
