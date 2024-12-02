@@ -6,7 +6,7 @@
 <ul><li>RAID [Redundant Array of Independent Devices]:</li>
 <li>SLB [Server Load Balancing]:</li>
 <li>VIP [Virtual Server / Front End]: A term created to specify a website</li>
-<li></li>
+<li>Zoning: Network segmentation to reduce backend exposed attack surfaces</li>
 <li></li>
 <li></li>
 </ul>
@@ -15,6 +15,7 @@
 <p>Load balancing is the distribution of workload across multiple computing resources to increase Efficiency, Performance, Availability [Redundancy], Elasticity [Growth], and Security [Zoning]. Load balancing can include network links, computer/servers, cpu's, and disk drives.</p>
 
 <h2><b><i>Network VS Server/Service Load Balancing</i></b></h2>
+<p>Load-Balancers are pieces of hardware focused on communication distribution Many Load-Balancers provide ssl/tls "offload" while handling cryptographic functions and communication to the back end servers.</p>
 <table><tr><th>Network Load Balancing</th><th>Server Load Balancing</th></tr>
 <tr><td><ul>
 <li>Balance Traffic across network links</li>
@@ -50,7 +51,7 @@
 <hr>
 <h2><b><i>Layer 7 SLB</i></b></h2>
 <ul><li>Does a full-packet inspection to parse URL's and or Headers/Content-Metadata</li>
-<li>Can be used to create a sacrificial lamb server to improve the reliability and security of internal systems.</li>
+<li>Can be used to create a sacrificial lamb server [Specifically against DoS] to improve the reliability and security of internal systems.</li>
 </ul>
 <img src="https://github.com/user-attachments/assets/e59640cc-9d6c-47e7-93fc-a51afacc7ea2">
 
