@@ -7,8 +7,8 @@
 <li>SLB [Server Load Balancing]:</li>
 <li>VIP [Virtual Server / Front End]: A term created to specify a website</li>
 <li>Zoning: Network segmentation to reduce backend exposed attack surfaces</li>
-<li></li>
-<li></li>
+<li>F5/NetScaler: The two most popular vendors for SLB Software and Devices.</li>
+<li>NGINX/HAProxy: Open-source software based Load Balancer's</li>
 </ul>
 <hr>
 <h2><b><i>Load-Balancing Concepts</i></b></h2>
@@ -58,22 +58,23 @@
 <h2><b><i>SLB Service Monitoring</i></b></h2>
 <p>Load-Balancers can also monitor servers/services to make sure they are running. If a server/service has been found to have gone done it will be removed from the pool.</p>
 <p>This monitoring (aka health checks) can include:</p>
-<ul><li>Simple IP, TCP, or UDP connectivity<li>
-<li>Particular Protocol Response (SMTP, HTTP, FTP...)<li>
-<li>Presence of a certain resource (web page) or successful completion of a transaction<li></ul>
+<ul><li>Simple IP, TCP, or UDP connectivity</li>
+<li>Particular Protocol Response (SMTP, HTTP, FTP...)</li>
+<li>Presence of a certain resource (web page) or successful completion of a transaction</li></ul>
 <hr>
 <h2><b><i>Load Balancing Issues</i></b></h2>
-<p>The backend server will not be able to gain information to that of the IP address of the source of a packet due to the fact that the source IP is changed to that of the load balancer. <i>This causes issues for troubleshooting & incident response</i></p>
+<p>Issue 1: The backend server will not be able to gain information to that of the IP address of the source of a packet due to the fact that the source IP is changed to that of the load balancer. <i>This causes issues for troubleshooting & incident response</i></p>
 <p>Fix:</p>
 <ul>
 <li>For HTTP: -create the X-Forwarded-For header that adds the original source IP to the request.</li>
 <li>For other protocols: - need extensive logging on the Load Balancer that correlates with the backend server logs. [Use Splunk]</li>
 </ul>
 <img src="https://github.com/user-attachments/assets/0f73160c-ee69-46b1-9abe-0ba391a2b46b">
-
-
-
-
-
+<p>Issue 2: Some applications require servers to store information for the user. If user is directed to other servers that information may be lost.</i></p>
+<p>Fix:</p>
+<ul>
+<li><b>Session Persistence</b> directing a client's requests to the same backend server for the duration of a session</li>
+<li>Types of persistence: Simple [Based on IP], Cookies [http cookie set by LB], SSL [the use of SSL session IP]</li>
+</ul>
 </body>
 </html>
