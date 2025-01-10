@@ -1,3 +1,4 @@
+[Previous Page](https://github.com/ConnorEast/Tech-Journal/wiki/Spring-2025)
 # Introduction To Digital Forensics   
 Week 1:  
 > [NA]()  
