@@ -1,3 +1,4 @@
+[Previous Page](https://github.com/ConnorEast/Tech-Journal/wiki/Fall-2024)
 <!DOCTYPE html>
 <html>
 <head>
