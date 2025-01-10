@@ -1,3 +1,4 @@
+[Previous Page](https://github.com/ConnorEast/Tech-Journal/wiki/Spring-2024-%E2%80%90-Champlain)  
 ### Web Security Course (Sec-260)--> Instructor: David Ginter  
 This folder is for the SEC-260 course WebSecurity run by David Ginter. Below you will see oddly named classes. The first number is the class week while the number that comes after the period references whether the class was run on a Monday or Thursday.  
   
