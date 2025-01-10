@@ -1,3 +1,4 @@
+[previous page](https://github.com/ConnorEast/Tech-Journal/wiki/Spring-2024-%E2%80%90-Champlain)  
 # System Administration - Champlain College  
 
 ## **Main work...**  
