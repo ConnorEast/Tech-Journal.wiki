@@ -1,3 +1,4 @@
+[Previous Page](https://github.com/ConnorEast/Tech-Journal/wiki/Fall-2024)
 ## Network Design Course Work  
 Week 1:    
 > [Discussion](https://docs.google.com/document/d/1FZg8XNlJJ_GhCqJmZ59_IvNDheZAfgNFis3ONCIx6M4/edit#heading=h.yavew9cs2xio)  
