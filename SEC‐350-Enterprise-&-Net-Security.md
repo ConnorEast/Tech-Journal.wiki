@@ -1,4 +1,4 @@
-[< Previous Page](https://github.com/ConnorEast/Tech-Journal/wiki/Spring-2025)
+[Previous Page](https://github.com/ConnorEast/Tech-Journal/wiki/Spring-2025)
 # Enterprise And Network Security
 Week 1:  
 > [NA]()  
