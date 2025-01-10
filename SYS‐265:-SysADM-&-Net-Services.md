@@ -1,1 +1,75 @@
-afsdas
+# System Administration And Network Services  
+Week 1:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 2:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 3:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 4:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 5:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 6:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 7:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 8:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 9:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 10:   
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 11:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 12:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 13:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 14:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
+  
+Week 15:  
+> [NA]()  
+> [NA]()  
+> [NA]()  
