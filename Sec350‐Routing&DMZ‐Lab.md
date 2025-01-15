@@ -16,6 +16,7 @@
 <tr><td>Step 3:</td><td>Command 1: "sudo hostnamectl set-hostname rw01-East"</td></tr>
 <tr><td>Step 4:</td><td><ul><li>Command 1: "nmtui"</li><li>Set the data equal to the data in the Ip document</li></ul></td></tr>
 <tr><td></td><td></td></tr>
+</table>
 </section>
 
 
