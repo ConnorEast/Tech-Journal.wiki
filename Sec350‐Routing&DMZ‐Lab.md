@@ -23,7 +23,7 @@
 
 <section>
 <h2>Deliverables</h2>
-![{C4B206EC-B0AF-4B7C-A07E-DCCAC7203AB3}](https://github.com/user-attachments/assets/21bb0a82-9152-4122-b757-8b5375dd0159)
+<img src="https://github.com/user-attachments/assets/21bb0a82-9152-4122-b757-8b5375dd0159">
 
 </section>
 
