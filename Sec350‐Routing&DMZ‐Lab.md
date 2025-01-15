@@ -18,12 +18,28 @@
 <tr><td></td><td></td></tr>
 </table>
 </section>
-
+<section>
+<h3><b><i>FW01 Setup</i></b></h3>
+<ul>
+<li>Step 1: Change Hostname</li>
+<li>Step 2: Set Interface Descriptions for each interface</li>
+<li>Step 3: </li>
+<li>Step 4: </li>
+<li>Step 5:</li>
+</ul>
+<table><tr><th>Steps</th><th>Commands Used</th></tr>
+<tr><td>Step 1:</td><td><ul><li>configure</li><li>set system host-name fw1-yourname</li><li>commit</li><li>Save</li><li>Exit</li></ul></td></tr>
+<tr><td>Step 2:</td><td><ul><li>configure</li><li>set interfaces ethernet eth0 description sec350-Wan</li><li>set interfaces ethernet eth1 description smz</li><li>set interfaces ethernet eth2 description lan</li><li>commit</li><li>Save</li><li>Exit</li></ul></td></tr>
+<tr><td>Step 3:</td><td>Command 1: </td></tr>
+<tr><td>Step 4:</td><td></td></tr>
+</table>
+</section>
 
 
 
 <div>
 <h2>Deliverables</h2>
+<h5>Deliverable 1: Champlain</h5>
 <img src="https://github.com/user-attachments/assets/21bb0a82-9152-4122-b757-8b5375dd0159">
 
 </div>
