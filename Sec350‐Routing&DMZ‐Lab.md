@@ -21,11 +21,11 @@
 
 
 
-<section>
+<div>
 <h2>Deliverables</h2>
 <img src="https://github.com/user-attachments/assets/21bb0a82-9152-4122-b757-8b5375dd0159">
 
-</section>
+</div>
 
 </body>
 </html>
