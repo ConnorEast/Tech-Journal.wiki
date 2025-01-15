@@ -14,9 +14,19 @@
 <tr><td>Step 1:</td><td>Command 1: "passwd"</td></tr>
 <tr><td>Step 2:</td><td><ul><li>Command 1: "sudo -i"</li><li>Command 2: "adduser connor"</li><li>Command 3:"sudo usermod -aG sudo connor"</li></td></tr>
 <tr><td>Step 3:</td><td>Command 1: "sudo hostnamectl set-hostname rw01-East"</td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>Step 4:</td><td><ul><li>Command 1: "nmtui"</li><li>Set the data equal to the data in the Ip document</li></ul></td></tr>
 <tr><td></td><td></td></tr>
 </section>
+
+
+
+
+<section>
+<h2>Deliverables</h2>
+![{C4B206EC-B0AF-4B7C-A07E-DCCAC7203AB3}](https://github.com/user-attachments/assets/21bb0a82-9152-4122-b757-8b5375dd0159)
+
+</section>
+
 </body>
 </html>
 
