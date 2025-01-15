@@ -33,9 +33,21 @@
 <tr><td>Step 3:</td><td><li>configure</li><li>set interfaces ethernet eth0 address 10.0.17.132/24</li><li>set interfaces ethernet eth1 address 172.16.50.2/29</li> <li>set interfaces ethernet eth2 address 172.16.150.2/24</li></td></tr>
 <tr><td>Step 4:</td><td></td></tr>
 </table>
+![{B194B44F-C428-4C52-A402-AC8FC35F94C7}](https://github.com/user-attachments/assets/ca65fc1c-d665-489f-a03d-64aed4314744)
 </section>
-
-
+<section>
+<h3><b><i>Web01 Setup</i></b></h3>
+<ul>
+<li>Step 1: Add sudo user</li>
+<li>Step 2: Change Hostname</li>
+<li>Step 3: Configure IP</li>
+<li>Step 5:</li>
+</ul>
+<table><tr><th>Steps</th><th>Commands Used</th></tr>
+<tr><td>Step 1:</td><td><ul><li>Command 1: "sudo -i"</li><li>Command 2: "adduser connor"</li><li>Command 3:"sudo usermod -aG wheel connor"</li></td></tr>
+<tr><td>Step 2:</td><td>Command 1: "sudo hostnamectl set-hostname Web01-East"</td></tr>
+<tr><td>Step 3:</td><td>Use the nmtui command to change networking config/td></tr>
+</section>
 
 <div>
 <h2>Deliverables</h2>
@@ -43,8 +55,13 @@
 <img src="https://github.com/user-attachments/assets/21bb0a82-9152-4122-b757-8b5375dd0159">
 <h5>Deliverable 2: Ping google</h5>
 <img src="https://github.com/user-attachments/assets/9ba4c721-fc20-4932-b9d7-b8f888b13391">
+<h5>Deliverable 3:</h5>
+<img src="https://github.com/user-attachments/assets/a2da59a7-16ac-43f5-bf1d-c85bcb85365b">
+<h4>Deliverable 4</h4>
+<img src="https://github.com/user-attachments/assets/783d8622-1801-4492-a4bf-a86d10f7875c">
+<h5>Deliverable 5</h5>
+<img src="https://github.com/user-attachments/assets/87346715-a1a2-45b1-94fe-2f7cf6bd1a34">
 
-![{B194B44F-C428-4C52-A402-AC8FC35F94C7}](https://github.com/user-attachments/assets/ca65fc1c-d665-489f-a03d-64aed4314744)
 
 </div>
 
