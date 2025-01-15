@@ -1,7 +1,7 @@
 [Previous Page](https://github.com/ConnorEast/Tech-Journal/wiki/Spring-2025)
 # Enterprise And Network Security
 Week 1:  
-> [NA]()  
+> [Lab1 Routing and DMZ](https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Routing&DMZ%E2%80%90Lab)  
 > [NA]()  
 > [NA]()  
   
