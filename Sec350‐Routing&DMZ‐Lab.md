@@ -78,18 +78,14 @@
 </ul></td></tr>
 
 <tr><th>Client Side Configuration [IE: Rw01]</th></tr>
-<li>set service dns forwarding listen-address 172.16.50.2</li>
-<li>set service dns forwarding allow-from 172.16.50.0/29</li>
-<li>set service dns forwarding system</li>
-<li>commit save</li>
+<tr><td><ul>
+<li>Command 1: sudo ip route add 172.16.50.0/29 via 10.0.17.132</li>
+<li>Command 2: Systemctl restart Network Manager</li>
+</ul></td></tr>
 </table>
 
 
-<section>
-<h3><b>When setting up the DMZ to be accessible from your rw01 VM, use the following commands.</b></h3>
-Command 1: sudo ip route add 172.16.50.0/29 via 10.0.17.132
-Command 2: Systemctl restart Network Manager
-</section>
+
 
 <div>
 <h2>Deliverables</h2>
