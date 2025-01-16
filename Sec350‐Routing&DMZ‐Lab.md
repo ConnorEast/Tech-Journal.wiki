@@ -90,21 +90,21 @@
 <div>
 <h2>Deliverables</h2>
 <h4>Deliverable 1: Champlain</h4>
-<img src="https://github.com/user-attachments/assets/21bb0a82-9152-4122-b757-8b5375dd0159">
+<img width="959" src="https://github.com/user-attachments/assets/21bb0a82-9152-4122-b757-8b5375dd0159">
 <h4>Deliverable 2: Ping google</h4>
-<img src="https://github.com/user-attachments/assets/9ba4c721-fc20-4932-b9d7-b8f888b13391">
+<img width="959" src="https://github.com/user-attachments/assets/9ba4c721-fc20-4932-b9d7-b8f888b13391">
 <h4>Deliverable 3:</h4>
-<img src="https://github.com/user-attachments/assets/a2da59a7-16ac-43f5-bf1d-c85bcb85365b">
+<img width="959" src="https://github.com/user-attachments/assets/a2da59a7-16ac-43f5-bf1d-c85bcb85365b">
 <h4>Deliverable 4</h4>
-<img src="https://github.com/user-attachments/assets/783d8622-1801-4492-a4bf-a86d10f7875c">
+<img width="959" src="https://github.com/user-attachments/assets/783d8622-1801-4492-a4bf-a86d10f7875c">
 <h4>Deliverable 5</h4>
-<img src="https://github.com/user-attachments/assets/87346715-a1a2-45b1-94fe-2f7cf6bd1a34">
+<img width="959" src="https://github.com/user-attachments/assets/87346715-a1a2-45b1-94fe-2f7cf6bd1a34">
 <h4>Deliverable 6: DMZ site accessible from WAN</h4>
 <img width="959" alt="image" src="https://github.com/user-attachments/assets/4e69429f-97d1-4388-9295-ae6963b23308" />
 <h4>Deliverable 7: </h4>
-<img src="https://github.com/user-attachments/assets/de943d38-fa1c-4ca2-b08f-66a8632406d3">
+<img width="959" src="https://github.com/user-attachments/assets/de943d38-fa1c-4ca2-b08f-66a8632406d3">
 <h4>Deliverable 8</h4>
-<img src="https://github.com/user-attachments/assets/4c45a914-8b14-4b50-8184-c7d6be231d3a">
+<img width="959" src="https://github.com/user-attachments/assets/4c45a914-8b14-4b50-8184-c7d6be231d3a">
 <h4><a href="https://github.com/ConnorEast/Tech-Journal/wiki/Vyos"> Deliverable 9: Vyos Article </h4>
 <h4><a href="https://github.com/ConnorEast/Tech-Journal/wiki/syslog"> Deliverable 10: Syslog  Article </h4>
 
