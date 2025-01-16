@@ -60,6 +60,12 @@
 <h3> Deliverable 1: Query for active connections
 <img src="https://github.com/user-attachments/assets/2e5db491-8d66-4ae8-be04-64f6099621b9">
 <h3> Deliverable 2: Enumerate Users</h3>
-![image](https://github.com/user-attachments/assets/af653490-e335-4154-8f2c-103aca875162)
+<img src="https://github.com/user-attachments/assets/af653490-e335-4154-8f2c-103aca875162">
+<h3> Deliverable 3: DNS A Records </h3>
+<img src="https://github.com/user-attachments/assets/ff2fee2d-dbab-415c-b649-bf43b6d168df">
+<h3>Deliverable 4: Tracert</h3>
+<img src="https://github.com/user-attachments/assets/14630cb8-82e7-4ec3-a035-563d2a45c4d1">
+<h3>Deliverable 5: A Record List</h3>
+
 
 </body>
