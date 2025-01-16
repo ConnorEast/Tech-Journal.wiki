@@ -25,12 +25,33 @@
 <h3>Section 2: AD01 Server Core Basics</h3>
 <table>
 <tr><th>Steps</th><th>Purpose</th></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>Step 1: Confirm the VM is on the LAN adapter</td><td>Allows internal network communication</td></tr>
+<tr><td>Step 2: use the command "sconfig" and go through the setup of section 8</td><td>This allows for you to specify the Ip address, default gateway, and dns servers neccessary for proper network functionality.</td></tr>
+<tr><td>Step 3:Install AD on Server Core <ul>
+<li>"powershell"</li>
+<li>"Install-WindowsFeature AD-Domain-Services -IncludeManagementTools"</li>
+<li>"install-ADDSForest -DomainName east.local"</li>
+</ul></td><td>The first command invokes powershell. The second command installs Active directory domain tools which allows for powershell compatability. The final command creates a new forest called "east.local"</td></tr>
 </table>
+<img src="https://github.com/user-attachments/assets/7c5c40c5-a42c-45e6-bfbe-7cb0a6bf2ccc">
 
+<h3>Configuring MGMT01</h3>
 <table>
 <tr><th>Steps</th><th>Purpose</th></tr>
+<tr><td>
+<ul><li>"cmd"</li>
+<li>"sconfig"</li>
+<li>"5 > Manual"</li></ul></td><td>Opens a command prompt and disables automatic windows updates as new updates may break AD services.</td></tr>
+<tr><td>Step 2: Manually set ip [10.0.5.10], gateway [10.0.5.2] & DNS [10.0.5.5]</td><td></td></tr>
+<tr><td>Step 3: Change the host name and attach to the newly created domain.</td><td></td></tr>
+<tr><td>Step 4: Open Server Manager, Select Manage > Add Rules and Features, and select "Remote Server Administration Tools", "Role Administration Tools", "AD DS and AD LDS Tools", "DHCP Server Tools", "File Services Tools" </td><td></td></tr>
+<tr><td>Step 5: Select "Manage" > "add servers" > "[Name of Core]" </td><td>This adds the core server to the list of managable devices.</td></tr>
+</table>
+
+<img src="https://github.com/user-attachments/assets/cb1f6362-399e-469a-a9ab-d901a8dd7eae">
+
+<table>
+<tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 </table>
