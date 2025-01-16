@@ -58,10 +58,12 @@
 <li>'commit save'</li>
 </ul></td></tr>
 <tr><th>DNS Forwarding</th></tr>
+<tr><td><ul>
 <li>set service dns forwarding listen-address 172.16.50.2</li>
 <li>set service dns forwarding allow-from 172.16.50.0/29</li>
 <li>set service dns forwarding system</li>
 <li>commit save</li>
+</ul></td></tr>
 </table>
 </section>
 
