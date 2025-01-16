@@ -48,7 +48,11 @@
 <tr><td>Step 2:</td><td>Command 1: "sudo hostnamectl set-hostname Web01-East"</td></tr>
 <tr><td>Step 3:</td><td>Use the nmtui command to change networking config/td></tr>
 </section>
-
+<section>
+<h3><b>When setting up the DMZ to be accessible from your rw01 VM, use the following commands.</b></h3>
+Command 1: sudo ip route add 172.16.50.0/29 via 10.0.17.132
+Command 2: Systemctl restart Network Manager
+</section>
 <div>
 <h2>Deliverables</h2>
 <h5>Deliverable 1: Champlain</h5>
@@ -61,8 +65,8 @@
 <img src="https://github.com/user-attachments/assets/783d8622-1801-4492-a4bf-a86d10f7875c">
 <h5>Deliverable 5</h5>
 <img src="https://github.com/user-attachments/assets/87346715-a1a2-45b1-94fe-2f7cf6bd1a34">
-
-
+<h5>Deliverable 6: DMZ site accessible from WAN</h5>
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/4e69429f-97d1-4388-9295-ae6963b23308" />
 </div>
 
 </body>
