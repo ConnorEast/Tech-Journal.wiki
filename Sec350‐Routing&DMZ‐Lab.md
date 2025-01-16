@@ -46,13 +46,14 @@
 <table><tr><th>Steps</th><th>Commands Used</th></tr>
 <tr><td>Step 1:</td><td><ul><li>Command 1: "sudo -i"</li><li>Command 2: "adduser connor"</li><li>Command 3:"sudo usermod -aG wheel connor"</li></td></tr>
 <tr><td>Step 2:</td><td>Command 1: "sudo hostnamectl set-hostname Web01-East"</td></tr>
-<tr><td>Step 3:</td><td>Use the nmtui command to change networking config/td></tr>
+<tr><td>Step 3:</td><td>Use the nmtui command to change networking config/td></tr></table>
 </section>
 <section>
 <h3><b>When setting up the DMZ to be accessible from your rw01 VM, use the following commands.</b></h3>
 Command 1: sudo ip route add 172.16.50.0/29 via 10.0.17.132
 Command 2: Systemctl restart Network Manager
 </section>
+
 <div>
 <h2>Deliverables</h2>
 <h4>Deliverable 1: Champlain</h4>
