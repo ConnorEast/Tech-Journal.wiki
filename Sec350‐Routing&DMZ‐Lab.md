@@ -69,7 +69,10 @@ Command 2: Systemctl restart Network Manager
 <img width="959" alt="image" src="https://github.com/user-attachments/assets/4e69429f-97d1-4388-9295-ae6963b23308" />
 <h4>Deliverable 7: </h4>
 <img src="https://github.com/user-attachments/assets/de943d38-fa1c-4ca2-b08f-66a8632406d3">
-
+<h4>Deliverable 8</h4>
+<img src="https://github.com/user-attachments/assets/4c45a914-8b14-4b50-8184-c7d6be231d3a">
+<h4><a href="https://github.com/ConnorEast/Tech-Journal/wiki/Vyos"> Deliverable 9: Vyos Article </h4>
+<h4><a href="https://github.com/ConnorEast/Tech-Journal/wiki/syslog"> Deliverable 10: Syslog  Article </h4>
 
 </div>
 
