@@ -55,4 +55,11 @@
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 </table>
+<hr>
+<h2>Deliverables
+<h3> Deliverable 1: Query for active connections
+<img src="https://github.com/user-attachments/assets/2e5db491-8d66-4ae8-be04-64f6099621b9">
+<h3> Deliverable 2: Enumerate Users</h3>
+![image](https://github.com/user-attachments/assets/af653490-e335-4154-8f2c-103aca875162)
+
 </body>
