@@ -8,14 +8,12 @@
 <li>Step 2: Add a new sudo User named Connor</li>
 <li>Step 3: Set the Hostname of the device</li>
 <li>Step 4: Configure the IP for the Linux box</li>
-<li>Step 5:</li>
 </ul>
 <table><tr><th>Steps</th><th>Commands Used</th></tr>
 <tr><td>Step 1:</td><td>Command 1: "passwd"</td></tr>
 <tr><td>Step 2:</td><td><ul><li>Command 1: "sudo -i"</li><li>Command 2: "adduser connor"</li><li>Command 3:"sudo usermod -aG sudo connor"</li></td></tr>
 <tr><td>Step 3:</td><td>Command 1: "sudo hostnamectl set-hostname rw01-East"</td></tr>
 <tr><td>Step 4:</td><td><ul><li>Command 1: "nmtui"</li><li>Set the data equal to the data in the Ip document</li></ul></td></tr>
-<tr><td></td><td></td></tr>
 </table>
 </section>
 <section>
@@ -25,7 +23,6 @@
 <li>Step 2: Set Interface Descriptions for each interface</li>
 <li>Step 3: SET IPs to interfaces</li>
 <li>Step 4: Gateway And DNS</li>
-<li>Step 5:</li>
 </ul>
 <table><tr><th>Steps</th><th>Commands Used</th></tr>
 <tr><td>Step 1:</td><td><ul><li>configure</li><li>set system host-name fw1-yourname</li><li>commit</li><li>Save</li><li>Exit</li></ul></td></tr>
@@ -33,7 +30,7 @@
 <tr><td>Step 3:</td><td><li>configure</li><li>set interfaces ethernet eth0 address 10.0.17.132/24</li><li>set interfaces ethernet eth1 address 172.16.50.2/29</li> <li>set interfaces ethernet eth2 address 172.16.150.2/24</li></td></tr>
 <tr><td>Step 4:</td><td></td></tr>
 </table>
-![{B194B44F-C428-4C52-A402-AC8FC35F94C7}](https://github.com/user-attachments/assets/ca65fc1c-d665-489f-a03d-64aed4314744)
+<img src="https://github.com/user-attachments/assets/ca65fc1c-d665-489f-a03d-64aed4314744">
 </section>
 <section>
 <h3><b><i>Web01 Setup</i></b></h3>
@@ -48,6 +45,44 @@
 <tr><td>Step 2:</td><td>Command 1: "sudo hostnamectl set-hostname Web01-East"</td></tr>
 <tr><td>Step 3:</td><td>Use the nmtui command to change networking config/td></tr></table>
 </section>
+<section>
+<h3>Nat/DNS Setup on Firewall</h3>
+<table>
+<tr><th>Nat Forwarding</th></tr>
+<tr><td><ul>
+<li>"configure"</li>
+<li>'set nat source rule 10 description "NAT FROM DMZ to WAN"'</li>
+<li>'set nat source rule 10 outbound-interface eth0'</li>
+<li>'set nat source rule 10 source address 172.16.50.0/29'</li>
+<li>'set nat source rule 10 translation address masquerade'</li>
+<li>'commit save'</li>
+</ul></td></tr>
+<tr><th>DNS Forwarding</th></tr>
+<li>set service dns forwarding listen-address 172.16.50.2</li>
+<li>set service dns forwarding allow-from 172.16.50.0/29</li>
+<li>set service dns forwarding system</li>
+<li>commit save</li>
+</table>
+</section>
+
+<h3>WebServer Configuration</h3>
+<table>
+<tr><th>General Commands [Web01]</th></tr>
+<tr><td><ul>
+<li>"sudo systemctl status httpd"</li>
+<li>"sudo yum httpd"</li>
+<li>firewall-cmd -permanent --add-port 80/tcp</li>
+<li>firewall-cmd -permanent --add-port 443/tcp</li>
+</ul></td></tr>
+
+<tr><th>Client Side Configuration [IE: Rw01]</th></tr>
+<li>set service dns forwarding listen-address 172.16.50.2</li>
+<li>set service dns forwarding allow-from 172.16.50.0/29</li>
+<li>set service dns forwarding system</li>
+<li>commit save</li>
+</table>
+
+
 <section>
 <h3><b>When setting up the DMZ to be accessible from your rw01 VM, use the following commands.</b></h3>
 Command 1: sudo ip route add 172.16.50.0/29 via 10.0.17.132
