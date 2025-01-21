@@ -17,6 +17,11 @@
 <li>NAND [NOT AND] Flash= A non-volatile memory</li>
 <li>HPA [Host Protected Area]: A reserved area on a hard disk drive </li>
 <li>DCO [Device Configuration Overlay]: A hidden area on a hard disk drive </li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
 
 
 </ul>
