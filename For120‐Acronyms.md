@@ -12,6 +12,13 @@
 <li>HDD [Hard Drive Disk]: A non-volatile data storage disk.</li>
 <li>LBA [Logical Block Analysis]: A linear addressing scheme to locate data blocks</li>
 <li>ECC [Error Correcting Code]: An encoding </li>
+<li>NVME = A small SSD which can be connected to the motherboard </li>
+<li>SSD [Solid state drives] = Storage chips mounted/soldered to a circuit board (use SATA) </li>
+<li>NAND [NOT AND] Flash= A non-volatile memory</li>
+<li>HPA [Host Protected Area]: A reserved area on a hard disk drive </li>
+<li>DCO [Device Configuration Overlay]: A hidden area on a hard disk drive </li>
+
+
 </ul>
 <h3>Terminology</h3>
 <table> 
@@ -20,12 +27,12 @@
 <tr><td>Heads:</td><td>the number of sides according to platter type</td></tr>
 <tr><td>Sector:</td><td>How much data can be stored [1 sector = 512Bytes] Typically sectors have an ID, A Synchronization Field and a ECC. Sectors can become damaged due to Excessive Rewrites, Viruses, or Sudden voltage surges</td></tr>
 <tr><td>Track:</td><td>Tracks are numbered from 0 and start on the outside of the platter.</td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>Blocks</td><td>a section of storage in an SSD [1 megabyte].</td></tr>
+<tr><td>Cage</td><td>a chain of blocks </td></tr>
+<tr><td>Section</td><td> a group of Cages which equal 512 bytes</td></tr>
+<tr><td>Stale:</td><td>A sector which has been blocked for rewriting</td></tr>
+<tr><td>Unparticipation:</td><td>An area which has not been formatted to hold data</td></tr>
+<tr><td>Partition:</td><td>An area which is formatted and active to hold data</td></tr>
 </table>
 
 
