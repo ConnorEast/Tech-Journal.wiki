@@ -16,16 +16,23 @@
 <h3>Terminology</h3>
 <table> 
 <tr><th>Term</th><th>Definition</th></tr>
+<tr><td>Cylinder:</td><td>a group of tracks in a hard drive that can be accessed at the same time by the read/write head. Cylinder = total number of tracks.</td></tr>
+<tr><td>Heads:</td><td>the number of sides according to platter type</td></tr>
+<tr><td>Sector:</td><td>How much data can be stored [1 sector = 512Bytes] Typically sectors have an ID, A Synchronization Field and a ECC. Sectors can become damaged due to Excessive Rewrites, Viruses, or Sudden voltage surges</td></tr>
+<tr><td>Track:</td><td>Tracks are numbered from 0 and start on the outside of the platter.</td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
-
-
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
 </table>
 
 
+<h1> Equations: </h1>
+<table><tr><td>Capacity = Cylinder * Head * Sector_Size</td></tr>
 
+</table>
 
 
 
