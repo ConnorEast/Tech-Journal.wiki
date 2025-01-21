@@ -1,9 +1,8 @@
 [Previous Page](https://github.com/ConnorEast/Tech-Journal/wiki/Spring-2025)
 # Introduction To Digital Forensics   
 Week 1:  
-> [NA]()  
-> [NA]()  
-> [NA]()  
+> [Forensics Definitions list](https://github.com/ConnorEast/Tech-Journal/wiki/For120%E2%80%90Acronyms)  
+> [Lab 1.1 Creating VHD](https://docs.google.com/document/d/1K6vFImpR9o_3VJdhl6ZCF8cLQ236121hEnSi9B891T4/edit?tab=t.0)  
   
 Week 2:  
 > [NA]()  
