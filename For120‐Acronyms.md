@@ -39,7 +39,7 @@
 <tr><td>Stale:</td><td>A sector which has been blocked for rewriting</td></tr>
 <tr><td>Unparticipation:</td><td>An area which has not been formatted to hold data</td></tr>
 <tr><td>Partition:</td><td>An area which is formatted and active to hold data</td></tr>
-<tr><td>Evidence container: A term referring to forensic file formats</td></tr>
+<tr><td>Evidence container:</td><td> A term referring to forensic file formats</td></tr>
 </table>
 
 
