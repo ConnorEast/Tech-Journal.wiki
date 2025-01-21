@@ -17,10 +17,11 @@
 <li>NAND [NOT AND] Flash= A non-volatile memory</li>
 <li>HPA [Host Protected Area]: A reserved area on a hard disk drive </li>
 <li>DCO [Device Configuration Overlay]: A hidden area on a hard disk drive </li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>dd/Raw: the original format for forensic imaging.  This does not contain addition metadata and is a bit-by-bit copy. The images themselves should match the data source when hashed</li>
+<li>E01 [Encase EWF]: Proprietary format from EnCase, supports metadata, compression, encryption, hashing, and split files.</li>
+<li>FTK SMART: Proprietary format of AccessData. A image format which allows for metadata, compression, encryption, hashing and split files
+</li>
+<li>AFF [Advanced Forensic Format]: AFF images include all of the expected features of a forensic format + encryption. Open source and extensible file format.</li>
 <li></li>
 
 
@@ -38,6 +39,7 @@
 <tr><td>Stale:</td><td>A sector which has been blocked for rewriting</td></tr>
 <tr><td>Unparticipation:</td><td>An area which has not been formatted to hold data</td></tr>
 <tr><td>Partition:</td><td>An area which is formatted and active to hold data</td></tr>
+<tr><td>Evidence container: A term referring to forensic file formats</td></tr>
 </table>
 
 
