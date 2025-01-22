@@ -51,7 +51,7 @@
 <tr><td>set nat source rule 20 translation address masquerade</td><td>CLI</td><td>This command allows for the data being sent to be mapped to a forward facing network address.</td></tr>
 <tr><td>set service dns forwarding listen-address 172.16.150.2</td><td>CLI</td><td>Sets DNS to listen to the LANS default gateway</td></tr>
 <tr><td>commit save</td><td>CLI</td><td>Saves the commands used previously</td></tr>
-
+<tr><th><b>Installing Chrome Remote Desktop Manager</b></th></tr>
 <tr><td></td><td></td><td></td></tr>
 </table>
 <hr>
