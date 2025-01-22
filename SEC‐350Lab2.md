@@ -44,12 +44,12 @@
 <tr><td>sudo adduser connor</td><td>CMD</td><td>Creates a user named connor</td></tr>
 <tr><td>sudo usermod -aG sudo connor</td><td>CMD</td><td>Adds connor to the sudo group</td></tr>
 <tr><td>sudo passwd champuser</td><td>CMD</td><td>Changes the default password of the champuser account</td></tr>
-<tr><th>NAT Forwarding on Firewall</th></tr>
-<tr><td>set nat source rule 20 description "NAT FROM DMZ to WAN"</td><td></td><td></td></tr>
-<tr><td>set nat source rule 20 outbound-interface eth0</td><td></td><td></td></tr>
-<tr><td>set nat source rule 20 source address 172.16.150.0/24</td><td></td><td></td></tr>
-<tr><td>set nat source rule 20 translation address masquerade</td><td></td><td></td></tr>
-<tr><td>commit save</td><td></td><td></td></tr>
+<tr><th><b>NAT Forwarding on Firewall</b></th></tr>
+<tr><td>set nat source rule 20 description "NAT FROM DMZ to WAN"</td><td>CLI</td><td>Sets a description for the new rule</td></tr>
+<tr><td>set nat source rule 20 outbound-interface eth0</td><td>CLI</td><td>Applies the new rule facing outbound in order to allow for network traffic flow</td></tr>
+<tr><td>set nat source rule 20 source address 172.16.150.0/24</td><td>CLI</td><td>Sets the source address equal to the network address of the LAN network</td></tr>
+<tr><td>set nat source rule 20 translation address masquerade</td><td>CLI</td><td>This command allows for the data being sent to be mapped to a forward facing network address.</td></tr>
+<tr><td>commit save</td><td>CLI</td><td>Saves the commands used previously</td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 </table>
