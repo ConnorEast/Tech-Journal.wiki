@@ -61,7 +61,7 @@
 <h3>Deliverable 4: Tracert</h3>
 <img src="https://github.com/user-attachments/assets/14630cb8-82e7-4ec3-a035-563d2a45c4d1">
 <h3>Deliverable 5: A Record List</h3>
-![image](https://github.com/user-attachments/assets/1f5e299c-c860-4f7d-ad20-5bed05ed5e04)
+<img src="https://github.com/user-attachments/assets/1f5e299c-c860-4f7d-ad20-5bed05ed5e04">
 <h3>Deliverable 6: Vocabulary</h3>
 <table>
 <tr><td><b>Server Core:</b></td><td>A CLI based server focusing on improved speed via the removal of UI. Typically it used powershell for any and all changes which need to be made.</td></tr>
