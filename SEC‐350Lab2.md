@@ -49,8 +49,9 @@
 <tr><td>set nat source rule 20 outbound-interface eth0</td><td>CLI</td><td>Applies the new rule facing outbound in order to allow for network traffic flow</td></tr>
 <tr><td>set nat source rule 20 source address 172.16.150.0/24</td><td>CLI</td><td>Sets the source address equal to the network address of the LAN network</td></tr>
 <tr><td>set nat source rule 20 translation address masquerade</td><td>CLI</td><td>This command allows for the data being sent to be mapped to a forward facing network address.</td></tr>
+<tr><td>set service dns forwarding listen-address 172.16.150.2</td><td>CLI</td><td>Sets DNS to listen to the LANS default gateway</td></tr>
 <tr><td>commit save</td><td>CLI</td><td>Saves the commands used previously</td></tr>
-<tr><td></td><td></td><td></td></tr>
+
 <tr><td></td><td></td><td></td></tr>
 </table>
 <hr>
