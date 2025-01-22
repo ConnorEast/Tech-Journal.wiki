@@ -41,9 +41,9 @@
 <table> 
 <tr><th>Command Used</th><th>Terminal Used</th><th>Purpose</th></tr>
 <tr><td>nmtui</td><td>CMD [MGMT]</td><td>Set the IP to 192.168.150.3/24. Change the default gateway to 192.168.150.2</td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>sudo adduser connor</td><td>CMD</td><td>Creates a user named connor</td></tr>
+<tr><td>sudo usermod -aG sudo connor</td><td>CMD</td><td>Adds connor to the sudo group</td></tr>
+<tr><td>sudo passwd champuser</td><td>CMD</td><td>Changes the default password of the champuser account</td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
