@@ -5,21 +5,23 @@
 <a href ="https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90350-Enterprise-&-Net-Security"> < Previous Page </a>
 <h1> Lab2 </h1>
 <hr>
-<h3>Section 1 Command List</h3>
+<h3>Section 1 Standardization on Time (System: RW01)</h3>
 <table> 
 <tr><th>Command Used</th><th>Terminal Used</th><th>Purpose</th></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>sudo vi etc/rsyslog.conf</td><td>CMD</td><td>Commenting out of line "$ActionFileDefaultTemplate RSYSLOG_TraditionalFileFormat" This will allow for us to list out all date time data in log messages</td></tr>
+<tr><td>logger -t test whattimeisit2</td><td>CMD</td><td>Adds a new piece of data "whattimeisit2" to the rsyslog file</td></tr>
+<tr><td>sudo cat /var/log/syslog | grep whattimeisit</td><td>CMD</td><td>Prints the contents of syslog where the data has in it "whattimeisit"</td></tr>
+<tr><td>ssh connor@172.16.50.3</td><td>CMD</td><td> remote access to the web server through the user "connor". The web server IP being 172.16.50.3</td></tr>
+<tr><td>ssh connor@172.16.50.5</td><td>CMD</td><td>remote access to the log server through the user "connor". The log server's IP being 172.16.50.5</td></tr>
 </table>
+<h4> Deliverable 1: </h4>
+<img src="https://github.com/user-attachments/assets/c4ac49d4-4344-40ce-be71-cf325e714109">
+<h4> Deliverable 2: </h4>
+<img src="https://github.com/user-attachments/assets/d482e1c4-6340-4449-8cf6-fb46de4d8566">
+<h4> Deliverable 3: </h4>
+<img src="https://github.com/user-attachments/assets/a8c6fccf-3c8d-4c39-850c-b9b11d07aff9">
+
+
 <hr>
 
 
