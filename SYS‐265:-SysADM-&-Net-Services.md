@@ -6,7 +6,7 @@ Week 1:
 > [NA]()  
   
 Week 2:  
-> [NA]()  
+> [NA](https://github.com/ConnorEast/Tech-Journal/wiki/Sys%E2%80%90265Lab2)  
 > [NA]()  
 > [NA]()  
   
