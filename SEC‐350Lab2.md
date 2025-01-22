@@ -40,7 +40,7 @@
 <h3>Section 2 Command List</h3>
 <table> 
 <tr><th>Command Used</th><th>Terminal Used</th><th>Purpose</th></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>nmtui</td><td>CMD [MGMT]</td><td>Set the IP to 192.168.150.3/24. Change the default gateway to 192.168.150.2</td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
