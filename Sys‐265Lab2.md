@@ -63,9 +63,9 @@
 </table>
 
 <h4>Deliverable 1:</h4>
-<h4>Deliverable 1:</h4>
-<h4>Deliverable 1:</h4>
-<h4>Deliverable 1:</h4>
+<h4>Deliverable 2:</h4>
+<h4>Deliverable 3:</h4>
+<h4>Deliverable 4:</h4>
 
 
 
