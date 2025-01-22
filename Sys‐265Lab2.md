@@ -4,18 +4,7 @@
 <h1>SNMP [Simple Network Management Protocol] lab</h1>
 <ul><li>RFC codes: 1157, 2573, 3413,</li><li> 3416; SNMP Ports [161/UDP , 162/UDP(SNPT Trap)].</li><li> MIB [Management Information Base]</li><li> OIB [Object]</li>
 
-
-
-
-
-
-
-
-
-
-
-
-<h3>Section 1 Command List</h3>
+<h3>Section 1: Enable SNPM agent on FW1</h3>
 <table> 
 <tr><th>Command Used</th><th>Terminal Used</th><th>Purpose</th></tr>
 <tr><td></td><td></td><td></td></tr>
