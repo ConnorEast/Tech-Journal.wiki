@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head></head><body>
-<h1>SNMP lab</h1>
+<h1>SNMP [Simple Network Management Protocol] lab</h1>
+<sub><ul><li>RFC codes: 1157, 2573, 3413,</li><li> 3416; SNMP Ports [161/UDP , 162/UDP(SNPT Trap)].</li><li> MIB [Management Information Base]</li><li> OIB [Object]</li> </sub>
 
 
 
