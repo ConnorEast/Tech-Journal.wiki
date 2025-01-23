@@ -62,11 +62,16 @@
 <h4>Deliverable 1: SNMP Values</h4>
 <img src="https://github.com/user-attachments/assets/f54321c6-d64c-4a54-8116-7ce8dd04c40f">
 
-<h4>Deliverable 2: SNMP values on Web01</h4>
+<h4>Deliverable 2: SNMP values on Web01/AD01/MGMT01</h4>
 <img src="https://github.com/user-attachments/assets/993102e9-fd65-442c-845f-5259d2139534">
+<img src="https://github.com/user-attachments/assets/2fb4a994-5ce2-4b90-8696-b1159e616056">
+<img src="https://github.com/user-attachments/assets/701f5b01-c9de-412b-814e-0c654d7ba442">
 
 <h4>Deliverable 3:</h4>
+<img src="https://github.com/user-attachments/assets/bf8c6dc6-5925-4a91-9a43-25a3e2dc4b28">
+
 <h4>Deliverable 4:</h4>
+<img src="https://github.com/user-attachments/assets/97e9b7dd-1054-4f39-95ea-97d5d177ec23>
 
 
 
