@@ -63,7 +63,7 @@
 <img src="https://github.com/user-attachments/assets/f54321c6-d64c-4a54-8116-7ce8dd04c40f">
 
 <h4>Deliverable 2: SNMP values on Web01</h4>
-![image](https://github.com/user-attachments/assets/993102e9-fd65-442c-845f-5259d2139534)
+<img src="https://github.com/user-attachments/assets/993102e9-fd65-442c-845f-5259d2139534">
 
 <h4>Deliverable 3:</h4>
 <h4>Deliverable 4:</h4>
