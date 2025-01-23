@@ -71,7 +71,7 @@
 <img src="https://github.com/user-attachments/assets/bf8c6dc6-5925-4a91-9a43-25a3e2dc4b28">
 
 <h4>Deliverable 4:</h4>
-<img src="https://github.com/user-attachments/assets/97e9b7dd-1054-4f39-95ea-97d5d177ec23>
+<img src="https://github.com/user-attachments/assets/97e9b7dd-1054-4f39-95ea-97d5d177ec23">
 
 
 
