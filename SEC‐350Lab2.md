@@ -58,6 +58,16 @@
 <tr><td>wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf</td><td></td><td></td></tr>
 <tr><td>cat 03-sec350.conf</td><td></td><td></td></tr>
 <tr><td>sudo mv 03-sec350.conf /etc/syslog.d</td><td></td><td></td></tr>
+<tr><td>FW01 - Logging Events</td></tr>
+<tr><td>set system syslog host 172.16.50.5 facility authpriv level info</td><td></td><td></td></tr>
+<tr><td>commit save</td><td></td><td></td></tr>
+<tr><td>exit exit, Reloggin</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 </table>
 <hr>
