@@ -53,6 +53,12 @@
 <tr><td>commit save</td><td>CLI</td><td>Saves the commands used previously</td></tr>
 <tr><th><b>Installing Chrome Remote Desktop Manager</b></th></tr>
 <tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
 </table>
 <hr>
 
