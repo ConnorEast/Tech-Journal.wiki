@@ -52,15 +52,19 @@
 <tr><td>set service dns forwarding listen-address 172.16.150.2</td><td>CLI</td><td>Sets DNS to listen to the LANS default gateway</td></tr>
 <tr><td>commit save</td><td>CLI</td><td>Saves the commands used previously</td></tr>
 <tr><th><b>Installing Chrome Remote Desktop Manager</b></th></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>ssh-keygen</td><td>MGMT CLI</td><td>Go through generalized Setup</td></tr>
+<tr><td>ssh-copy-id connor@172.16.50.5</td><td>MGMT CLI</td><td></td></tr>
+<tr><td>ssh connor@172.16.50.5</td><td></td><td></td></tr>
+<tr><td>wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf</td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 </table>
 <hr>
+<h3>Deliverable 1: Remote Access</h3>
+<img src="https://github.com/user-attachments/assets/993aacf8-51c8-4d03-b971-c14ecdaff333">
+<img src="https://github.com/user-attachments/assets/990a4f5b-09d2-4cbf-84ab-11d7733e9fb8">
+<h3>Deliverable 2:
 
 
 
