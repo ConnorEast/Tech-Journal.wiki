@@ -54,15 +54,15 @@
 <li></li>
 <h4>The Powershell Script Written out.</h4>
 <table><tr><td>
-<ul><li><i># locate Domain user and assign it to a variable</i></li>
+<ul><li><i><b># locate Domain user and assign it to a variable</b></i></li>
 <li>$domainUserName = [System.Security.Principal.WindowsIdentity]::GetCurrent().name</li>
-<li><i># Locates the IPv4 address from the first network adapter available and assign it to a variable</i></li>
+<li><i><b># Locates the IPv4 address from the first network adapter available and assign it to a variable</b></i></li>
 <li>$networkAddress = Get-NetIPAddress | Where-Object { $_.AddressFamily -eq 'IPv4'}</li>
-<li><i># Get DHCP Server IP From network address and assign it to a variable</i></li>
+<li><i><b># Get DHCP Server IP From network address and assign it to a variable</b></i></li>
 <li>$dhcpServerIP = Get-WmiObject -Class Win32_NetworkAdapterConfiguration | Where-Object {$_.DHCPEnabled -eq $true} | Select-Object -ExpandProperty DHCPServer</li>
-<li><i># Get DNS Server Address and set it equal to a variable</i></li>
+<li><i><b># Get DNS Server Address and set it equal to a variable</b></i></li>
 <li>$dnsIP = Get-DnsClientServerAddress | Select-Object -ExpandProperty ServerAddresses</li>
-<li><i># The following commands output the contents of the variables above</i></li>
+<li><i><b># The following commands output the contents of the variables above</b></i></li>
 <li>Write-Host "Domain User: $domainUserName"</li>
 <li>Write-Host "IPv4 Address: $($networkAddress.IPAddress)"</li>
 <li>Write-Host "DHCP Server: $dhcpServerIP"</li>
