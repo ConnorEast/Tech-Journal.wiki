@@ -4,7 +4,7 @@
 <body>
 <h3> Install DHCP tools to windows AD core </h3>
 <table>
-<tr><th></th><th></th><th></th></tr>
+<tr><th>Step</th><th>Section</th><th>Images [If needed]</th></tr>
 <tr><td>In "Server manager" go to > "tools\add-roles-and-features"</td><td></td><td></td></tr>
 <tr><td>Under Server Rules: Select "DHCP Server"</td><td></td><td></td></tr>
 <tr><td>Continue to the "results" tab and hit install</td><td></td><td></td></tr>
@@ -31,11 +31,20 @@
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/8ffb0810-933e-45ac-9804-eef311b1db8e" />
 </td></tr>
 <tr><td>Complete the rest of the setup</td><td></td><td></td></tr>
-
-
-
-
 </table>
+<h3> On your Wks01 server change the ethernet IPv4 settings to automatic instead of manual. before running the following commands
+<table><tr><th>Command</th><th>Sect</th><th>Image</th></tr>
+<tr><td>ipconfig /release</td><td>CLI</td><td>
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5e61d71b-628c-4437-b93c-e29f870c1a20" />
+</td></tr>
+<tr><td>ipconfig /renew</td><td>CLI</td><td>
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/65b064f3-2eeb-447e-9821-d22ac60ace1a" />
+</td></tr>
+<tr><td>ipconfig /all</td><td>CLI</td><td>
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/de1fb98a-1642-4ff7-b074-cdab947d3717" />
+</td></tr>
+</table>
+
 
 
 
