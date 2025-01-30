@@ -6,7 +6,7 @@ Week 1:
 > [NA]()  
   
 Week 2:  
-> [NA](https://github.com/ConnorEast/Tech-Journal/wiki/Sys%E2%80%90265Lab2)  
+> [SNMP [Simple Network Management Protocol] lab](https://github.com/ConnorEast/Tech-Journal/wiki/Sys%E2%80%90265Lab2)  
 > [NA]()  
 > [NA]()  
   
