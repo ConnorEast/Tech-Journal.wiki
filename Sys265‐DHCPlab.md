@@ -22,11 +22,15 @@
 <tr><td>On the page labeled "IP Address Range" insert the information neccessarry for your system</td><td></td><td>
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/5d2ce57c-918b-490d-bb39-23dfab45612d" />
 </td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>On the page labeled "Add Exclusions and Delay" Leave it blank unless you have devices that need a specific IP to function</td><td></td><td></td></tr>
+<tr><td>On the page labeled "lease duration" feel free to leave it as is</td><td></td><td>
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/4f9d84be-21f3-458a-a432-2f2a4dbfd501" />
+</td></tr>
+<tr><td>On the page labeled "Configure DHCP Options" confirm yes is selected and hit next</td><td></td><td></td></tr>
+<tr><td>On the page labeled "Router (Default Gateway)" insert 10.0.5.2 in the location labeled "ip address"</td><td></td><td>
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/8ffb0810-933e-45ac-9804-eef311b1db8e" />
+</td></tr>
+<tr><td>Complete the rest of the setup</td><td></td><td></td></tr>
 
 
 
