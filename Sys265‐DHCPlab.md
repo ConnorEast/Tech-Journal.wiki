@@ -44,7 +44,7 @@
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/de1fb98a-1642-4ff7-b074-cdab947d3717" />
 </td></tr>
 </table>
-<h3>Section 2: Create a script</h3>
+<h3>Section 2: Create a script that locates the following information</h3>
 <ul>
 <li>Named Domain User: connor.east-adm</li>
 <li>IPv4 Address: </li>
@@ -52,7 +52,7 @@
 <li>Gateway IP: 10.0.5.2</li>
 <li>DNS's IP: 10.0.5.5</li>
 <li></li>
-
+<h4>The Powershell Script Written out.</h4>
 <table><tr><td>
 <ul><li># locate Domain user and assign it to a variable</li>
 <li>$domainUserName = [System.Security.Principal.WindowsIdentity]::GetCurrent().name</li>
