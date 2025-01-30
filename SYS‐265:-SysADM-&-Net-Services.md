@@ -11,7 +11,7 @@ Week 2:
 > [NA]()  
   
 Week 3:  
-> [NA]()  
+> [DHCP Lab Setup](https://github.com/ConnorEast/Tech-Journal/wiki/Sys265%E2%80%90DHCPlab)  
 > [NA]()  
 > [NA]()  
   
