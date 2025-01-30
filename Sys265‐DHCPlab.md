@@ -12,6 +12,15 @@
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/f36503d5-f900-40dc-8cbd-217bcc50e6af" />
 </td></tr>
 <tr><td>On the page labeled "Post-Install configuration wizard" confirm an admin accounts credentials are used. IE:connor.east-adm</td><td></td><td></td></tr>
+<tr><td>Right click on the server and select DHCP services</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+
+
+
+
 </table>
 
 
