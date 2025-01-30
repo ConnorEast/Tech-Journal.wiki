@@ -44,6 +44,24 @@
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/de1fb98a-1642-4ff7-b074-cdab947d3717" />
 </td></tr>
 </table>
+<h3>Section 2: Create a script</h3>
+<ul>
+<li>Named Domain User: connor.east-adm</li>
+<li>IPv4 Address: </li>
+<li>DHCP Server IP: 10.0.5.5</li>
+<li>Gateway IP: 10.0.5.2</li>
+<li>DNS's IP: 10.0.5.5</li>
+<li></li>
+
+
+
+
+
+
+<hr>
+<h3>Deliverable 1: IPconfig /all</h3>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/80a34ebf-defb-433a-a2b1-eed71a5f25b5" />
+<h3>Deliverable 2: dhcp_check.ps1</h3>
 
 
 
