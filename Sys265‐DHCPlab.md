@@ -53,7 +53,22 @@
 <li>DNS's IP: 10.0.5.5</li>
 <li></li>
 
-
+<table><tr><td>
+<ul><li># locate Domain user and assign it to a variable</li>
+<li>$domainUserName = [System.Security.Principal.WindowsIdentity]::GetCurrent().name</li>
+<li># Locates the IPv4 address from the first network adapter available and assign it to a variable</li>
+<li>$networkAddress = Get-NetIPAddress | Where-Object { $_.AddressFamily -eq 'IPv4'}</li>
+<li># Get DHCP Server IP From network address and assign it to a variable</li>
+<li>$dhcpServerIP = Get-WmiObject -Class Win32_NetworkAdapterConfiguration | Where-Object {$_.DHCPEnabled -eq $true} | Select-Object -ExpandProperty DHCPServer</li>
+<li># Get DNS Server Address and set it equal to a variable</li>
+<li>$dnsIP = Get-DnsClientServerAddress | Select-Object -ExpandProperty ServerAddresses</li>
+<li># The following commands output the contents of the variables above</li>
+<li>Write-Host "Domain User: $domainUserName"</li>
+<li>Write-Host "IPv4 Address: $($networkAddress.IPAddress)"</li>
+<li>Write-Host "DHCP Server: $dhcpServerIP"</li>
+<li>Write-Host "Gateway IP: $gatewayIP"</li>
+<li>Write-Host "DNS IP: $dnsIP"</li></ul>
+</td></tr></table>
 
 
 
@@ -62,7 +77,9 @@
 <h3>Deliverable 1: IPconfig /all</h3>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/80a34ebf-defb-433a-a2b1-eed71a5f25b5" />
 <h3>Deliverable 2: dhcp_check.ps1</h3>
+<img width="100%" src="https://github.com/user-attachments/assets/432eebe7-3cf0-4f9a-972e-5a7d3033ecaf">
 
+<img width="100%" src="https://github.com/user-attachments/assets/099a5557-9e7d-4e02-bc3c-ad26909ad53d">
 
 
 
