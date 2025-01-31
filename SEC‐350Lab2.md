@@ -54,14 +54,22 @@
 <tr><th><b>Installing Chrome Remote Desktop Manager</b></th></tr>
 <tr><td>ssh-keygen</td><td>MGMT CLI</td><td>Go through generalized Setup</td></tr>
 <tr><td>ssh-copy-id connor@172.16.50.5</td><td>MGMT CLI</td><td></td></tr>
-<tr><td>ssh connor@172.16.50.5</td><td></td><td></td></tr>
-<tr><td>wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf</td><td></td><td></td></tr>
-<tr><td>cat 03-sec350.conf</td><td></td><td></td></tr>
-<tr><td>sudo mv 03-sec350.conf /etc/syslog.d</td><td></td><td></td></tr>
+<tr><td>ssh connor@172.16.50.5</td><td>MGMT CLI</td><td></td></tr>
+<tr><td>vi /etc/rsyslog.conf</td><td>Rem-Log CLI</td><td>Comment out the following lines to decrease rule overlap issues
+<ul>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+</td></tr>
+<tr><td>cd /var/log</td><td>Rem-Log CLI</td><td></td></tr>
+<tr><td>wget https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf</td><td>Rem-Log CLI</td><td></td></tr>
+<tr><td>cat 03-sec350.conf</td><td>Rem-Log CLI</td><td></td></tr>
 <tr><td>FW01 - Logging Events</td></tr>
-<tr><td>set system syslog host 172.16.50.5 facility authpriv level info</td><td></td><td></td></tr>
-<tr><td>commit save</td><td></td><td></td></tr>
-<tr><td>exit exit, Reloggin</td><td></td><td></td></tr>
+<tr><td>set system syslog host 172.16.50.5 facility authpriv level info</td><td>FW01 CLI</td><td></td></tr>
+<tr><td>commit save</td><td></td>FW01 CLI<td></td></tr>
+<tr><td>exit exit, Reloggin</td>FW01 CLI<td></td><td></td></tr>
 <tr><td>Log Server Commands</td></tr>
 <tr><td>sudo yum install tree</td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
