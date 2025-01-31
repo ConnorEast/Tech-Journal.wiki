@@ -70,7 +70,7 @@
 <tr><td>set system syslog host 172.16.50.5 facility authpriv level info</td><td>FW01 CLI</td><td></td></tr>
 <tr><td>commit save</td><td></td>FW01 CLI<td></td></tr>
 <tr><td>exit exit, Reloggin</td>FW01 CLI<td></td><td></td></tr>
-<tr><td>Log Server Commands - Install Tree</td></tr>
+<tr><th><b><i>Log Server Commands - Install Tree</i></b></th></tr>
 <tr><td>repo_file=/etc/yum.repos.d/CentOS-Base.repo</td><td></td><td></td></tr>
 <tr><td>cp ${repo_file} ~/CentOS-Base.repo.backup</td><td></td><td></td></tr>
 <tr><td>sudo sed -i s/mirrorlist.centos.org/vault.centos.org/ ${repo_file}</td><td></td><td></td></tr>
