@@ -75,4 +75,4 @@ Week 15:
 > [NA]()  
   
 Complete Guide:  
-> [NA](https://github.com/ConnorEast/Tech-Journal/wiki/SYS265%E2%80%90Complete)  
+> [SYS265 Complete Guide](https://github.com/ConnorEast/Tech-Journal/wiki/SYS265%E2%80%90Complete)  
