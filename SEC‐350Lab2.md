@@ -57,10 +57,10 @@
 <tr><td>ssh connor@172.16.50.5</td><td>MGMT CLI</td><td></td></tr>
 <tr><td>vi /etc/rsyslog.conf</td><td>Rem-Log CLI</td><td>Comment out the following lines to decrease rule overlap issues
 <ul>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>$ModLoad imudp</li>
+<li>$UDPServerRun 514</li>
+<li>$ModLoad imtcp</li>
+<li>$InputTCPServerRun 514</li>
 </ul>
 </td></tr>
 <tr><td>cd /var/log</td><td>Rem-Log CLI</td><td></td></tr>
