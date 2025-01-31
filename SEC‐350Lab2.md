@@ -77,22 +77,10 @@
 <tr><td>sudo sed -i s/mirror.centos.org/vault.centos.org/ ${repo_file}</td><td></td><td></td></tr>
 <tr><td>sudo yum clean all</td><td></td><td></td></tr>
 <tr><td>sudo yum install tree</td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>cd /var/log/remote-syslog/fw1-East</td><td></td><td></td></tr>
+<tr><td>clear</td><td></td><td></td></tr>
+<tr><td>tree</td><td></td><td></td></tr>
+<tr><td>cat 2025.01.31.login.log | grep FAILED</td><td></td><td></td></tr>
 </table>
 <hr>
 <h3>Deliverable 1: Remote Access</h3>
@@ -104,45 +92,8 @@
 <h3>Deliverable 3: Failed Log In Logs</h3>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/bbfe999c-cf99-4047-9cbd-e9512f5b9b42" />
 
-<h4>Deliverable 4: Tree Thing</h4>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<h3>Section 3 Command List</h3>
-<table> 
-<tr><th>Command Used</th><th>Terminal Used</th><th>Purpose</th></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-</table>
-
-
-
-
-
-
-
-
-
+<h4>Deliverable 4: Tree and Incorrect Login</h4>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b89c1680-8590-468e-9519-fa3f057b1a7a" />
 
 
 </body></html>
