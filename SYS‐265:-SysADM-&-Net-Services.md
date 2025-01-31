@@ -73,4 +73,6 @@ Week 14:
 Week 15:  
 > [NA]()  
 > [NA]()  
-> [NA]()  
+  
+Complete Guide:  
+> [NA](https://github.com/ConnorEast/Tech-Journal/wiki/SYS265%E2%80%90Complete)  
