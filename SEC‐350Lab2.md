@@ -96,7 +96,9 @@
 <h3>Deliverable 1: Remote Access</h3>
 <img src="https://github.com/user-attachments/assets/993aacf8-51c8-4d03-b971-c14ecdaff333">
 <img src="https://github.com/user-attachments/assets/990a4f5b-09d2-4cbf-84ab-11d7733e9fb8">
-<h3>Deliverable 2: Not Applicable</h3>
+<h3>Deliverable 2: Seperated Logs</h3>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a9a4c112-0662-45a7-92b5-bbd0d2c5e50f" />
+
 <h3>Deliverable 3: </h3>
 <img src="https://github.com/user-attachments/assets/06506306-05c6-4c00-a7b3-299fec1af200">)
 <img src="https://github.com/user-attachments/assets/902a4f5f-9f5b-4bad-8b6b-8ef224d66c2c">
