@@ -62,6 +62,20 @@
 <tr><td>set system syslog host 172.16.50.5 facility authpriv level info</td><td></td><td></td></tr>
 <tr><td>commit save</td><td></td><td></td></tr>
 <tr><td>exit exit, Reloggin</td><td></td><td></td></tr>
+<tr><td>Log Server Commands</td></tr>
+<tr><td>sudo yum install tree</td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
