@@ -12,7 +12,7 @@ Week 2:
   
 Week 3:  
 > [DHCP Lab Setup](https://github.com/ConnorEast/Tech-Journal/wiki/Sys265%E2%80%90DHCPlab)  
-> [NA]()  
+> [Net-MNMT Tools - Connor, Holden, Andrei](https://github.com/ConnorEast/Tech-Journal/wiki/Sys265NetMGMT%E2%80%90Tools)  
 > [NA]()  
   
 Week 4:  
