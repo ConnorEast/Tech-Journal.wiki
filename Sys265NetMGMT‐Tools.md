@@ -52,7 +52,7 @@
 <ul><li>su - librenms</li>
 <li>./scripts/composer_wrapper.php install --no-dev</li>
 <li>exit</li></ul>
-</td><td></td></tr>
+</td><td>Logs into the librenms user and run the composer_wrapper.php install script</td></tr>
 <tr><td>wget https://getcomposer.org/composer-stable.phar
 mv composer-stable.phar /usr/bin/composer
 chmod +x /usr/bin/composer
