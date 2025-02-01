@@ -113,8 +113,23 @@ server {
 <tr><td>Sudo cp /opt/librenms/dist/librenms-scheduler.service /opt/librenms/dist/librenms-scheduler.timer /etc/systemd/system/</td><td>Copies the timer service and schedule for librenms in order to the have them manageable via systemd</td></tr>
 <tr><td>Sudo systemctl enable librenms-scheduler.timer</td><td>Enables the timer</td></tr>
 <tr><td>Open your NMOM01 server ip address in a web browser in order to complete the rest of your setup.</td><td></td></tr>
-
 </table>
+<div><h2>Sources Used:</h2>
+<u>
+<li>“How to Set up Timezone and NTP Synchronization on Ubuntu 14.04 [Quickstart].” DigitalOcean, www.digitalocean.com/community/tutorials/how-to-set-up-timezone-and-ntp-synchronization-on-ubuntu-14-04-quickstart. Accessed 1 Feb. 2025. </li>
+<li>“Install DNF in Rhel/Centos 7 ⋆ ALexHost Srl.” ALexHost SRL, 6 Dec. 2024, alexhost.com/faq/install-dnf-in-rhel-centos-7/#:~:text=While%20RHEL%2FCentOS%207%20does,power%20and%20flexibility%20of%20DNF! </li>
+<li>LibreNMS. “Home.” Home - LibreNMS Docs, docs.librenms.org/index. Accessed 1 Feb. 2025. </li>
+<li>LibreNMS. “Install Librenms.” Installing LibreNMS - LibreNMS Docs, docs.librenms.org/Installation/Install-LibreNMS/#configure-php-fpm. Accessed 1 Feb. 2025. </li>
+</ul>
+
+
+
+</div>
+
+
+
+
+
 
 <br><br><br>
 <hr>
