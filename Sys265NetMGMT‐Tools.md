@@ -102,17 +102,7 @@ server {
 
 </table>
 
-
-
-
-
-
-
-
-
-
-
-
+<br><br><br>
 <hr>
 <h3>~~ Depricated Documentation: NAGIOS Core ~~</h3>
 
