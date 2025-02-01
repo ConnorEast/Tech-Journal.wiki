@@ -117,8 +117,11 @@ server {
 <div><h2>Sources Used:</h2>
 <u>
 <li>“How to Set up Timezone and NTP Synchronization on Ubuntu 14.04 [Quickstart].” DigitalOcean, www.digitalocean.com/community/tutorials/how-to-set-up-timezone-and-ntp-synchronization-on-ubuntu-14-04-quickstart. Accessed 1 Feb. 2025. </li>
+<br>
 <li>“Install DNF in Rhel/Centos 7 ⋆ ALexHost Srl.” ALexHost SRL, 6 Dec. 2024, alexhost.com/faq/install-dnf-in-rhel-centos-7/#:~:text=While%20RHEL%2FCentOS%207%20does,power%20and%20flexibility%20of%20DNF! </li>
+<br>
 <li>LibreNMS. “Home.” Home - LibreNMS Docs, docs.librenms.org/index. Accessed 1 Feb. 2025. </li>
+<br>
 <li>LibreNMS. “Install Librenms.” Installing LibreNMS - LibreNMS Docs, docs.librenms.org/Installation/Install-LibreNMS/#configure-php-fpm. Accessed 1 Feb. 2025. </li>
 </ul>
 
