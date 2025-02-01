@@ -114,6 +114,24 @@ server {
 <tr><td>Sudo systemctl enable librenms-scheduler.timer</td><td>Enables the timer</td></tr>
 <tr><td>Open your NMOM01 server ip address in a web browser in order to complete the rest of your setup.</td><td></td></tr>
 </table>
+<div>
+<h3>Deliverable 4: Alert Setup</h3>
+<p> step 1: Confirm rules are set </p>
+<img src="https://github.com/user-attachments/assets/1dac0d54-9843-4e20-a8b3-978d29e442a5">
+<p> step 2: Go to global settings > Alerting > change the email address and name to a specified email </p>
+<img src="https://github.com/user-attachments/assets/e1a3afe1-e555-42f2-bb98-b0a0e703f401">
+<img src="https://github.com/user-attachments/assets/e97baddf-22e7-40bd-ad38-3252771e3363">
+<p> Step 3: Create an app password and put the authenticate code in the "SMPT Auth password"</p>
+<img src="https://github.com/user-attachments/assets/df7f68b2-63b2-43bc-9baf-cfbb6a5e4d1c">
+<img src= "https://github.com/user-attachments/assets/7670d566-da0a-49d5-9fee-3ec15b0a1d60">
+
+Current Error:
+<img src="https://github.com/user-attachments/assets/a9515eac-0d39-413a-b50d-2bed844846d6">
+
+<h3>Pros And Cons</h3>
+
+</div>
+
 <div><h2>Sources Used:</h2>
 <u>
 <li>“How to Set up Timezone and NTP Synchronization on Ubuntu 14.04 [Quickstart].” DigitalOcean, www.digitalocean.com/community/tutorials/how-to-set-up-timezone-and-ntp-synchronization-on-ubuntu-14-04-quickstart. Accessed 1 Feb. 2025. </li>
@@ -124,9 +142,6 @@ server {
 <br>
 <li>LibreNMS. “Install Librenms.” Installing LibreNMS - LibreNMS Docs, docs.librenms.org/Installation/Install-LibreNMS/#configure-php-fpm. Accessed 1 Feb. 2025. </li>
 </ul>
-
-
-
 </div>
 
 
