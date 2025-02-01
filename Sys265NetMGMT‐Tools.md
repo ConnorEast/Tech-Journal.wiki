@@ -6,35 +6,48 @@
 <h3>~~ Tool: LibreNMD ~~ <b><i>Team Name: </i></b>Codell ~~</h3> 
 <br>
 <table><tr><th>Command Used</th><th>Explanation of Command</th></tr>
-<tr><td>sudo yum update -y</td><td></td></tr>
-<tr><td>sudo yum install epel-release -y</td><td></td></tr>
-<tr><td>sudo yum install dnf -y</td><td></td></tr>
-<tr><td>dnf –version</td><td></td></tr>
-<tr><td>sudo dnf update -y</td><td></td></tr>
-<tr><td>sudo dnf install package-name -y</td><td></td></tr>
-<tr><td>sudo dnf remove package-name -y</td><td></td></tr>
-<tr><td>dnf search package-name</td><td></td></tr>
-<tr><td>dnf list installed</td><td></td></tr>
-<tr><td>alias yum=dnf</td><td></td></tr>
-<tr><td>source ~/.bashrc</td><td></td></tr>
-<tr><td>dnf -y install dnf-utils http://rpms.remirepo.net/enterprise/remi-release-8.rpm</td><td></td></tr>
-<tr><td>dnf module reset php</td><td></td></tr>
-<tr><td>yum module enable php:remi-8.2</td><td></td></tr>
-<tr><td>yum install -y php php-cli php-common php-opcache php-mcrypt php-gd php-curl php-mysql php-zip php-xml</td><td></td></tr>
-<tr><td>systemctl restart httpd</td><td></td></tr>
-<tr><td>dnf install bash-completion cronie fping git ImageMagick mariadb-server mtr net-snmp net-snmp-utils nginx nmap php-fpm php-cli php-common php-curl php-gd php-gmp php-json php-mbstring php-process php-snmp php-xml php-zip php-mysqlnd python3 python3-PyMySQL python3-redis python3-memcached python3-pip python3-systemd rrdtool unzip</td><td></td></tr>
-<tr><td>sudo systemctl stop sssd</td><td></td></tr>
-<tr><td>rm -rf /var/lib/sss/db/*</td><td></td></tr>
-<tr><td>sudo systemctl enable sssd</td><td></td></tr>
-<tr><td>sudo systemctl restart sssd</td><td></td></tr>
-<tr><td>useradd librenms -d /opt/librenms -M -r -s "$(which bash)"</td><td></td></tr>
-<tr><td>cd /opt</td><td></td></tr>
-<tr><td>git clone https://github.com/librenms/libernms.git</td><td></td></tr>
-<tr><td>chown -R libernms:libernms /opt/librenms</td><td></td></tr>
-<tr><td>chmod 771 /opt/librenms</td><td></td></tr>
-<tr><td>setfacl -d -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/</td><td></td></tr>
-<tr><td>setfacl -R -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/</td><td></td></tr>
-<tr><td>Sudo yum install gcc python3-devel</td><td></td></tr>
+<tr><td>sudo yum update -y</td><td>This command updates all dependencies on Linux based devices/VM's/Et;all</td></tr>
+<tr><td>sudo yum install <i src="https://docs.fedoraproject.org/en-US/epel/">epel-release</i> -y</td><td>Installs the Extra Packages for Enterprise Linux [EPEL] Repository</td></tr>
+<tr><td>sudo yum install dnf -y</td><td>Installs the Dandified YUM module used for more modern linux systems. <i>Not fully neccessary</i></td></tr>
+<tr><td>dnf –version</td><td>Checks the version number of DNF for cross comparison</td></tr>
+<tr><td>sudo dnf update -y</td><td>Incase an older model was downloaded, this will check and install newer dependencies</td></tr>
+<tr><td>dnf list installed</td><td>Lists all of the installed packages on your local machine</td></tr>
+<tr><td>alias yum=dnf</td><td>creates an alias for the word yum to overide yum to use the dnf command</td></tr>
+<tr><td>source ~/.bashrc</td><td>This command reloads the bash shell environment allowing for your device to properly reload the new dependencies</td></tr>
+<tr><td>dnf -y install dnf-utils http://rpms.remirepo.net/enterprise/remi-release-8.rpm</td><td>downloads the dnf-utils package and the remi-release repository</td></tr>
+<tr><td>dnf module reset php</td><td>removes any preconfigured settings for PHP. Used to remove Nagios Core settings</td></tr>
+<tr><td>yum module enable php:remi-8.2</td><td>Sets the php download to look for version 8.2 when its installed</td></tr>
+<tr><td>yum install -y php php-cli php-common php-opcache php-mcrypt php-gd php-curl php-mysql php-zip php-xml</td><td>Installs PHP and all of the other dependencies necessary</td></tr>
+<tr><td>systemctl restart httpd</td><td>Restarts the MariaDB server if applicable</td></tr>
+<tr><td>dnf install bash-completion cronie fping git ImageMagick mariadb-server mtr net-snmp net-snmp-utils nginx nmap php-fpm php-cli php-common php-curl php-gd php-gmp php-json php-mbstring php-process php-snmp php-xml php-zip php-mysqlnd python3 python3-PyMySQL python3-redis python3-memcached python3-pip python3-systemd rrdtool unzip</td><td>
+<p> Downloads the following:</p>
+<ul>
+<li><i>Bash-Completion</i>: Allows bash command autocompletion</li>
+<li><i>Cronie</i>: Allows the scheduling of jobs to run periodically</li>
+<li><i>Fping</i>: Faster efficient ping</li>
+<li><i>git</i>: a tool for the distribution and management of source code.</li>
+<li><i>ImageMagick</i>: Creates, edits, and converts Bitmap Images</li>
+<li><i>mariadb-server</i>: DB-Server used for data organization</li>
+<li><i>mtr</i>: a network diagnostic tool combing ping and traceroute</li>
+<li><i>net-snmp</i>: SNMP manager</li>
+<li><i>net-snmp-utils</i>: Tools used by net-snmp to manage SNMP packates</li>
+<li><i>nginx</i>: High performance web server</li>
+<li><i>nmap</i>: Network exploration and security auditing tool</li>
+<li><b>Et;all</b></li>
+</ul>
+</td></tr>
+<tr><td>sudo systemctl stop sssd</td><td>Stops the SSSD service</td></tr>
+<tr><td>rm -rf /var/lib/sss/db/*</td><td>Removes all data logged at "/var/lib/sss/db/" </td></tr>
+<tr><td>sudo systemctl enable sssd</td><td>Enables the SSSD Service</td></tr>
+<tr><td>sudo systemctl restart sssd</td><td>Restarts the SSSD SErvice</td></tr>
+<tr><td>useradd librenms -d /opt/librenms -M -r -s "$(which bash)"</td><td> Creates a new user named librenms with a specified home directory of /opt/librenms and set their shell to default as a bash script shell.</td></tr>
+<tr><td>cd /opt</td><td>Go to the opt directory</td></tr>
+<tr><td>git clone https://github.com/librenms/libernms.git</td><td>Clone the librenms.git file from github.com and save it to /opt</td></tr>
+<tr><td>chown -R libernms:libernms /opt/librenms</td><td>Give the newly downloaded file full access from user/directory libernms</td></tr>
+<tr><td>chmod 771 /opt/librenms</td><td>Give Librenms user & members Read Write Execute functionality</td></tr>
+<tr><td>setfacl -d -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/</td><td>sets the default ACL group read write and execute permisions for all 3 directories specified</td></tr>
+<tr><td>setfacl -R -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/</td><td>Same as above but recursively</td></tr>
+<tr><td>Sudo yum install gcc python3-devel</td><td>Installs and downloads the python3-devel module</td></tr>
 <tr><td>
 <ul><li>su - librenms</li>
 <li>./scripts/composer_wrapper.php install --no-dev</li>
