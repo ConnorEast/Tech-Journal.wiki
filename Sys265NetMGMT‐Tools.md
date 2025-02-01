@@ -105,8 +105,62 @@ server {
 <br><br><br>
 <hr>
 <h3>~~ Depricated Documentation: NAGIOS Core ~~</h3>
-
-
+<h4>Nagios Core Overview:</h4>
+<p>Nagios Core is an open-source Linux-based network monitoring tool which monitors and checks the availability, performance, and applications used by the hosts connected to it. The main purpose being to alert the system administrator should an issue occur on a network host. In regards to OS compatibility, Nagios Core can run on both Linux systems as well as Unix-like Systems. When compared to other similar network monitoring tools Nagios meets the following criterium:<p>
+<ul>
+<li>IP SLA Reports [IP Service Level Agreement]: Nagios measures network service performance, Latency, Jitter, Packet Loss, et;alls when the proper plug in is installed. ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>Logical Grouping: Logical Groupings, which allow for the segregation of hosts into user-defined groups, is natively available ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>Trending: Trending, Which tells you what network data is most actively used over the network , is natively available ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>Trend Prediction: Trend Prediction, Algorithmic  prediction of future network statistics, is not available using Nagios Core ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>Auto Discovery: Auto Discovery, Automatically locates network devices and hosts on the network, is available Via Plugins ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>SNMP compatibility: Nagios is able to Natively retrieve and report on SNMP statistics ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>Syslog Compatibility: Nagios is able to receive and report on Syslog files with the appropriate Plugins. ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>Triggers: Triggers alerting the administrator of various threshold violations in network data is Natively Available. ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>MIB compiler: MIB data can be Natively managed by NAGIOS core ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>Web app:  There is not a web based application available on Nagios core ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>Distributed Monitoring: Distributed Monitoring is natively available and it Can be used on more than one server in order to increase monitoring capabilities ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>Inventory: Nagios core natively keeps records on hardware/software inventories for the devices being monitored ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>Platform: The Platform was written in C ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>DATA storage method: Data is stored in either a  FlatFile or SQL format ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>License: Nagios was released under the GNUGPL License ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+<li>IPv6 Compatibility: Nagios Core Natively supports IPv6 monitoring of hosts ([Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_network_monitoring_systems)).</li>
+</ul>
+<h4><b>Terminal Commands</b></h4>
+<table><tr><th>System</th<th>Command</th><th>Reasoning</th></tr>
+<tr><td>Nmon > term</td><td>setenforce 0</td><td></td></tr>
+<tr><td>Nmon > term</td><td>Cd /etc/selinux/config</td><td>Change “enforcing” to “disabled” to turn off SELinux</td></tr>
+<tr><td>Nmon > term</td><td>yum install httpd php php-cli gcc glibc glibc-common gd gd-devel net-snmp openssl-devel wget unzip -y</td><td>This command installs the dependencies needed</td></tr>
+<tr><td>Nmon > term</td><td>useradd nagios</td><td></td></tr>
+<tr><td>Nmon > term</td><td>groupadd nagcmd</td><td></td></tr>
+<tr><td>Nmon > term</td><td>usermod -a -G nagcmd nagios</td><td></td></tr>
+<tr><td>Nmon > term</td><td>usermod -a -G nagcmd apache</td><td></td></tr>
+<tr><td>Nmon01 > TMP</td><td>Wget https://assets.nagios.com/downloads/nagioscore/releases/nagios-4.1.1.tar.gz</td><td></td></tr>
+<tr><td>Nmon01 > TMP</td><td>Wget https://www.nagios-plugins.org/download/nagios-plugins-2.1.1.tar.gz</td><td></td></tr>
+<tr><td>Nmon01 > TMP</td><td>tar zxf nagios-plugins-2.1.1.tar.gz</td><td></td></tr>
+<tr><td>Nmon01 > TMP</td><td>Cd nagios-4.1.1</td><td></td></tr>
+<tr><td>Nmon01 > nagios-4.1.1</td><td>./configure –with-command-group=nagcmd</td><td></td></tr>
+<tr><td>Nmon01 > nagios-4.1.1</td><td>Sudo yum install make -y</td><td></td></tr>
+<tr><td>Nmon01 > nagios-4.1.1</td><td>Make all</td><td></td></tr>
+<tr><td>Nmon01 > nagios-4.1.1</td><td>Make install</td><td></td></tr>
+<tr><td>Nmon01 > nagios-4.1.1</td><td>Make install-init</td><td></td></tr>
+<tr><td>Nmon01 > nagios-4.1.1</td><td>Make install-commandmode</td><td></td></tr>
+<tr><td>Nmon01 > nagios-4.1.1</td><td>Make install-webconf</td><td></td></tr>
+<tr><td>Nmon01 > nagios-4.1.1</td><td>htpasswd -c /usr/local/nagios/etc/htpasswd.users nagiosadmin</td><td></td></tr>
+<tr><td>Nmon01 > nagios-4.1.1</td><td></td>cd /tmp/nagios-plugins-2.1.1<td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>./configure –with-nagios-user=nagios –with-nagios-group=nagios –with-openssl</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>make all</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>make install</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>/usr/local/nagios/bin/nagios -v /usr/local/nagios/etc/nagios.cfg</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>chkconfig –add-nagios</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>chkconfig –level 35 nagios on</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>firewall-cmd –zone=public –add-port=80/tcp –permanent</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>firewall-cmd –reload</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>vi /etc/httpd/conf/httpds.conf</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>service http enable</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>Service http start</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>Service nagios enable</td><td></td></tr>
+<tr><td>Nmon01 > nagios-plug…</td><td>Service nagios start</td><td></td></tr>
+<tr><td>WKS01</td><td>Navigate to  web browser “10.0.5.11/nagios”</td><td></td></tr>
 
 </body></html>
 
