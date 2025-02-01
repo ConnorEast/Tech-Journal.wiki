@@ -63,14 +63,14 @@ chmod +x /usr/bin/composer
 <ul><li>innodb_file_per_table=1</li>
 <li>lower_case_table_names=0</li></ul>
 </td></tr>
-<tr><td>systemctl enable mariadb</td><td></td></tr>
-<tr><td>systemctl restart mariadb</td><td></td></tr>
+<tr><td>systemctl enable mariadb</td><td> Enables the Database Server</td></tr>
+<tr><td>systemctl restart mariadb</td><td> Restarts the Database Server</td></tr>
 <tr><td>mysql -u root</td><td></td></tr>
 <tr><td><i>CREATE DATABASE librenms CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 CREATE USER 'librenms'@'localhost' IDENTIFIED BY 'password';
 GRANT ALL PRIVILEGES ON librenms.* TO 'librenms'@'localhost';
 exit</i>
-</td><td></td></tr>
+</td><td>Create a database user and give them Privilege's to call and add data to the database. Change password to match your desired password</td></tr>
 <tr><td>cp /etc/php-fpm.d/www.conf /etc/php-fpm.d/librenms.conf</td><td></td></tr>
 <tr><td>vi /etc/php-fpm.d/librenms.conf</td><td>
 <p>Change the following information:</p>
@@ -107,10 +107,10 @@ server {
 </li>
 </ul>
 </td></tr>
-<tr><td>systemctl enable --now nginx</td><td></td></tr>
-<tr><td>systemctl enable --now php-fpm</td><td></td></tr>
-<tr><td>Sudo cp /opt/librenms/dist/librenms-scheduler.service /opt/librenms/dist/librenms-scheduler.timer /etc/systemd/system/</td><td></td></tr>
-<tr><td>Sudo systemctl enable librenms-scheduler.timer</td><td></td></tr>
+<tr><td>systemctl enable --now nginx</td><td> Enables NGINX as your web interface</td></tr>
+<tr><td>systemctl enable --now php-fpm</td><td>Enables php-form</td></tr>
+<tr><td>Sudo cp /opt/librenms/dist/librenms-scheduler.service /opt/librenms/dist/librenms-scheduler.timer /etc/systemd/system/</td><td>Copies the timer service and schedule for librenms in order to the have them manageable via systemd</td></tr>
+<tr><td>Sudo systemctl enable librenms-scheduler.timer</td><td>Enables the timer</td></tr>
 <tr><td>Open your NMOM01 server ip address in a web browser in order to complete the rest of your setup.</td><td></td></tr>
 
 </table>
