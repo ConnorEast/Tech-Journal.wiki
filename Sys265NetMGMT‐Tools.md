@@ -3,7 +3,7 @@
 <head></head>
 <body>
 <h2>System Admin & Network Services 2</h2>
-<h3>~~ Tool: LibreNMD ~~ <b><i>Team Name: </i></b>Codell ~~</h3> 
+<h3>~~ Tool: LibreNMS ~~ <b><i>Team Name: </i></b>Codell ~~</h3> 
 <br>
 <p>LibreNMS is an open source network monitoring/management system designed to track stats such as health and performance of network connected devices. This can include switches routers, servers and other networked hardware. It is a relatively well known tool which allows for features such as automatic device discovery, Customicable Alerts, Network Monitoring, and customizable dashboards. It uses CDP, FDP, LLDP, OSPF,BGP,SNMP, and ARP respectively. Its notifactions can be sent via email, irc, slack or through other platforms. If you would like to read more about its functionality click the link located <a href="https://docs.librenms.org/index"> here </a></p>
 <table><tr><th>Command Used</th><th>Explanation of Command</th></tr>
