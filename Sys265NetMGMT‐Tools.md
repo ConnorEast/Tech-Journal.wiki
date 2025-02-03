@@ -143,7 +143,8 @@ Current Error:
 <li>LibreNMS. “Install Librenms.” Installing LibreNMS - LibreNMS Docs, docs.librenms.org/Installation/Install-LibreNMS/#configure-php-fpm. Accessed 1 Feb. 2025. </li>
 </ul>
 </div>
-
+<h1>Email Sent From TERMINAL</h1>
+<img width="439" alt="image" src="https://github.com/user-attachments/assets/889eb684-0ab6-42f9-897e-fef8d7802f84" />
 
 
 
