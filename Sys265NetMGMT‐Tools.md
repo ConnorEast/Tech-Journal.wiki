@@ -144,7 +144,8 @@ Current Error:
 </ul>
 </div>
 <h1>Email Sent From TERMINAL</h1>
-<img width="439" alt="image" src="https://github.com/user-attachments/assets/889eb684-0ab6-42f9-897e-fef8d7802f84" />
+<img src="https://github.com/user-attachments/assets/b60c80df-5da3-47ce-9bd3-848573dc92dd">
+<img src ="https://github.com/user-attachments/assets/654c7ee7-d8c1-4087-815f-90b112d9e227>"
 
 
 
