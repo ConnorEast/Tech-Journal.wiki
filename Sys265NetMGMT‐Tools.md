@@ -116,18 +116,37 @@ server {
 </table>
 <div>
 <h3>Deliverable 4: Alert Setup</h3>
-<p> step 1: Confirm rules are set </p>
-<img src="https://github.com/user-attachments/assets/1dac0d54-9843-4e20-a8b3-978d29e442a5">
-<p> step 2: Go to global settings > Alerting > change the email address and name to a specified email </p>
-<img src="https://github.com/user-attachments/assets/e1a3afe1-e555-42f2-bb98-b0a0e703f401">
-<img src="https://github.com/user-attachments/assets/e97baddf-22e7-40bd-ad38-3252771e3363">
-<p> Step 3: Create an app password and put the authenticate code in the "SMPT Auth password"</p>
-<img src="https://github.com/user-attachments/assets/df7f68b2-63b2-43bc-9baf-cfbb6a5e4d1c">
-<img src= "https://github.com/user-attachments/assets/7670d566-da0a-49d5-9fee-3ec15b0a1d60">
+<table><tr>
+<td>
+<ul>
+<li>sudo mv composer-stable.phar /usr/bin/composer</li>
+<li>chmod +x /usr/php.ini</li>
+<li>chmod +x /usr/bin/composer</li>
+<li>vi /etc/php.ini</li>
 
-Current Error:
-<img src="https://github.com/user-attachments/assets/a9515eac-0d39-413a-b50d-2bed844846d6">
+</ul>
+</td>
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</tr></table>
 <h3>Pros And Cons</h3>
 
 </div>
