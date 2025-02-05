@@ -44,7 +44,8 @@
 
 <h3>Deliverable:1</h3>
 <img src="https://github.com/user-attachments/assets/f8a8c4e5-3cc2-4d8d-9bfa-049211a95b9b">
-
+<h3>Deliverable 2: Web server connectivity</h3>
+<img src="https://github.com/user-attachments/assets/11e4b817-57e4-4680-8c16-eb88fdcdeaa3">
 
 </body>
 </html>
