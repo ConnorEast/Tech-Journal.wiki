@@ -24,8 +24,26 @@
 <tr><td>commit save</td>
 <td>Fw01 > Edit</td>
 <td></td></tr>
-<tr><td><b></b></td></tr>
-<tr><td></td>
+<tr><td><b>MANAGEMENT FIREWALL</b></td></tr>
+<tr><td>configure</td>
+<td>fw-mgmt01</td>
+<td></td></tr>
+<tr><td>set system host-name fw-mgmt01</td>
+<td></td>
+<td></td></tr>
+<tr><td>set interfaces ethernet eth0 description sec350-lan</td>
+<td></td>
+<td></td></tr>
+<tr><td>set interfaces ethernet eth1 description sec350-mgmt</td>
+<td></td>
+<td></td></tr>
+<tr><td>set interfaces ethernet eth0 address 172.16.150.3/24</td>
+<td></td>
+<td></td></tr>
+<tr><td>set interfaces ethernet eth1 address 172.16.200.2/28</td>
+<td></td>
+<td></td></tr>
+<tr><td>commit save</td>
 <td></td>
 <td></td></tr>
 <tr><td></td>
@@ -40,6 +58,16 @@
 <tr><td></td>
 <td></td>
 <td></td></tr>
+<tr><td></td>
+<td></td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td></td></tr>
+
 </table>
 
 <h3>Deliverable:1</h3>
