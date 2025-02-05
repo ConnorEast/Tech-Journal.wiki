@@ -94,21 +94,6 @@
 <td></td>
 <td></td></tr>
 <tr><td>sudo hostnamectl set-hostname wazuh-East</td>
-<td></td>
-<td></td></tr>
-<tr><td></td>
-<td></td>
-<td></td></tr>
-<tr><td></td>
-<td></td>
-<td></td></tr>
-<tr><td></td>
-<td></td>
-<td></td></tr>
-<tr><td></td>
-<td></td>
-<td></td></tr>
-
 </table>
 
 <h3>Deliverable:1</h3>
@@ -117,6 +102,9 @@
 <img src="https://github.com/user-attachments/assets/11e4b817-57e4-4680-8c16-eb88fdcdeaa3">
 <h3>Deliverable 3</h3>
 <img src="https://github.com/user-attachments/assets/37b97cff-7938-417f-bc6b-f0161e2f4399">
+<h4>Deliverable 4</h4>
+<img src="https://github.com/user-attachments/assets/f15167c0-71c5-45f8-acaf-48d1cf4c0b83">
+
 
 </body>
 </html>
