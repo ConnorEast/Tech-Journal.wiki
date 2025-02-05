@@ -27,6 +27,9 @@
 <tr><td>set protocols rip network 172.16.50.0/29</td>
 <td></td>
 <td></td></tr>
+<tr><td>delete system syslog host 172.16.50.5</td>
+<td></td>
+<td></td></tr>
 <tr><td>commit save</td>
 <td>Fw01 > Edit</td>
 <td></td></tr>
