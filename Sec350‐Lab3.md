@@ -3,25 +3,25 @@
 <body>
 <table><tr>Command<th></th><th>Section</th><th>Purpose</th></tr>
 <tr><td><b>Firewall commands</b></td></tr>
-<tr><td></td>
-<td>F</td>
+<tr><td>configure</td>
+<td>Fw01</td>
 <td></td></tr>
-<tr><td></td>
+<tr><td>set nat source rule 30 description "MGMT TO WAN"</td>
 <td></td>
 <td></td></tr>
-<tr><td></td>
+<tr><td>set nat source rule 30 outbound-interface eth0</td>
 <td></td>
 <td></td></tr>
-<tr><td></td>
+<tr><td>set nat source rule 30 source address 172.16.200.0/28</td>
 <td></td>
 <td></td></tr>
-<tr><td></td>
+<tr><td>set nat source rule 30 translation address masquerade</td>
 <td></td>
 <td></td></tr>
-<tr><td></td>
+<tr><td>set service dns forwarding listen-address 172.16.200.2</td>
 <td></td>
 <td></td></tr>
-<tr><td></td>
+<tr><td>commit save</td>
 <td></td>
 <td></td></tr>
 <tr><td></td>
