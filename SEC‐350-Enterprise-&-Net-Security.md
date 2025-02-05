@@ -11,7 +11,7 @@ Week 2:
 > [NA]()  
   
 Week 3:  
-> [NA]()  
+> [Lab 3](https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90350Lab2)  
 > [NA]()  
 > [NA]()  
   
