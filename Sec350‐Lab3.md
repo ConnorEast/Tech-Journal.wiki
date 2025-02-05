@@ -82,16 +82,16 @@
 <tr><td>commit save</td>
 <td></td>
 <td></td></tr>
-<tr><td></td>
+<tr><td><b>Jump SEC 350</b></td></tr>
+<tr><td>cd /etc/netplan</td>
 <td></td>
 <td></td></tr>
-<tr><td></td>
+<tr><td>vi 00-installer-config.yaml</td>
 <td></td>
-<td></td></tr>
-<tr><td></td>
-<td></td>
-<td></td></tr>
-<tr><td>commit save</td>
+
+<img src="https://github.com/user-attachments/assets/aa0c1e8b-7234-40fe-9bb8-4d1a46c17be5"
+</tr>
+<tr><td>sudo netplan apply</td>
 <td></td>
 <td></td></tr>
 <tr><td></td>
@@ -116,6 +116,8 @@
 <img src="https://github.com/user-attachments/assets/f8a8c4e5-3cc2-4d8d-9bfa-049211a95b9b">
 <h3>Deliverable 2: Web server connectivity</h3>
 <img src="https://github.com/user-attachments/assets/11e4b817-57e4-4680-8c16-eb88fdcdeaa3">
+<h3>Deliverable 3</h3>
+<img src="https://github.com/user-attachments/assets/37b97cff-7938-417f-bc6b-f0161e2f4399">
 
 </body>
 </html>
