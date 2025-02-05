@@ -64,6 +64,9 @@
 <tr><td>set service dns forwarding allow-from 172.16.200.0/24</td>
 <td></td>
 <td></td></tr>
+<tr><td>set system name-server 172.16.150.2</td>
+<td></td>
+<td></td></tr>
 <tr><td>commit save</td>
 <td></td>
 <td></td></tr>
