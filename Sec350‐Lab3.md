@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html><head></head>
 <body>
-<table><tr><th></th><th></th><th></th></tr>
+<table><tr>Command<th></th><th>Section</th><th>Purpose</th></tr>
+<tr><td><b>Firewall commands</b></td></tr>
 <tr><td></td>
-<td></td>
+<td>F</td>
 <td></td></tr>
 <tr><td></td>
 <td></td>
