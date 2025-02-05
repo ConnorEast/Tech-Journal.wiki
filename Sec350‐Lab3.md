@@ -21,6 +21,12 @@
 <tr><td>set service dns forwarding listen-address 172.16.200.2</td>
 <td>Fw01 > Edit</td>
 <td></td></tr>
+<tr><td>set protocols rip interface eth2</td>
+<td></td>
+<td></td></tr>
+<tr><td>set protocols rip network 172.16.50.0/29</td>
+<td></td>
+<td></td></tr>
 <tr><td>commit save</td>
 <td>Fw01 > Edit</td>
 <td></td></tr>
@@ -65,6 +71,12 @@
 <td></td>
 <td></td></tr>
 <tr><td>set system name-server 172.16.150.2</td>
+<td></td>
+<td></td></tr>
+<tr><td>set protocols rip interface eth0</td>
+<td></td>
+<td></td></tr>
+<tr><td>set protocols rip network '172.16.200.0/28'</td>
 <td></td>
 <td></td></tr>
 <tr><td>commit save</td>
