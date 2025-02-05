@@ -55,7 +55,16 @@
 <tr><td>set nat source rule 30 source address 172.16.200.0/28</td>
 <td></td>
 <td></td></tr>
-<tr><td></td>
+<tr><td>set service dns forwarding listen-address 172.16.200.2</td>
+<td></td>
+<td></td></tr>
+<tr><td>set nat source rule 30 translation address masquerade</td>
+<td></td>
+<td></td></tr>
+<tr><td>set service dns forwarding allow-from 172.16.200.0/24</td>
+<td></td>
+<td></td></tr>
+<tr><td>commit save</td>
 <td></td>
 <td></td></tr>
 <tr><td></td>
