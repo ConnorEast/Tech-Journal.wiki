@@ -43,13 +43,13 @@
 <tr><td>set interfaces ethernet eth1 address 172.16.200.2/28</td>
 <td></td>
 <td></td></tr>
+<tr><td>set protocols static route 0.0.0.0/0 next-hop 172.16.150.2</td>
+<td></td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td></td></tr>
 <tr><td>commit save</td>
-<td></td>
-<td></td></tr>
-<tr><td></td>
-<td></td>
-<td></td></tr>
-<tr><td></td>
 <td></td>
 <td></td></tr>
 <tr><td></td>
