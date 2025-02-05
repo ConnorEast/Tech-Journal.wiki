@@ -88,8 +88,7 @@
 <td></td></tr>
 <tr><td>vi 00-installer-config.yaml</td>
 <td></td>
-
-<img src="https://github.com/user-attachments/assets/aa0c1e8b-7234-40fe-9bb8-4d1a46c17be5"
+<td><img src="https://github.com/user-attachments/assets/aa0c1e8b-7234-40fe-9bb8-4d1a46c17be5"></td>
 </tr>
 <tr><td>sudo netplan apply</td>
 <td></td>
