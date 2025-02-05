@@ -46,6 +46,24 @@
 <tr><td>set protocols static route 0.0.0.0/0 next-hop 172.16.150.2</td>
 <td></td>
 <td></td></tr>
+<tr><td>set nat source rule 30 description "MGMT-LAN"</td>
+<td></td>
+<td></td></tr>
+<tr><td>set nat source rule 30 outbound-interface eth0</td>
+<td></td>
+<td></td></tr>
+<tr><td>set nat source rule 30 source address 172.16.200.0/28</td>
+<td></td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td></td></tr>
 <tr><td></td>
 <td></td>
 <td></td></tr>
