@@ -93,7 +93,7 @@
 <tr><td>sudo netplan apply</td>
 <td></td>
 <td></td></tr>
-<tr><td></td>
+<tr><td>sudo hostnamectl set-hostname wazuh-East</td>
 <td></td>
 <td></td></tr>
 <tr><td></td>
