@@ -42,13 +42,13 @@
 <h3>Deliverable 3: Docker version [functional]</h3>
 <img src="https://github.com/user-attachments/assets/8f891699-7d6f-41ef-89c9-5635c9494871">
 <h3>Deliverable 4:</h3>
-<img src="https://github.com/user-attachments/assets/2e8b874b-b3e6-4332-b5a1-b6ff2e58cc8f>
+<img src="https://github.com/user-attachments/assets/2e8b874b-b3e6-4332-b5a1-b6ff2e58cc8f">
 <h3>Deliverable 5:</h3>
-![image](https://github.com/user-attachments/assets/7c7faca1-f197-4bb5-bdf0-46907253282b)
+<img src="https://github.com/user-attachments/assets/7c7faca1-f197-4bb5-bdf0-46907253282b">
 <h3>Deliverable 6:</h3>
-![image](https://github.com/user-attachments/assets/97986309-01d9-4283-8827-d53fd7eb5e56)
+<img src="https://github.com/user-attachments/assets/97986309-01d9-4283-8827-d53fd7eb5e56">
 <h3>Deliverable 7:</h3>
-![image](https://github.com/user-attachments/assets/537daba9-d6ba-4bdd-b537-456ca016418e)
+<img src="https://github.com/user-attachments/assets/537daba9-d6ba-4bdd-b537-456ca016418e">
 
 
 
