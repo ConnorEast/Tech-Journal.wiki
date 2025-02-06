@@ -14,24 +14,18 @@
 <tr><td>sudo apt install apt-transport cs-certificates curl software-properites-common</td><td></td></tr>
 <tr><td>curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg -deamor -o</td><td></td></tr>
 <tr><td>sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"</td><td></td></tr>
+<tr><td>apt-cache policy docker-ce</td><td></td></tr>
 <tr><td>sudo apt install docker-ce</td><td></td></tr>
 <tr><td>sudo reboot</td><td></td></tr>
 <tr><td>sudo usermod -aG docker connor</td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>sudo systemctl status docker</td><td></td></tr>
+<tr><td>docker version</td><td></td></tr>
+<tr><td>docker run hello world</td><td></td></tr>
+<tr><td>sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose</td><td></td></tr>
+<tr><td>sudo chmod +x /usr/local/bin/docker-compose</td><td></td></tr>
+<tr><td>docker run -it archlinux /bin/uname -a</td><td></td></tr>
+<tr><td>docker run -d -p 5000:5000 python:3.10 python -m http.server 5000</td><td></td></tr>
+<tr><td>docker stop interesting_maxwell</td><td></td></tr>
 </table>
 <br><br><br><hr>
 <h2>Deliverables:</h2>
