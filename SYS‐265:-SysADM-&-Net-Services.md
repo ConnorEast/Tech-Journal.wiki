@@ -16,7 +16,7 @@ Week 3:
 > [NA]()  
   
 Week 4:  
-> [NA]()  
+> [Docker](https://github.com/ConnorEast/Tech-Journal/wiki/Sys265DockerLab1)  
 > [NA]()  
 > [NA]()  
   
