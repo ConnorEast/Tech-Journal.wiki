@@ -32,7 +32,8 @@
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
-
+</table>
+<br><br><br><hr>
 <h2>Deliverables:</h2>
 <h3>Deliverable 1: ssh</he>
 <img src="https://github.com/user-attachments/assets/2b76467e-e4c4-4355-a6f5-2a0fd76c4053">
@@ -48,20 +49,6 @@
 ![image](https://github.com/user-attachments/assets/97986309-01d9-4283-8827-d53fd7eb5e56)
 <h3>Deliverable 7:</h3>
 ![image](https://github.com/user-attachments/assets/537daba9-d6ba-4bdd-b537-456ca016418e)
-
-
-
-
-</table>
-
-
-
-
-
-
-
-
-
 
 
 
