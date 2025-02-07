@@ -182,8 +182,10 @@
 <li>set system ntp server time3.vyos.net</li>
 </ul>
 </td></tr>
-
-
+<br>
+<br>
+<hr>
+<img src="https://github.com/user-attachments/assets/5e60b49f-0d39-472c-9490-b8bcfcd1ff6a">
 
 
 
