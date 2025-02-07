@@ -110,7 +110,7 @@
 <h3>Deliverable 5</h3>
 <img src="https://github.com/user-attachments/assets/46fa7c59-1a3e-44d8-8fdf-e9de3875b90e">
 <h3>Deliverable 6</h3>
-![image](https://github.com/user-attachments/assets/58fbdc96-dde6-409b-ae46-32a674e4cc68)
+<img src="https://github.com/user-attachments/assets/58fbdc96-dde6-409b-ae46-32a674e4cc68">
 <h3>Deliverable 7</h3>
 <table>
 <tr><th>fw01-east</th><th><b>FW-mgmt01</b></th></tr>
