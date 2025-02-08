@@ -1,11 +1,12 @@
 <h3>Installing Docker for Wazuh Implementation</h3>
-Command 1: "curl -sSL https://get.docker.com" | sh
-Command 2: systemctl start docker
-Command 3: systemctl status docker
-![image](https://github.com/user-attachments/assets/b5c052a5-4d5d-4223-8000-02c3bec471e4)
-command 4: curl -L "https://github.com/docker/compose/releases/download/v2.12.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-![image](https://github.com/user-attachments/assets/e1352365-6ff6-4d73-b68e-7508600fb893)
-command 5: chmod +x /usr/local/bin/docker-compose
+<table><tr>Step:<th></th><th>Command</th><th>Image/Reason:</th></tr>
+<tr><td>Command 1:</td><td> "curl -sSL https://get.docker.com" | sh</td><td> </td>
+<tr><td>Command 2:</td><td> systemctl start docker</td><td> </td>
+<tr><td>Command 3:</td><td> systemctl status docker</td><td> 
+![image](https://github.com/user-attachments/assets/b5c052a5-4d5d-4223-8000-02c3bec471e4)</td>
+command 4:</td><td> curl -L "https://github.com/docker/compose/releases/download/v2.12.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose</td><td>
+![image](https://github.com/user-attachments/assets/e1352365-6ff6-4d73-b68e-7508600fb893)</td></tr>
+<tr><td>command 5:</td><td> chmod +x /usr/local/bin/docker-compose</td><td></td></tr>
 Command 6: docker-compose --version
 ![image](https://github.com/user-attachments/assets/7275fd21-0273-4dc4-8d47-60ca9d85cd08)
 <table>
@@ -33,5 +34,11 @@ Step 4: Select a name for your agent and a group. Given this is only an example 
 Step 5: take the new code shown under "Run the following commands and install the agent". Sample below
 ![image](https://github.com/user-attachments/assets/9396dbb3-a8bf-4653-9bea-b993997e486f)
 Step 6: on the windows server in powershell use the command: "Net Start WazuhSvc"
+![image](https://github.com/user-attachments/assets/22b37e3a-ff3f-45e0-80c7-1663fe2119c3)
 
+
+Deliverable 1: Active device on network:
+![image](https://github.com/user-attachments/assets/b06c93d1-5136-4282-8f3d-080fd6c3fa62)
+Deliverable 2: Lists security checks:
+![image](https://github.com/user-attachments/assets/e04e001a-2c40-40a4-808d-c46d31c87b2d)
 
