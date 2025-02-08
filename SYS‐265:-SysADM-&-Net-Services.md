@@ -17,7 +17,7 @@ Week 3:
   
 Week 4:  
 > [Docker](https://github.com/ConnorEast/Tech-Journal/wiki/Sys265DockerLab1)  
-> [NA]()  
+> [Docker Large Project 1: Install Wazuh to monitor coding box](https://github.com/ConnorEast/Tech-Journal/wiki/Sys265-Docker-Large)  
 > [NA]()  
   
 Week 5:  
