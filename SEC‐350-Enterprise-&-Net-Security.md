@@ -2,18 +2,13 @@
 # Enterprise And Network Security
 Week 1:  
 > [Lab1 Routing and DMZ](https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Routing&DMZ%E2%80%90Lab)  
-> [NA]()  
-> [NA]()  
   
 Week 2:  
-> [Lab 2](https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90350Lab2)  
-> [NA]()  
-> [NA]()  
+> [Lab 2 Timezone & Syslog Configuration](https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90350Lab2)  
   
 Week 3:  
-> [Lab 3](https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Lab3)  
-> [NA]()  
-> [NA]()  
+> [Lab 3.1 Network Segmentation](https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Lab3)  
+> [Lab 3.2 Wazuh Installation](https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Lab3.2)  
   
 Week 4:  
 > [NA]()  
