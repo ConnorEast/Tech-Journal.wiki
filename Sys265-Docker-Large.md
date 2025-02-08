@@ -19,3 +19,19 @@ Command 3: docker-compose -f generate-indexer-certs.yml run --rm generator
 Command 4: docker-compose up -d
 <img src="https://github.com/user-attachments/assets/5adbe180-5049-4f01-84fa-4998f5b165b0">
 Reason:Given I dont have any self signed certificates I skip passed the indexer, management, and dashboard ssl certificate self instillation
+
+<h3>Navigate to docker</h3>
+<p>Docker can be accessed by going to "https://[local IP]:443" The base install uses the username admin and the password "SecretPassword". Once the page has loaded you should see something akin to the following:</p>
+![image](https://github.com/user-attachments/assets/d750905a-6243-4791-b54e-0c4b56ed6890)
+Step 1: Select Deploy New Agent
+Step 2:Under Select Package to download and install choose your distro. In my case Windows MSI 32/64 bits
+![image](https://github.com/user-attachments/assets/601a760e-2ed6-4c77-8133-fa460113c5f6)
+Step 3:  Insert the IP address of your Wuzuh server as seen in the image below
+![image](https://github.com/user-attachments/assets/b84b0a80-ae78-4d23-bb01-8637e81688bd)
+Step 4: Select a name for your agent and a group. Given this is only an example I will simply be doing default
+![image](https://github.com/user-attachments/assets/d81f7309-3d99-4444-a56b-80be2e3213f7)
+Step 5: take the new code shown under "Run the following commands and install the agent". Sample below
+![image](https://github.com/user-attachments/assets/9396dbb3-a8bf-4653-9bea-b993997e486f)
+Step 6: on the windows server in powershell use the command: "Net Start WazuhSvc"
+
+
