@@ -1,13 +1,15 @@
 <!DOCTYPE html><html><head></head><body>
-<h3></h3>
+<h2>Commands used</h2>
 <table><tr><th>Command</th><th>Reason</th></tr>
-<tr><td>mkdir ~/docker</td><td></td></tr>
-<tr><td>touch docker-compose.yml</td><td></td></tr>
-<tr><td>touch nginx.conf</td><td></td></tr>
-<tr><td>touch .exe</td><td></td></tr>
-<tr><td>docker-compose down && docker-compose up -d</td><td></td></tr>
+<tr><td>mkdir ~/docker</td><td>create a directory to keep Docker files</td></tr>
+<tr><td>touch docker-compose.yml</td><td>Create the base docker file</td></tr>
+<tr><td>touch nginx.conf</td><td>Create a file that the docker file will call on to run nginx</td></tr>
+<tr><td>touch .exe</td><td>create an environmental vairables document so that data is not hard coded into the front facing website</td></tr>
+<tr><td>docker-compose down && docker-compose up -d</td><td>Turns off any currnetly running docker file before restarting the the file in the directory you are currently in</td></tr>
 <tr><td>netstat -tulpn | grep 8090</td><td></td></tr>
 </table>
+<br><br>
+<h2>Handwritten ".yml"&"nginx.conf"&".env" documents</h2>
 <table>
 <tr><th><h3>DOCKER-COMPOSE.yml SETUP</h3></th></tr>
 <tr><td>
