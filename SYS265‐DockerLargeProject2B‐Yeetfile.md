@@ -11,62 +11,62 @@
 <table>
 <tr><th><h3>DOCKER-COMPOSE.yml SETUP</h3></th></tr>
 <tr><td>
-version: "3.3"
+<p>version: "3.3"</p>
 
-services:
-  api:
-    image: ghcr.io/benbusby/yeetfile:latest
-    container_name: yeetfile
-    restart: unless-stopped
-    ports:
-      - 8090:8090
-    expose:
-      - 8090
-    depends_on:
-      db:
-        condition: service_healthy
-    environment:
-      - YEETFILE_DEBUG=${YEETFILE_DEBUG}
-      - YEETFILE_STORAGE=${YEETFILE_STORAGE}
-      - YEETFILE_DEFAULT_USER_STORAGE=${YEETFILE_DEFAULT_USER_STORAGE}
-      - YEETFILE_DEFAULT_USER_SEND=${YEETFILE_DEFAULT_USER_SEND}
-      - YEETFILE_HOST=${YEETFILE_HOST}
-      - YEETFILE_PORT=${YEETFILE_PORT}
-      - YEETFILE_DB_USER=${YEETFILE_DB_USER}
-      - YEETFILE_DB_PASS=${YEETFILE_DB_PASS}
-      - YEETFILE_DB_NAME=${YEETFILE_DB_NAME}
-      - YEETFILE_DB_HOST=${YEETFILE_DB_HOST}
-    volumes:
-       - ./volumes/yeetfile/uploads:/app/uploads
+<p>services:</p>
+<p>  api:</p>
+<p>    image: ghcr.io/benbusby/yeetfile:latest</p>
+<p>    container_name: yeetfile</p>
+<p>    restart: unless-stopped</p>
+<p>    ports:</p>
+<p>      - 8090:8090</p>
+<p>    expose:</p>
+<p>      - 8090</p>
+<p>    depends_on:</p>
+<p>      db:</p>
+<p>        condition: service_healthy</p>
+<p>    environment:</p>
+<p>      - YEETFILE_DEBUG=${YEETFILE_DEBUG}</p>
+<p>      - YEETFILE_STORAGE=${YEETFILE_STORAGE}</p>
+<p>      - YEETFILE_DEFAULT_USER_STORAGE=${YEETFILE_DEFAULT_USER_STORAGE}</p>
+<p>      - YEETFILE_DEFAULT_USER_SEND=${YEETFILE_DEFAULT_USER_SEND}</p>
+<p>      - YEETFILE_HOST=${YEETFILE_HOST}</p>
+<p>      - YEETFILE_PORT=${YEETFILE_PORT}</p>
+<p>      - YEETFILE_DB_USER=${YEETFILE_DB_USER}</p>
+<p>      - YEETFILE_DB_PASS=${YEETFILE_DB_PASS}</p>
+<p>      - YEETFILE_DB_NAME=${YEETFILE_DB_NAME}</p>
+<p>      - YEETFILE_DB_HOST=${YEETFILE_DB_HOST}</p>
+<p>    volumes:</p>
+<p>       - ./volumes/yeetfile/uploads:/app/uploads</p>
 
-  db:
-    image: postgres:16-alpine
-    container_name: yeetfile-db
-    restart: unless-stopped
-    volumes:
-      - ./volumes/yeetfile/data:/var/lib/postgresql/data
-    environment:
-      - POSTGRES_HOST_AUTH_METHOD=${POSTGRES_HOST_AUTH_METHOD}
-      - POSTGRES_USER=${YEETFILE_DB_USER}
-      - POSTGRES_PASSWORD=${YEETFILE_DB_PASS}
-      - POSTGRES_DB=${YEETFILE_DB_NAME}
-    expose:
-      - "5432"
-    healthcheck:
-      test: [ "CMD-SHELL", "pg_isready -U $$POSTGRES_USER"]
-      interval: 3s
-      retries: 5
-      timeout: 5s
+<p>  db:</p>
+<p>    image: postgres:16-alpine</p>
+<p>    container_name: yeetfile-db</p>
+<p>    restart: unless-stopped</p>
+<p>    volumes:</p>
+<p>      - ./volumes/yeetfile/data:/var/lib/postgresql/data</p>
+<p>    environment:</p>
+<p>      - POSTGRES_HOST_AUTH_METHOD=${POSTGRES_HOST_AUTH_METHOD}</p>
+<p>      - POSTGRES_USER=${YEETFILE_DB_USER}</p>
+<p>      - POSTGRES_PASSWORD=${YEETFILE_DB_PASS}</p>
+<p>      - POSTGRES_DB=${YEETFILE_DB_NAME}</p>
+<p>    expose:</p>
+<p>      - "5432"</p>
+<p>    healthcheck:</p>
+<p>      test: [ "CMD-SHELL", "pg_isready -U $$POSTGRES_USER"]</p>
+<p>      interval: 3s</p>
+<p>      retries: 5</p>
+<p>      timeout: 5s</p>
 
-  nginx:
-    image: nginx:latest
-    container_name: yeetfile-nginx
-    restart: unless-stopped
-    ports:
-      - "80:80"
-    depends_on:
-      - api
-    volumes:
+<p>  nginx:</p>
+<p>    image: nginx:latest</p>
+<p>    container_name: yeetfile-nginx</p>
+<p>    restart: unless-stopped</p>
+<p>    ports:</p>
+<p>      - "80:80"</p>
+<p>    depends_on:</p>
+<p>      - api</p>
+<p>    volumes:</p>
 
 </td></tr>
 <tr><th><h3>NGINX SETUP</h3></th></tr>
