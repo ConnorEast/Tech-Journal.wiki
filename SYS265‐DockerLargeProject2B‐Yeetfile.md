@@ -116,7 +116,7 @@ POSTGRES_HOST_AUTH_METHOD=md5
 <img src="https://github.com/user-attachments/assets/722fc145-02e8-4390-ab04-07aae6ad5a96">
 <h3>Deliverable 2: Working text sending</h3>
 <img src="https://github.com/user-attachments/assets/a4294342-d0ef-4cd9-9db4-16093675a981">
-
+<img src="https://github.com/user-attachments/assets/ceb9b9c7-6e1c-4228-b2eb-aec037b9ec24">
 
 
 
