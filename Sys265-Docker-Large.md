@@ -80,7 +80,7 @@ Deliverable 2: Lists security checks:
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 </table>
-<table styles="width=100%;"><tr><th>Sources:</th></tr><tr><th> <a href="https://wazuh.com/blog/how-to-send-email-notifications-with-wazuh/">Wazuh.com Email Notification doc</a></th></tr> <tr><th>
+<table style="width=100%;"><tr><th>Sources:</th></tr><tr><th> <a href="https://wazuh.com/blog/how-to-send-email-notifications-with-wazuh/">Wazuh.com Email Notification doc</a></th></tr> <tr><th>
 <a href="https://opensourcesecurityblogs.com/configure-emails-in-wazuh-docker-docker-compose-outlook-smtp/"> Open Source Security Blogs </a>
 </th></tr>
 </table>
