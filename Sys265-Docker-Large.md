@@ -46,4 +46,4 @@ Deliverable 2: Lists security checks:
 <img src="https://github.com/user-attachments/assets/e04e001a-2c40-40a4-808d-c46d31c87b2d">
 
 <h3>Delivering emails through SMTP Server Relay</h3>
-<table><tr><th>Source: <a href="https://wazuh.com/blog/how-to-send-email-notifications-with-wazuh/"</th></tr></table>
+<table><tr><th>Source: <a href="https://wazuh.com/blog/how-to-send-email-notifications-with-wazuh/">Located here</a></th></tr></table>
