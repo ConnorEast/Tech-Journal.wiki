@@ -46,4 +46,26 @@ Deliverable 2: Lists security checks:
 <img src="https://github.com/user-attachments/assets/e04e001a-2c40-40a4-808d-c46d31c87b2d">
 
 <h3>Delivering emails through SMTP Server Relay</h3>
+<table><tr><th>Step:</th><th>Command</th><th>Image/Reason:</th></tr>
+<tr><td>Step 1:</td><td>vi /home/docker/docker-compose.yml</td><td>
+<p><b><i>Add the following under services:</i></b></p>
+<ul><li>smtp-relay:</li>
+<li>image: jaunluisbapatiste/postfix</li>
+<li>enviornment</li>
+<li></li>
+<li></li>
+<li></li></ul>
+</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 <table><tr><th>Source: <a href="https://wazuh.com/blog/how-to-send-email-notifications-with-wazuh/">Located here</a></th></tr></table>
