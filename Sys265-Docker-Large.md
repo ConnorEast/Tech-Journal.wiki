@@ -1,5 +1,5 @@
-<h3>Installing Docker for Wazuh Implementation</h3>
-<table><tr>Step:<th></th><th>Command</th><th>Image/Reason:</th></tr>
+<h3> Installing Docker for Wazuh Implementation </h3>
+<table><tr><th>Step:</th><th>Command</th><th>Image/Reason:</th></tr>
 <tr><td>Command 1:</td><td> "curl -sSL https://get.docker.com" | sh</td><td> </td></tr>
 <tr><td>Command 2:</td><td> systemctl start docker</td><td> </td></tr>
 <tr><td>Command 3:</td><td> systemctl status docker</td><td>
@@ -12,8 +12,8 @@
 <table>
 <tr><th>Source <a href="https://documentation.wazuh.com/current/deployment-options/docker/docker-installation.html">documentation.wazuh.com</a></th></tr>
 </table>
-<h3>Installing Single Node Wazuh installation/h3>
-<table><tr>Step:<th></th><th>Command</th><th>Image/Reason:</th></tr>
+<h3> Installing Single Node Wazuh installation </h3>
+<table><tr><th>Step:</th><th>Command</th><th>Image/Reason:</th></tr>
 <tr><td>Command 1:</td><td>git clone https://github.com/wazuh/wazuh-docker.git -b v4.10.1</td><td></td></tr>
 <tr><td>Command 2:</td><td>cd /wazuh-docker/single-node</td><td></td></tr>
 <tr><td>Command 3:</td><td>docker-compose -f generate-indexer-certs.yml run --rm generator</td><td>
@@ -26,7 +26,7 @@
 <h3>Navigate to docker</h3>
 <p>Docker can be accessed by going to "https://[local IP]:443" The base install uses the username admin and the password "SecretPassword". Once the page has loaded you should see something akin to the following:</p>
 <img src="https://github.com/user-attachments/assets/d750905a-6243-4791-b54e-0c4b56ed6890">
-<table><tr>Step:<th></th><th>Command</th><th>Image/Reason:</th></tr>
+<table><tr><th>Step:</th><th>Command</th><th>Image/Reason:</th></tr>
 <tr><td>Step 1:</td><td>Select Deploy New Agent</td><td></td>
 <tr><td>Step 2:</td><td>Under Select Package to download and install choose your distro. In my case Windows MSI 32/64 bits</td><td>
 <img src="https://github.com/user-attachments/assets/601a760e-2ed6-4c77-8133-fa460113c5f6"></td></tr>
