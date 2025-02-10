@@ -51,12 +51,24 @@ Deliverable 2: Lists security checks:
 <p><b><i>Add the following under services:</i></b></p>
 <ul><li>smtp-relay:</li>
 <li>image: jaunluisbapatiste/postfix</li>
-<li>enviornment</li>
-<li></li>
-<li></li>
-<li></li></ul>
+<li>enviornment:</li>
+<li>SMTP_SERVER=${SMTPS_EAST}</li>
+<li>SMTP_USERNAME=${SMTPU_EAST}</li>
+<li>SMTP_PASSWORD=${SMTPP_EAST}</li>
+<li>SERVER_HOSTNAME=${SMTPH_EAST}</li>
+<li>ports:</li>
+<li>- 25:25</li>
+</ul>
 </td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>Step 2:</td><td>sudo vi .env</td><td>
+<p><b><i>Add the following into .env and save</i></b></p>
+<ul>
+<li>SMPTS_EAST=smtp-mail.gmail.com<li>
+<li>SMTPU_EAST=[INSERT_EMAIL]<li>
+<li>SMTPP_EAST=[INSERT_Email/APP_PASSWORD]<li>
+<li>SMPTH_EAST=wazuh.com<li>
+</ul>
+</td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
