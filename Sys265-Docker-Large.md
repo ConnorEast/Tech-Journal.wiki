@@ -38,7 +38,7 @@
 <img src="https://github.com/user-attachments/assets/9396dbb3-a8bf-4653-9bea-b993997e486f"></td></tr>
 <tr><td>Step 6:</td><td> on the windows server in powershell use the command: "Net Start WazuhSvc"</td><td>
 <img src="https://github.com/user-attachments/assets/22b37e3a-ff3f-45e0-80c7-1663fe2119c3"></td>
-
+</table>
 
 Deliverable 1: Active device on network:
 <img src="https://github.com/user-attachments/assets/b06c93d1-5136-4282-8f3d-080fd6c3fa62">
