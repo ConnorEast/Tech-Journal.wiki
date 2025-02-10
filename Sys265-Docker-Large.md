@@ -63,10 +63,10 @@ Deliverable 2: Lists security checks:
 <tr><td>Step 2:</td><td>sudo vi .env</td><td>
 <p><b><i>Add the following into .env and save</i></b></p>
 <ul>
-<li>SMPTS_EAST=smtp-mail.gmail.com<li>
-<li>SMTPU_EAST=[INSERT_EMAIL]<li>
-<li>SMTPP_EAST=[INSERT_Email/APP_PASSWORD]<li>
-<li>SMPTH_EAST=wazuh.com<li>
+<li>SMPTS_EAST=smtp-mail.gmail.com</li>
+<li>SMTPU_EAST=[INSERT_EMAIL]</li>
+<li>SMTPP_EAST=[INSERT_Email/APP_PASSWORD]</li>
+<li>SMPTH_EAST=wazuh.com</li>
 </ul>
 </td></tr>
 <tr><td></td><td></td><td></td></tr>
@@ -80,4 +80,7 @@ Deliverable 2: Lists security checks:
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 </table>
-<table><tr><th>Source: <a href="https://wazuh.com/blog/how-to-send-email-notifications-with-wazuh/">Located here</a></th></tr></table>
+<table><tr><th>Sources:</th></tr><tr><th> <a href="https://wazuh.com/blog/how-to-send-email-notifications-with-wazuh/">Located here</a></th></tr> <tr><th>
+<a href="https://opensourcesecurityblogs.com/configure-emails-in-wazuh-docker-docker-compose-outlook-smtp/"> Open Source Security Blogs </a>
+</th></tr>
+</table>
