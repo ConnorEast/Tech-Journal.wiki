@@ -11,7 +11,7 @@ Week 3:
 > [Lab 3.2 Wazuh Installation](https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Lab3.2)  
   
 Week 4:  
-> [NA]()  
+> [Group Discussion Lab 1/4](https://github.com/ConnorEast/Tech-Journal/wiki/SEC350%E2%80%90GoupDiscussionLab)  
 > [NA]()  
 > [NA]()  
   
