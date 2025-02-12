@@ -16,7 +16,7 @@ Week 4:
 > [NA]()  
   
 Week 5:  
-> [NA]()  
+> [Network Firewall Lab](https://github.com/ConnorEast/Tech-Journal/wiki/SEC350%E2%80%904.1)  
 > [NA]()  
 > [NA]()  
   
