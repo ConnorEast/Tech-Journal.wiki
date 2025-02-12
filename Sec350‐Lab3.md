@@ -112,6 +112,8 @@
 <h3>Deliverable 6</h3>
 <img src="https://github.com/user-attachments/assets/58fbdc96-dde6-409b-ae46-32a674e4cc68">
 <h3>Deliverable 7</h3>
+<h4>Command:</h4>
+<p>show configuration commands | grep -v "syslogglobal"\|:ntp\|:login\|:console\|:config\|:hw-id\|:loopback\|:contrack</p>
 <table>
 <tr><th>fw01-east</th><th><b>FW-mgmt01</b></th></tr>
 <tr><td>
