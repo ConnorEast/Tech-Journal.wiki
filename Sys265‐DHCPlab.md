@@ -2,6 +2,7 @@
 <html>
 <head></head>
 <body>
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/SYS%E2%80%90265:-SysADM-&-Net-Services"><< <i>Previous Page</i> </a>
 <h3> Install DHCP tools to windows AD core </h3>
 <table>
 <tr><th>Step</th><th>Section</th><th>Images [If needed]</th></tr>
