@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head></head><body>
+<p><a href="https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90350-Enterprise-&-Net-Security"><< <i>Previous page</i></a></p>
 <h2> Commands run on Wazuh-East</h2>
 <table><tr></tr>
 <tr><td>wget https://packages.wazuh.com/4.7/wazuh-install.sh && sudo bash ./wazuh-install.sh -a</td><td></td><td></td></tr>
