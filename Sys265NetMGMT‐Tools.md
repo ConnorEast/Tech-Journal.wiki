@@ -2,6 +2,7 @@
 <html>
 <head></head>
 <body>
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/SYS%E2%80%90265:-SysADM-&-Net-Services"><< <i>Previous Page</i> </a>
 <h2>System Admin & Network Services 2</h2>
 <h3>~~ Tool: LibreNMS ~~ <b><i>Team Name: </i></b>Codell ~~</h3> 
 <br>
