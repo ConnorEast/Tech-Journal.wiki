@@ -12,13 +12,9 @@ Week 3:
   
 Week 4:  
 > [Group Discussion Lab 1/4](https://github.com/ConnorEast/Tech-Journal/wiki/SEC350%E2%80%90GoupDiscussionLab)  
-> [NA]()  
-> [NA]()  
   
 Week 5:  
 > [Network Firewall Lab](https://github.com/ConnorEast/Tech-Journal/wiki/SEC350%E2%80%904.1)  
-> [NA]()  
-> [NA]()  
   
 Week 6:  
 > [NA]()  
