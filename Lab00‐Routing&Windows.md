@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html><head></head><body>
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/SYS%E2%80%90265:-SysADM-&-Net-Services"><< <i>Previous Page</i> </a>
 <div><h3>Goal: Implementation of a realisting environment [Lan & WAN] with Windows Server Core 2019<h3></div>
 <hr>
 <h3><i>Section 1: Firewall implementation</i></h3>
