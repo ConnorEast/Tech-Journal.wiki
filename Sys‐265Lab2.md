@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head></head><body>
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/SYS%E2%80%90265:-SysADM-&-Net-Services"><< <i>Previous Page</i> </a>
 <h1>SNMP [Simple Network Management Protocol] lab</h1>
 <ul><li>RFC codes: 1157, 2573, 3413,</li><li> 3416; SNMP Ports [161/UDP , 162/UDP(SNPT Trap)].</li><li> MIB [Management Information Base]</li><li> OIB [Object]</li>
 
