@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html><head></head>
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/SYS%E2%80%90265:-SysADM-&-Net-Services"><< <i>Previous Page</i> </a>
 <table>
 <tr><th>Command</th><th>Image if applicable</th></tr>
 <tr><td>sudo vi 00-installer-config.yaml</td><td>
