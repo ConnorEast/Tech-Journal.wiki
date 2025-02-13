@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html><head></head><body>
+<p><a href="https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90350-Enterprise-&-Net-Security"><< <i>Previous page</i></a></p>
 <h2><b>Week 1 Discussion:</b></h2>
 <h3>Rw01</h3>
 <table>
