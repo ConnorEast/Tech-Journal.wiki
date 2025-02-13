@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html><head></head>
 <body>
+<p><a href="https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90350-Enterprise-&-Net-Security"><< <i>Previous page</i></a></p>
 <table><tr>Command<th></th><th>Section</th><th>Purpose</th></tr>
 <tr><td><b>Firewall commands</b></td></tr>
 <tr><td>configure</td>
