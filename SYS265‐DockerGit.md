@@ -45,6 +45,8 @@ Deliverable 9:
 ![image](https://github.com/user-attachments/assets/5f0f061c-8b23-43c0-8842-ee611721d82e)
 ![image](https://github.com/user-attachments/assets/ffe8f3e0-2bca-4ef3-9bb9-94fd49160c98)
 
+Deliverable 10:
+https://github.com/ConnorEast/scripts/blob/main/useradd.sh 
 
 
 
