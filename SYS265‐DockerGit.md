@@ -1,8 +1,16 @@
 command 1: "sudo ssh-keygen -t ed25519 -C "email associated with github""
 ![image](https://github.com/user-attachments/assets/1e5f368d-3ae3-42b9-9d30-afe5f50a8de2)
 Command 2: add your public key to github.
+![image](https://github.com/user-attachments/assets/e4b3569e-ad90-4e6a-82d5-52fc6f95e70a)
 ![image](https://github.com/user-attachments/assets/a57326ae-ba47-4f97-97c4-a6e3e07768a8)
 ![image](https://github.com/user-attachments/assets/baa4bd94-a553-408a-9301-6c985c5c3d58)
 ![image](https://github.com/user-attachments/assets/473293e0-ccbe-4af6-8607-f44af0482256)
 ![image](https://github.com/user-attachments/assets/48ab777b-585d-4aed-8be9-376c6d84c657)
 ![image](https://github.com/user-attachments/assets/c164b854-4f37-4b89-b16d-97c64d58510a)
+Deliverable 1:
+![image](https://github.com/user-attachments/assets/7e217abe-42b6-4a92-87b0-9477a473c226)
+![image](https://github.com/user-attachments/assets/3cf6d82b-47fd-4265-bbd8-008118b57409)
+Deliverable 2:
+![image](https://github.com/user-attachments/assets/41609a6e-d314-43c0-aeb4-af817a9febed)
+Deliverable 3: Chrome Required
+![image](https://github.com/user-attachments/assets/6f5788e2-fe10-42ba-88af-bda8d775c9ed)
