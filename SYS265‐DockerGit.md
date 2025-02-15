@@ -19,4 +19,11 @@ Deliverable 3: Chrome Required
 ![image](https://github.com/user-attachments/assets/b4516c8b-63b8-4e90-b812-85046224c873)
 ![image](https://github.com/user-attachments/assets/e4badbdb-26f6-4a2d-9562-e42dd936b467)
 
+Actual Deliverable:
+![image](https://github.com/user-attachments/assets/4f87a428-c414-4e51-9449-a2ac2fa2dda9)
+![image](https://github.com/user-attachments/assets/e686d2d0-b1ef-4819-b520-0ca6aa057583)
+![image](https://github.com/user-attachments/assets/6ae3e15b-616b-45a5-9192-b37d8a4d6bf5)
+
+Deliverable 4:
+![image](https://github.com/user-attachments/assets/efe07ec3-3511-4196-bf7a-0e474dd665fb)
 
