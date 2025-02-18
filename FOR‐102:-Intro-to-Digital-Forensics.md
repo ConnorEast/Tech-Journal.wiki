@@ -25,7 +25,7 @@ Week 5:
 > [NA]()  
   
 Week 6:  
-> [NA]()  
+> [Study Guide](https://github.com/ConnorEast/Tech-Journal/wiki/For120-Midterm-Prep)  
 > [NA]()  
 > [NA]()  
   
