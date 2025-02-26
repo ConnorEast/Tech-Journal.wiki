@@ -18,8 +18,6 @@ Week 5:
   
 Week 6:  
 > [Lab 5.1 Wazuh-WAF](https://github.com/ConnorEast/Tech-Journal/wiki/SEC350%E2%80%90Lab-5.1-Wazuh-WAF)  
-> [NA]()  
-> [NA]()  
   
 Week 7:  
 > [NA]()  
