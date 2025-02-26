@@ -19,6 +19,7 @@ Week 5:
 Week 6:  
 > [Lab 5.1 Wazuh-WAF](https://github.com/ConnorEast/Tech-Journal/wiki/SEC350%E2%80%90Lab-5.1-Wazuh-WAF)  
 > [Project 1 OS Query](https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90350-Project-1-OSQuery)  
+  
 Week 7:  
 > [NA]()  
 > [NA]()  
