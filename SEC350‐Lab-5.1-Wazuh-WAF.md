@@ -19,6 +19,44 @@
 <img src="https://github.com/user-attachments/assets/e29b47d3-b4a5-4acf-96df-004269f97722" width="100%">
 </td></tr>
 </table>
+<br>
+<hr>
+<section>
+<h3><b>Lab Goal:</b></h3>
+<h4>In this lab we are going to augment web01 by adding a web application firewall (WAF).  The wazuh agent should currently be able to forward apache error logs so a good deal of our work is done for us already.  We are then going to run malicious http requests against web01 to see how our WAF performs.</h4>
+</section>
+<hr>
+<br>
+<br>
+<h3>Section 1: Installing mod security</h3>
+<table> <tr><th>Box</th><th>Command</th><th>Reason / Image</th>
+<tr><td><b><i>[Web01-East]</i></b></td>
+<td>sudo yum install mod_security mod_security_crs php php-common php-opcache php-cli php-gd php-curl php-mysqlnd -y</td>
+<td>
+<img src="https://github.com/user-attachments/assets/4d62d91b-ad9e-4152-bce8-b05730f1c8f1">
+</td></tr>
+<tr><td><b><i>[FW01-East](configure)</i></b></td>
+<td>set firewall rule name WAN-to-DMZ rule 999 disable</td>
+<td>Disables the firewall rule created. make sure to commit and save following this command</td></tr>
+<tr><td><b><i>[Web01-East]</i></b></td>
+<td></td>
+<td></td></tr>
+<tr><td><b><i>[Web01-East]</i></b></td>
+<td></td>
+<td></td></tr>
+<tr><td><b><i>[Web01-East]</i></b></td>
+<td></td>
+<td></td></tr>
+<tr><td><b><i>[Web01-East]</i></b></td>
+<td></td>
+<td></td></tr>
+<tr><td><b><i>[Web01-East]</i></b></td>
+<td></td>
+<td></td></tr>
+<tr><td></td>
+<td></td>
+<td></td></tr>
+</table>
 
 
 
@@ -30,8 +68,33 @@
 
 
 
+<h3>Deliverable 1: Security 2 Module test</h3>
+<img src="https://github.com/user-attachments/assets/7e0164e2-124c-41b5-a4a7-8cc8bf212e78">
+<img src="https://github.com/user-attachments/assets/a406fc32-7de3-4de1-be1a-5a626cd22633">
+<h3>Deliverable 2:</h3>
 
-<table> <tr><th>Step</th><th>Command</th><th>Reason / Image</th>
+
+
+
+
+
+
+
+
+
+
+<br>
+<hr>
+<h3>Issues:</h3>
+<h4>Issue 1: No curl</h4>
+<img src="https://github.com/user-attachments/assets/2b0b8c4a-2b67-4d1d-a944-719a1548a8ea">
+<p> The second deliverable requires curl which is not installed on rw01.
+
+
+
+
+
+<table> <tr><th>Box</th><th>Command</th><th>Reason / Image</th>
 <tr><td></td>
 <td></td>
 <td></td></tr>
