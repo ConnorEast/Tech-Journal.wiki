@@ -17,7 +17,7 @@ Week 5:
 > [Network Firewall Lab](https://github.com/ConnorEast/Tech-Journal/wiki/SEC350%E2%80%904.1)  
   
 Week 6:  
-> [NA]()  
+> [Lab 5.1 Wazuh-WAF](https://github.com/ConnorEast/Tech-Journal/wiki/SEC350%E2%80%90Lab-5.1-Wazuh-WAF)  
 > [NA]()  
 > [NA]()  
   
