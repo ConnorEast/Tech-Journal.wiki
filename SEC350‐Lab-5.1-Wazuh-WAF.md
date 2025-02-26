@@ -50,12 +50,12 @@
 <tr><td><b><i>[Web01-East]</i></b></td>
 <td>vi /var/www/html/index.html</td>
 <td>
-![{44EE99AA-C5F6-4362-A328-877C3747804A}](https://github.com/user-attachments/assets/cca840ea-77b8-41c0-ae2d-bebfa21ba7b2)
+<img src="https://github.com/user-attachments/assets/cca840ea-77b8-41c0-ae2d-bebfa21ba7b2">
 </td></tr>
 <tr><td><b><i>[Web01-East]</i></b></td>
 <td>vi /var/www/html/index.php</td>
 <td>
-![{6767502A-7457-4A3A-B8D5-536C54043306}](https://github.com/user-attachments/assets/aae06208-ca51-486c-90d7-c22dc78158b6)
+<img src="https://github.com/user-attachments/assets/aae06208-ca51-486c-90d7-c22dc78158b6">
 </td></tr>
 <tr><td><b><i>[Web01-East]</i></b></td>
 <td>mv index.html index</td>
