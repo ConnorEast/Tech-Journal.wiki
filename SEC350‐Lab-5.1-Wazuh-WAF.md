@@ -86,8 +86,11 @@
 <h3>Deliverable 3: Web command /sbin/ifconfig</h3>
 <img src="https://github.com/user-attachments/assets/c228e803-63eb-494c-b01d-750881bbe575">
 <h3>Deliverable 4: Shadow Folder Catting </h3>
-![{C170697E-F303-45F0-968C-B92728E59E85}](https://github.com/user-attachments/assets/0879ef75-f366-4c86-9875-8de36bc1f6a4)
-
+<img src="https://github.com/user-attachments/assets/0879ef75-f366-4c86-9875-8de36bc1f6a4">
+<h3>Deliverable 5: </h3>
+<img src="https://github.com/user-attachments/assets/658f9267-11f4-4433-96fa-037e8597c7d7">
+<h3> Deliverable 6 </h3>
+<img src="https://github.com/user-attachments/assets/653b72c7-9fae-4b23-b478-a4f94db3730e">
 
 
 
