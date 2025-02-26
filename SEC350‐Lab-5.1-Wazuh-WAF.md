@@ -39,13 +39,13 @@
 <td>set firewall rule name WAN-to-DMZ rule 999 disable</td>
 <td>Disables the firewall rule created. make sure to commit and save following this command</td></tr>
 <tr><td><b><i>[Web01-East]</i></b></td>
-<td></td>
+<td>sudo apt upgrade</td>
 <td></td></tr>
 <tr><td><b><i>[Web01-East]</i></b></td>
-<td></td>
+<td>sudo apt update</td>
 <td></td></tr>
 <tr><td><b><i>[Web01-East]</i></b></td>
-<td></td>
+<td>sudo apt install curl -y</td>
 <td></td></tr>
 <tr><td><b><i>[Web01-East]</i></b></td>
 <td></td>
