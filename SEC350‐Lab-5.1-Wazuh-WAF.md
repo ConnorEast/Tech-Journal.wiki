@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html><head></head><body>
-<h3> Pre-Requisits: </h3>
+<h3> >>> <b>Pre-Requisits:</b> </h3>
 <table> <tr><th>Box</th><th>Command</th><th>Reason / Image</th>
 <tr><td><b><i>[FW01-East]<i>(CLI configure)</i></b></td>
 <td>Set firewall name WAN-to-DMZ rule 1 action accept</td>
