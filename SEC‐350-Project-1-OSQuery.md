@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html><head></head><body>
-
+<h2>Project 1: OS Query Guide & Notes</h2>
+<h4>Goals:</h4>
+<ul>
+<li>Explain OSQuery from a high level</li>
+<li>Install OSQuery [Linux &OR Windows]</li>
+<li>Intergrate OSQuery and Wazuh</li>
+<li>Demonstrate live intergration between Wazuh and OSQuery</li>
+<li>Pros & Cons of Tool Intergration</li>
+</ul>
+<hr>
 <h3>Installing OSQuery on Web01</h3>
 <table>
 <tr><th>System</th><th>Command</th><th>Purpose / image</th></tr>
@@ -14,12 +23,9 @@
 <tr><td>[WEB01](cli)</td><td>sudo cp /opt/osquery/share/osquery/osquery.example.conf /etc/osquery.conf</td><td></td></tr>
 <tr><td>[WEB01](cli)</td><td>sudo systemctl start osqueryd</td><td></td></tr>
 <tr><td>[WEB01](cli)</td><td>sudo systemctl status osqueryd</td><td></td></tr>
-<tr><td>[WEB01](cli)</td><td></td><td></td></tr>
-<tr><td>[WEB01](cli)</td><td></td><td></td></tr>
-<tr><td>[WEB01](cli)</td><td></td><td></td></tr>
-<tr><td>[WEB01](cli)</td><td></td><td></td></tr>
-<tr><td>[WEB01](cli)</td><td></td><td></td></tr>
 </table>
+<img src="https://github.com/user-attachments/assets/da64ff63-79e5-4968-9042-96764af2dceb">
+<hr>
 
 
 
