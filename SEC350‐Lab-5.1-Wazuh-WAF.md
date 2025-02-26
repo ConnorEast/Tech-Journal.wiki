@@ -38,23 +38,33 @@
 <tr><td><b><i>[FW01-East](configure)</i></b></td>
 <td>set firewall rule name WAN-to-DMZ rule 999 disable</td>
 <td>Disables the firewall rule created. make sure to commit and save following this command</td></tr>
-<tr><td><b><i>[Web01-East]</i></b></td>
+<tr><td><b><i>[RW01-East]</i></b></td>
 <td>sudo apt upgrade</td>
 <td></td></tr>
-<tr><td><b><i>[Web01-East]</i></b></td>
+<tr><td><b><i>[RW01-East]</i></b></td>
 <td>sudo apt update</td>
 <td></td></tr>
-<tr><td><b><i>[Web01-East]</i></b></td>
+<tr><td><b><i>[RW01-East]</i></b></td>
 <td>sudo apt install curl -y</td>
 <td></td></tr>
 <tr><td><b><i>[Web01-East]</i></b></td>
-<td></td>
+<td>vi /var/www/html/index.html</td>
+<td>
+![{44EE99AA-C5F6-4362-A328-877C3747804A}](https://github.com/user-attachments/assets/cca840ea-77b8-41c0-ae2d-bebfa21ba7b2)
+</td></tr>
+<tr><td><b><i>[Web01-East]</i></b></td>
+<td>vi /var/www/html/index.php</td>
+<td>
+![{6767502A-7457-4A3A-B8D5-536C54043306}](https://github.com/user-attachments/assets/aae06208-ca51-486c-90d7-c22dc78158b6)
+</td></tr>
+<tr><td><b><i>[Web01-East]</i></b></td>
+<td>mv index.html index</td>
 <td></td></tr>
 <tr><td><b><i>[Web01-East]</i></b></td>
-<td></td>
+<td>rm /etc/httpd/conf.d/welcome.conf</td>
 <td></td></tr>
-<tr><td></td>
-<td></td>
+<tr><td><b><i>[Web01-East]</i></b></td>
+<td>systemctl restart httpd</td>
 <td></td></tr>
 </table>
 
@@ -69,10 +79,14 @@
 
 
 <h3>Deliverable 1: Security 2 Module test</h3>
-<img src="https://github.com/user-attachments/assets/7e0164e2-124c-41b5-a4a7-8cc8bf212e78">
-<img src="https://github.com/user-attachments/assets/a406fc32-7de3-4de1-be1a-5a626cd22633">
-<h3>Deliverable 2:</h3>
-
+<img src="https://github.com/user-attachments/assets/7e0164e2-124c-41b5-a4a7-8cc8bf212e78" width="700px">
+<img src="https://github.com/user-attachments/assets/a406fc32-7de3-4de1-be1a-5a626cd22633" width="700px">
+<h3>Deliverable 2: </h3>
+<img src="https://github.com/user-attachments/assets/77e2cbf9-0c2b-4b06-b04d-88a05f00c7f5" width="700px">
+<h3>Deliverable 3: Web command /sbin/ifconfig</h3>
+<img src="https://github.com/user-attachments/assets/c228e803-63eb-494c-b01d-750881bbe575">
+<h3>Deliverable 4: Shadow Folder Catting </h3>
+![{C170697E-F303-45F0-968C-B92728E59E85}](https://github.com/user-attachments/assets/0879ef75-f366-4c86-9875-8de36bc1f6a4)
 
 
 
@@ -87,7 +101,7 @@
 <hr>
 <h3>Issues:</h3>
 <h4>Issue 1: No curl</h4>
-<img src="https://github.com/user-attachments/assets/2b0b8c4a-2b67-4d1d-a944-719a1548a8ea">
+<img src="https://github.com/user-attachments/assets/2b0b8c4a-2b67-4d1d-a944-719a1548a8ea" width="700px">
 <p> The second deliverable requires curl which is not installed on rw01.
 
 
