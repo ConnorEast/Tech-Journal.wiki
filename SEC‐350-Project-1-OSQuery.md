@@ -12,8 +12,8 @@
 <tr><td>[WEB01](cli)</td><td>sudo yum install osquery</td><td></td></tr>
 <tr><td>[FW01](configure)</td><td>set firewall name DMZ-to-WAN rule 999 disable</td><td></td></tr>
 <tr><td>[WEB01](cli)</td><td>sudo cp /opt/osquery/share/osquery/osquery.example.conf /etc/osquery.conf</td><td></td></tr>
-<tr><td>[WEB01](cli)</td><td></td><td></td></tr>
-<tr><td>[WEB01](cli)</td><td></td><td></td></tr>
+<tr><td>[WEB01](cli)</td><td>sudo systemctl start osqueryd</td><td></td></tr>
+<tr><td>[WEB01](cli)</td><td>sudo systemctl status osqueryd</td><td></td></tr>
 <tr><td>[WEB01](cli)</td><td></td><td></td></tr>
 <tr><td>[WEB01](cli)</td><td></td><td></td></tr>
 <tr><td>[WEB01](cli)</td><td></td><td></td></tr>
