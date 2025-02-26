@@ -26,8 +26,26 @@
 </table>
 <img src="https://github.com/user-attachments/assets/da64ff63-79e5-4968-9042-96764af2dceb">
 <hr>
-
-
+Accessing OSQuery interface
+<table>
+<tr><th>System</th><th>Command</th><th>Purpose / image</th></tr>
+<tr><td></td><td>osqueryi --verbose</td><td></td></tr>
+<tr><td></td><td>Select Distinct</td><td>
+<img src="https://github.com/user-attachments/assets/6bd89e35-6039-4702-b011-268bcce39dde" width="400px")
+</td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 
 
