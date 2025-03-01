@@ -71,14 +71,6 @@
 </td><td>
 <img src="https://github.com/user-attachments/assets/ee9b6304-7894-4811-846f-db19e95eddce" width="700px">
 </td></tr>
-<tr><td>[Web01](osquery>)</td><td></td><td></td></tr>
-<tr><td>[Web01](osquery>)</td><td></td><td></td></tr>
-<tr><td>[Web01](osquery>)</td><td></td><td></td></tr>
-<tr><td>[Web01](osquery>)</td><td></td><td></td></tr>
-<tr><td>[Web01](osquery>)</td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
 </table>
 <hr><br>
 <h3>Connecting OSquery to Wazuh</h3>
@@ -99,11 +91,6 @@
 <tr><td>[Web01](CLI)</td><td>vi /etc/osquery/osquery.conf</td><td>
 <img src="https://github.com/user-attachments/assets/a6709c04-3019-41b9-8cce-c89f3bd2860a" width="500px">
 </td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
 </table>
 
 
