@@ -104,6 +104,7 @@
 <li>https://osquery.io/downloads/official/5.15.0</li>
 <li>https://osquery.readthedocs.io/en/stable/installation/install-linux/</li>
 <li><a href="https://www.youtube.com/watch?v=v9bK8_pZNwo">Osquery commands testing</a></li>
+<li><a href="https://www.linkedin.com/pulse/wazuh-osquery-configuration-deployment-khem-raj-bhatta">Raj Bhatta Linkedin</li>
 </ul>
 
 
