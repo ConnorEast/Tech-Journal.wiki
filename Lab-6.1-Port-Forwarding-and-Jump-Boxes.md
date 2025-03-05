@@ -4,18 +4,14 @@
 <table><tr><th>Box</th><th>Command</th><th>Purpose / Image</th></tr>
 <tr><td>RW01 [CLI]</td><td>ip route</td><td></td></tr>
 <tr><td>RW01 [CLI]</td><td>sudo ip route del 172.16.50.0/29 via 10.0.17.132</td><td></td></tr>
-<tr><td>FW01 [Conf]</td><td>set nat destination rule 30 inbound-inteface eth0</td><td></td></tr>
-<tr><td>FW01 [Conf]</td><td>set nat destination rule 30 translation address 172.16.50.3</td><td></td></tr>
-<tr><td>FW01 [Conf]</td><td>set nat destination rule 30 translation port 80</td><td></td></tr>
-<tr><td>FW01 [Conf]</td><td>set nat destination rule 30 protocol tcp</td><td></td></tr>
-<tr><td>FW01 [Conf]</td><td>set nat source rule 30 description "HTTP->web01"</td><td></td></tr>
-<tr><td>FW01 [Conf]</td><td>set nat source rule 30 destination port 80</td><td>
+<tr><td>FW01 [Conf]</td><td>set nat destination rule 10 inbound-inteface eth0</td><td></td></tr>
+<tr><td>FW01 [Conf]</td><td>set nat destination rule 10 translation address 172.16.50.3</td><td></td></tr>
+<tr><td>FW01 [Conf]</td><td>set nat destination rule 10 translation port 80</td><td></td></tr>
+<tr><td>FW01 [Conf]</td><td>set nat destination rule 10 protocol tcp</td><td></td></tr>
+<tr><td>FW01 [Conf]</td><td>set nat source rule 10 description "HTTP->web01"</td><td></td></tr>
+<tr><td>FW01 [Conf]</td><td>set nat source rule 10 destination port 80</td><td>
 <img src="https://github.com/user-attachments/assets/cf4c292e-028e-43f0-aff4-80a37b59b8d8">
 </td></tr>
-<tr><td>FW01 [Conf]</td><td></td><td></td></tr>
-<tr><td>FW01 [Conf]</td><td></td><td></td></tr>
-<tr><td>FW01 [Conf]</td><td></td><td></td></tr>
-<tr><td>FW01 [Conf]</td><td></td><td></td></tr>
 </table>
 
 <hr>
