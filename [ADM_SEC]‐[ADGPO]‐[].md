@@ -3,7 +3,7 @@
 <table>
 <tr><th>Command</th><th>Image</th></tr>
 <tr><td></td><td></td></tr>
-<tr><td></td><td></td><td>
+<tr><td></td><td>
 <img src="https://github.com/user-attachments/assets/ba0a4b47-75b9-48fa-82cc-0c8f9de8be38">
 </td></tr>
 <tr><td></td><td>
