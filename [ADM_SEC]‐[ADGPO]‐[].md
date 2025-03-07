@@ -1,8 +1,11 @@
 <!DOCTYPE html>
 <html><head></head></html><body>
 <table>
+<h3><b><i>System Administration Sprint</i></b></h3>
 <tr><th>Command</th><th>Image</th></tr>
-<tr><td></td><td></td></tr>
+<tr><td></td><td>
+<img src="https://github.com/user-attachments/assets/1be50570-9f70-4713-9c08-ed25c7c7b99f">
+</td></tr>
 <tr><td></td><td>
 <img src="https://github.com/user-attachments/assets/ba0a4b47-75b9-48fa-82cc-0c8f9de8be38">
 </td></tr>
@@ -17,6 +20,43 @@
 </td></tr>
 <tr><td></td><td></td></tr>
 </table>
+<hr><br>
+<h3><b><i>System Hardening Sprint</i></b></h3>
+<div><h4><--- Disclaimer ---></h4>
+<p>The two scripts i originally planned on using planned on creating a local user and restricting said users logon_hours so that they could only access the Windows boxes on Monday/Tuesday between 9AM and 5PM. I changed this so that instead it would create a active directory user without authentication rights to the AD box "mgmt01-east"</p></div>
+<table>
+<tr><th>Command</th><th>Image</th></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td>
+<img src="https://github.com/user-attachments/assets/0e3e9f96-519f-4636-bf9e-8f243bc63de1">
+</td></tr>
+</table>
 
 
+
+
+
+
+
+
+
+<h3><b><i>Deliverable 1: Playbook 1 -- Sprint Success</i></b></h3>
+<img src="https://github.com/user-attachments/assets/ff0f7c4f-54ea-405c-bb61-b64c0842f339">
+<h3><b><i>Deliverable 2: Playbook 2 -- Sprint Success</i></b></h3>
+
+<h3><b><i>Deliverable 3: Playbook 3 -- Sprint Success</i></b></h3>
+
+<table>
+<tr><th>Command</th><th>Image</th></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+</table>
 </body>
