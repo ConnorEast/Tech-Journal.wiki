@@ -26,13 +26,15 @@
 <p>The two scripts i originally planned on using planned on creating a local user and restricting said users logon_hours so that they could only access the Windows boxes on Monday/Tuesday between 9AM and 5PM. I changed this so that instead it would create a active directory user without authentication rights to the AD box "mgmt01-east"</p></div>
 <table>
 <tr><th>Command</th><th>Image</th></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td></td><td>
+<img src="https://github.com/user-attachments/assets/f885a1ce-c0ae-4ec0-b537-16bd7245f556">
+</td></tr>
 <tr><td></td><td>
 <img src="https://github.com/user-attachments/assets/4eb39e43-5de3-4e3e-a450-8be182a40bd1">
 </td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td></td><td>
+<img src="https://github.com/user-attachments/assets/55f3a8f9-f282-4593-8651-e0398a01c91c">
+</td></tr>
 <tr><td></td><td>
 <img src="https://github.com/user-attachments/assets/0e3e9f96-519f-4636-bf9e-8f243bc63de1">
 </td></tr>
