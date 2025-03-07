@@ -28,11 +28,16 @@
 <tr><th>Command</th><th>Image</th></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td></td><td>
+<img src="https://github.com/user-attachments/assets/4eb39e43-5de3-4e3e-a450-8be182a40bd1">
+</td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td>
 <img src="https://github.com/user-attachments/assets/0e3e9f96-519f-4636-bf9e-8f243bc63de1">
+</td></tr>
+<tr><td></td><td>
+<img src="https://github.com/user-attachments/assets/95d7f350-64ea-42c6-9b06-d5b83bbaa94c">
 </td></tr>
 </table>
 
@@ -47,6 +52,7 @@
 <h3><b><i>Deliverable 1: Playbook 1 -- Sprint Success</i></b></h3>
 <img src="https://github.com/user-attachments/assets/ff0f7c4f-54ea-405c-bb61-b64c0842f339">
 <h3><b><i>Deliverable 2: Playbook 2 -- Sprint Success</i></b></h3>
+<img src="https://github.com/user-attachments/assets/cb3dcfa1-4891-4bae-9dac-1ae0d18bde60">
 
 <h3><b><i>Deliverable 3: Playbook 3 -- Sprint Success</i></b></h3>
 
