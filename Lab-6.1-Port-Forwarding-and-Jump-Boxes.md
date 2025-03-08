@@ -55,7 +55,7 @@
 <h3>Deliverable 3:</h3>
 <img src="https://github.com/user-attachments/assets/cb0c22ce-96a0-4457-b39c-10426a0ec9ac">
 <br><hr>
-<h3>Firewalls and SSH</h3>
+<h3>SSH</h3>
 <table><tr><th>box</th><th>Command</th><th>Purpose / Image</th></tr>
 <tr><td>FW01 (CLI)</td><td>show firewall name LAN-to-DMZ</td><td>
 <img src="https://github.com/user-attachments/assets/69c50c30-6f89-4581-a44d-d3a4710ebee6">
@@ -98,8 +98,23 @@
 </td></tr>
 <tr><td>JUMP-east (CLI)</td><td> systemctl restart sshd</td><td></td></tr>
 </table>
-
-
+<h3>Firewall</h3>
+<table><tr><th>Box</th><th>Command</th><th>Purpose / Image</th></tr>
+<tr><td></td><td>set firewall name WAN-to-DMZ rule 20 action accept</td><td></td></tr>
+<tr><td></td><td>set firewall name WAN-to-DMZ rule 20 descriptiong ".ssh ability"</td><td></td></tr>
+<tr><td></td><td>set firewall name WAN-to-DMZ rule 20 destination address 172.16.50.4</td><td></td></tr>
+<tr><td></td><td>set firewall name WAN-to-DMZ rule 20 destination port 22</td><td></td></tr>
+<tr><td></td><td>set firewall name WAN-to-DMZ rule 20 protocol tcp</td><td></td></tr>
+<tr><td></td><td>set nat destination rule 20 description "ssh to jump"</td><td></td></tr>
+<tr><td></td><td>set nat destination rule 20 inbound-interface eth0</td><td></td></tr>
+<tr><td></td><td>set nat destination rule 20 destination port 22</td><td></td></tr>
+<tr><td></td><td>set nat destination rule 20 protocol tcp</td><td></td></tr>
+<tr><td></td><td>set nat destination rule 20 translation address 172.16.50.4</td><td></td></tr>
+<tr><td></td><td>set nat destination rule 20 protocol port 22</td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
 
 
 
