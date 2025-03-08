@@ -100,23 +100,38 @@
 </table>
 <h3>Firewall</h3>
 <table><tr><th>Box</th><th>Command</th><th>Purpose / Image</th></tr>
-<tr><td></td><td>set firewall name WAN-to-DMZ rule 20 action accept</td><td></td></tr>
-<tr><td></td><td>set firewall name WAN-to-DMZ rule 20 descriptiong ".ssh ability"</td><td></td></tr>
-<tr><td></td><td>set firewall name WAN-to-DMZ rule 20 destination address 172.16.50.4</td><td></td></tr>
-<tr><td></td><td>set firewall name WAN-to-DMZ rule 20 destination port 22</td><td></td></tr>
-<tr><td></td><td>set firewall name WAN-to-DMZ rule 20 protocol tcp</td><td></td></tr>
-<tr><td></td><td>set nat destination rule 20 description "ssh to jump"</td><td></td></tr>
-<tr><td></td><td>set nat destination rule 20 inbound-interface eth0</td><td></td></tr>
-<tr><td></td><td>set nat destination rule 20 destination port 22</td><td></td></tr>
-<tr><td></td><td>set nat destination rule 20 protocol tcp</td><td></td></tr>
-<tr><td></td><td>set nat destination rule 20 translation address 172.16.50.4</td><td></td></tr>
-<tr><td></td><td>set nat destination rule 20 protocol port 22</td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set firewall name WAN-to-DMZ rule 20 action accept</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set firewall name WAN-to-DMZ rule 20 descriptiong ".ssh ability"</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set firewall name WAN-to-DMZ rule 20 destination address 172.16.50.4</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set firewall name WAN-to-DMZ rule 20 destination port 22</td><td>
+<img src="https://github.com/user-attachments/assets/7d6b927d-3677-42a9-b4a0-b1d4973fe19d">
+</td></tr>
+<tr><td>FW01 (CLI)</td><td>set firewall name WAN-to-DMZ rule 20 protocol tcp</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set nat destination rule 20 description "ssh to jump"</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set nat destination rule 20 inbound-interface eth0</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set nat destination rule 20 destination port 22</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set nat destination rule 20 protocol tcp</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set nat destination rule 20 translation address 172.16.50.4</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set nat destination rule 20 protocol port 22</td><td></td></tr>
+<tr><td>RW01 (CLI)</td><td>ssh -i /home/champuser/.ssh/id_rsa connor.jump@10.0.17.132</td><td></td></tr>
 </table>
-
-
+<h3>Deliverable 4</h3>
+<img src="https://github.com/user-attachments/assets/571b22e4-343f-4458-a78d-4212d40ff631">
+<img src="https://github.com/user-attachments/assets/624d6301-719d-4f0b-8019-fbac33428daf">
+<hr><br>
+<h3>Priviledged User Creation</h3>
+<table><tr><th>Box</th><th>Command</th><th>Purpose / Image</th></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo useradd -m -d /home/connor -s /bin/bash connor</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo mkdir /home/connor/.ssh</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo touch /home/connor/.ssh/authorized_keys</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo chmod 700 /home/connor/.ssh</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo chmod 600 /home/connor/.ssh/authorized_keys</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo chorn -R connor:connor /home/connor/.ssh</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>echo "connor ALL=(ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/connor</td><td></td></tr>
+<tr><td>MGMT01</td><td></td><td></td></tr>
+<tr><td>MGMT01</td><td></td><td></td></tr>
+<tr><td>MGMT01</td><td></td><td></td></tr>
+</table>
 
 
 
