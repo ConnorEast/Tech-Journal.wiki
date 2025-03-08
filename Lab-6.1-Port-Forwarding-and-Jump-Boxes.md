@@ -54,9 +54,50 @@
 
 <h3>Deliverable 3:</h3>
 <img src="https://github.com/user-attachments/assets/cb0c22ce-96a0-4457-b39c-10426a0ec9ac">
-
-
-
+<br><hr>
+<h3>Firewalls and SSH</h3>
+<table><tr><th>box</th><th>Command</th><th>Purpose / Image</th></tr>
+<tr><td>FW01 (CLI)</td><td>show firewall name LAN-to-DMZ</td><td>
+<img src="https://github.com/user-attachments/assets/69c50c30-6f89-4581-a44d-d3a4710ebee6">
+</td></tr>
+<tr><td>FW01 (CLI)</td><td>show configuration commands | match service ssh</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>del service ssh listen-address 0.0.0.0</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set service ssh listen-address 172.16.150.2</td><td></td></tr>
+</table>
+<table><tr><th>Box</th><th>Command</th><th>Purpose / Image</th></tr>
+<tr><td>FW01 (CLI)</td><td>set firewall name DMZ-to-WAN rule 998 action accept</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>set firewall name DMZ-to-WAN rule 998 source address 172.16.50.3</td><td></td></tr>
+<tr><td>FW01 (CLI)</td><td>Commit Save</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>ssh champuser@10.0.17.32</td><td>
+<img src="https://github.com/user-attachments/assets/91cf4631-bb8d-4758-b9a5-f5ff5816cb15">
+</td></tr>
+<tr><td>RW01 (CLI)</td><td>ssh-keygen -t rsa -C "Sec350-Key"</td><td>
+<img src="https://github.com/user-attachments/assets/3e765a7a-ee85-48d2-83fc-1d5b9ff5c824">
+</td></tr>
+<tr><td>RW01 (CLI)</td><td>
+<ul>
+<li>cd /home/champuser/.ssh</li>
+<li>ls</li>
+</ul>
+</td><td>
+<img src="https://github.com/user-attachments/assets/1e4095e6-f90a-4ec8-b186-8d38425b5d68">
+</td></tr>
+<tr><td>JUMP-east (CLI)</td><td>scp champuser@10.0.17.32:/home/champuser/.ssh/id_rsa.pub /home</td><td>Downloads the public key from RW01 over to jump and saves it in "cd /home"</td></tr>
+<tr><td>FW01 (CLI)</td><td>disable firewall name DMZ-to-WAN rule 998</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo useradd -m -d /home/connor.jump -s /bin/bash connor.jump</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo mkdir /home/connor.jump/.ssh</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo cp /home/id_rsa.pub /home/connor.jump/.ssh/authorized_keys</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo chmod 700 /home/connor.jump/.ssh</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo chmod 600 /home/connor.jump/.ssh/authorized_keys</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>sudo chown -R connor.jump:connor.jump /home/connor.jump/.ssh</td><td></td></tr>
+<tr><td>JUMP-east (CLI)</td><td>
+<ul><li>vi /etc/ssh/sshd_config</li>
+<li>Located "Pubkey authentication and uncomment it"</li>
+</td><td>
+<img src="https://github.com/user-attachments/assets/75907b76-2e54-4a71-81b7-909ecbe4941a">
+</td></tr>
+<tr><td>JUMP-east (CLI)</td><td> systemctl restart sshd</td><td></td></tr>
+</table>
 
 
 
