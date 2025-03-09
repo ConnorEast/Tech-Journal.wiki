@@ -41,21 +41,7 @@
 <img src="https://github.com/user-attachments/assets/95d7f350-64ea-42c6-9b06-d5b83bbaa94c">
 </td></tr>
 </table>
-
-
-
-
-
-
-
-
-
-<h3><b><i>Deliverable 1: Playbook 1 -- Sprint Success</i></b></h3>
-<img src="https://github.com/user-attachments/assets/ff0f7c4f-54ea-405c-bb61-b64c0842f339">
-<h3><b><i>Deliverable 2: Playbook 2 -- Sprint Success</i></b></h3>
-<img src="https://github.com/user-attachments/assets/cb3dcfa1-4891-4bae-9dac-1ae0d18bde60">
-
-<h3><b><i>Deliverable 3: Playbook 3 -- Sprint Success</i></b></h3>
+<hr>
 
 <table>
 <tr><th>Command</th><th>Image</th></tr>
@@ -73,6 +59,83 @@
 </td></tr>
 <tr><td>
 <img src="https://github.com/user-attachments/assets/cbd50100-cc0e-4fae-94df-b29b6341b3bc">
+</td></tr>
+</table>
+<hr><br>
+<h3><b><i>Deliverable 1: Playbook 1 -- Sprint Success</i></b></h3>
+<img src="https://github.com/user-attachments/assets/ff0f7c4f-54ea-405c-bb61-b64c0842f339">
+<table>
+<tr><td>
+<p>- name: Disable SMBv1 & local admin on Windows Server</p>
+<p>  hosts: windowsAD</p>
+<p>  tasks:</p>
+<p>    - name: Disable Local Administrator account via GPO</p>
+<p>      win_user:</p>
+<p>        name: Administrator</p>
+<p>        account_disabled: yes</p>
+<p>    - name: Disable SMBv1 feature</p>
+<p>      win_feature:</p>
+<p>        name: FS-SMB1</p>
+<p>        state: absent</p>
+</td></tr>
+</table>
+<h3><b><i>Deliverable 2: Playbook 2 -- Sprint Success</i></b></h3>
+<img src="https://github.com/user-attachments/assets/cb3dcfa1-4891-4bae-9dac-1ae0d18bde60">
+<table>
+<tr><td>
+<p>- name: Create a New AD user account and restrict MGMT01-east access</p>
+<p>  hosts: windowsAD</p>
+<p>  vars_prompt:</p>
+<p>    - name: ad_user</p>
+<p>      prompt: "Please enter the name of the AD user you wish to create"</p>
+<p>      private: no</p>
+<p></p>
+<p>    - name: ad_pass</p>
+<p>      prompt: "Enter the password for your AD user account"</p>
+<p>      private: yes</p>
+<p></p>
+<p>  tasks:</p>
+<p>    - name: Creating Active Directory user</p>
+<p>      win_domain_user:</p>
+<p>        name: "{{ ad_user }}"</p>
+<p>        password: " {{ ad_pass }}"</p>
+<p>        state: present</p>
+<p>        update_password: on_create</p>
+<p>        path: "OU=testcorrect,DC=east,DC=local"</p>
+<p>        groups:</p>
+<p>          - "Domain Users"</p>
+<p></p>
+<p>    - name: Restrict logon on MGMT01-EAST deny logon local</p>
+<p>      win_group:</p>
+<p>        name: "Deny logon locally"</p>
+<p>        members: "{{ ad_user }}"</p>
+<p>        state: present</p>
+</td></tr>
+</table>
+<h3><b><i>Deliverable 3: Playbook 3 -- Sprint Success</i></b></h3>
+<table>
+<tr><td>
+<p>- name: Windows Auditing & Hardening</p>
+<p>  hosts: windows</p>
+<p>  tasks:</p>
+<p>    - name:  enablelogging</p>
+<p>      win_regedit:</p>
+<p>        path: HKLM:\Software\Policies\Microsoft\Windows\EventLog\Security</p>
+<p>        name: AuditLogonEvents</p>
+<p>        data: 1</p>
+<p>        type: dword</p>
+<p>    - name: Restrict Control panel access for standard users</p>
+<p>      win_regedit:</p>
+<p>        path: HKCU:\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer</p>
+<p>        name: NoControlPanel</p>
+<p>        data: 1</p>
+<p>        type: dword</p>
+<p>    - name: Prevent SAM anon enumerations</p>
+<p>      win_regedit:</p>
+<p>        path: HKLM:\System\CurrentControlSet\Control\Lsa</p>
+<p>        name: RestrictAnonymous</p>
+<p>        data: 1</p>
+<p>        type: dword</p>
 </td></tr>
 </table>
 </body>
