@@ -11,10 +11,10 @@
 <br>
 <p>The following boxes will be added to the network. Current IP space has not been specified. Check the IP space as assigned in the midterm itself.</p>
 <ul>
-<li>Traveler</li>
-<li>Edge01</li>
-<li>NGINX01</li>
-<li></li>
+<li><b><i>Traveler:</i></b> --> Windows 10 VM --> Default Gateway: 10.0.17.132</li>
+<li><b><i>Edge01:</i></b> --> Vyos Firewall --> 3 V-Network Adapters for DFGW</li>
+<li><b><i>NGINX01:</i></b> --> Ubuntu Linux VM --> </li>
+<li><b><i>DHCP01:</i></b> --> </li>
 </ul>
 
 
