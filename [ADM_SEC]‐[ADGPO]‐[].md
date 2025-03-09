@@ -62,8 +62,12 @@
 <tr><th>Command</th><th>Image</th></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td></td><td>
+<img src="https://github.com/user-attachments/assets/d78065ca-17e4-40ce-9f05-83059e689fbd">
+</td></tr>
+<tr><td></td><td>
+<img src="https://github.com/user-attachments/assets/2a09aa7e-5290-46b4-9c5e-df0e63d384df">
+</td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 </table>
