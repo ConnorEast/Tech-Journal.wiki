@@ -60,15 +60,20 @@
 
 <table>
 <tr><th>Command</th><th>Image</th></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
 <tr><td></td><td>
 <img src="https://github.com/user-attachments/assets/d78065ca-17e4-40ce-9f05-83059e689fbd">
 </td></tr>
 <tr><td></td><td>
 <img src="https://github.com/user-attachments/assets/2a09aa7e-5290-46b4-9c5e-df0e63d384df">
 </td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td></td><td>
+<img src="https://github.com/user-attachments/assets/6baeb81d-db0f-4e81-8e2e-52773f32c2d7">
+</td></tr>
+<tr><td></td><td>
+<img src="https://github.com/user-attachments/assets/c0c1d3b1-fd9f-4825-8888-fd94a1ba09d7">
+</td></tr>
+<tr><td></td><td>
+<img src="https://github.com/user-attachments/assets/cbd50100-cc0e-4fae-94df-b29b6341b3bc">
+</td></tr>
 </table>
 </body>
