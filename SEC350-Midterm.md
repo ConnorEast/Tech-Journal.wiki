@@ -50,11 +50,19 @@
 <tr><td>set nat source rule 10 outbound-interface eth0</td><td></td></tr>
 <tr><td>set nat source rule 10 source address 172.16.50.0/29</td><td></td></tr>
 <tr><td>set nat source rule 10 translation address masquerade</td><td></td></tr>
+<tr><td>set nat source rule 20 description 'NAT FROM DMZ to WAN'</td><td></td></tr>
+<tr><td>set nat source rule 20 outbound-interface eth0</td><td></td></tr>
+<tr><td>set nat source rule 20 source address 172.16.150.0/24</td><td></td></tr>
+<tr><td>set nat source rule 20 translation address masquerade</td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+
+<tr><td>set service dns forwarding allow-from 172.16.50.0/29
+<tr><td>set service dns forwarding allow-from 172.16.150.0/24
+<tr><td>set service dns forwarding listen-address '172.16.50.2'
+<tr><td>set service dns forwarding listen-address '172.16.150.3'
+<tr><td>set service dns forwarding listen-address '172.16.150.2'
+<tr><td>set service dns forwarding system
 </table>
 
 
