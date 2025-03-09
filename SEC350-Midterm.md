@@ -40,12 +40,14 @@
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
 <tr><td>configure</td><td></td></tr>
 <tr><td>set system host-name traveler-east</td><td></td></tr>
+<tr><td><b>Ethernet Setup</b></td><td></td></tr>
 <tr><td>set interfaces ethernet eth0 description Sec350-WAN</td><td></td></tr>
 <tr><td>set interfaces ethernet eth1 description Sec350-DMZ</td><td></td></tr>
 <tr><td>set interfaces ethernet eth2 description Sec350-LAN</td><td></td></tr>
 <tr><td>set interfaces ethernet eth0 address <b>10.0.17.132/24</b></td><td></td></tr>
 <tr><td>set interfaces ethernet eth1 address <b>172.16.50.2/29</b></td><td></td></tr>
 <tr><td>set interfaces ethernet eth1 address 172.16.150.2/24</td><td></td></tr>
+<tr><td><b>Setting up Nat Rules</b></td><td></td></tr>
 <tr><td>set nat source rule 10 description "Nat DMZ to WAN"</td><td></td></tr>
 <tr><td>set nat source rule 10 outbound-interface eth0</td><td></td></tr>
 <tr><td>set nat source rule 10 source address 172.16.50.0/29</td><td></td></tr>
@@ -55,8 +57,8 @@
 <tr><td>set nat source rule 20 source address 172.16.150.0/24</td><td></td></tr>
 <tr><td>set nat source rule 20 translation address masquerade</td><td></td></tr>
 <tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
 
+<tr><td><b>DNS forwarding setup</b></td><td></td></tr>
 <tr><td>set service dns forwarding allow-from 172.16.50.0/29
 <tr><td>set service dns forwarding allow-from 172.16.150.0/24
 <tr><td>set service dns forwarding listen-address '172.16.50.2'
