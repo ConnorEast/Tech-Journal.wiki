@@ -39,6 +39,7 @@
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
 <tr><td>configure</td><td></td></tr>
+<tr><td>set system name-server 10.0.17.2</td><td></td></tr>
 <tr><td><b><-- Host Name Setup --></b></td><td></td></tr>
 <tr><td>set system host-name traveler-east</td><td></td></tr>
 <tr><td><b><-- Ethernet Setup --></b></td><td></td></tr>
@@ -58,14 +59,13 @@
 <tr><td>set nat source rule 20 source address 172.16.150.0/24</td><td></td></tr>
 <tr><td>set nat source rule 20 translation address masquerade</td><td></td></tr>
 <tr><td></td><td></td></tr>
-
 <tr><td><b><-- DNS forwarding setup --></b></td><td></td></tr>
 <tr><td>set service dns forwarding allow-from 172.16.50.0/29
 <tr><td>set service dns forwarding allow-from 172.16.150.0/24
 <tr><td>set service dns forwarding listen-address '172.16.50.2'
 <tr><td>set service dns forwarding listen-address '172.16.150.3'
 <tr><td>set service dns forwarding listen-address '172.16.150.2'
-<tr><td>set service dns forwarding system
+<tr><td>set service dns forwarding system</td></tr>
 </table>
 
 
