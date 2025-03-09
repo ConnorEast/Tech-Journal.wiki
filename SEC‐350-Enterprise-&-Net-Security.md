@@ -21,7 +21,7 @@ Week 6:
 > [Project 1 OS Query](https://github.com/ConnorEast/Tech-Journal/wiki/SEC%E2%80%90350-Project-1-OSQuery)  
   
 Week 7:  
-> [NA]()  
+> [Port Forwarding Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Lab-6.1-Port-Forwarding-and-Jump-Boxes)  
 > [NA]()  
 > [NA]()  
   
