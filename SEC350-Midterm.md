@@ -17,6 +17,8 @@
 <li><b><i>DHCP01:</i></b> --> Ubuntu Linux VM --> Default Gateway: 172.16.150.2 [LAN]</li>
 </ul>
 <hr><br>
+<h3><b><i>Edge 01</i></b></h3>
+<p>Default Logon <--> User:vy0s ; Password:Ch@mpl@1n!22 ;</p>
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
 <tr><td></td><td></td></tr>
@@ -30,19 +32,30 @@
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
-
-
-
-
-
-
-
-
-
-
-
 </table>
-
+<hr>
+<h3><b><i>Traveler</i></b></h3>
+<p>Default Logon <--> User:vy0s ; Password:Ch@mpl@1n!22 ;</p>
+<table>
+<tr><th>Command:</th><th>Image / Appended Content</th></tr>
+<tr><td>configure</td><td></td></tr>
+<tr><td>set system host-name traveler-east</td><td></td></tr>
+<tr><td>set interfaces ethernet eth0 description Sec350-WAN</td><td></td></tr>
+<tr><td>set interfaces ethernet eth1 description Sec350-DMZ</td><td></td></tr>
+<tr><td>set interfaces ethernet eth2 description Sec350-LAN</td><td></td></tr>
+<tr><td>set interfaces ethernet eth0 address <b>10.0.17.132/24</b></td><td></td></tr>
+<tr><td>set interfaces ethernet eth1 address <b>172.16.50.2/29</b></td><td></td></tr>
+<tr><td>set interfaces ethernet eth1 address 172.16.150.2/24</td><td></td></tr>
+<tr><td>set nat source rule 10 description "Nat DMZ to WAN"</td><td></td></tr>
+<tr><td>set nat source rule 10 outbound-interface eth0</td><td></td></tr>
+<tr><td>set nat source rule 10 source address 172.16.50.0/29</td><td></td></tr>
+<tr><td>set nat source rule 10 translation address masquerade</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+</table>
 
 
 
