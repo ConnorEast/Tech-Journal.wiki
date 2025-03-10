@@ -78,14 +78,16 @@
 </td></tr>
 <tr><td>sudo netplan apply</td><td></td></tr>
 <tr><td>sudo hostnamectl set-hostname NGINX01-east</td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>sudo add user connor </td><td></td></tr>
+<tr><td>sudo usermod -aG sudo connor </td><td></td></tr>
+<tr><td>passwd connor</td><td></td></tr>
+<tr><td>sudo add user connor-jump</td><td></td></tr>
+<tr><td>sudo mkdir /home/connor-jump/.ssh</td><td></td></tr>
+<tr><td>sudo touch /home/connor-jump/.ssh/authorized_keys</td><td></td></tr>
+<tr><td>sudo chmod 700 /home/connor/.ssh</td><td></td></tr>
+<tr><td>sudo chmod 600 /home/connor/.ssh/authorized_keys</td><td></td></tr>
+<tr><td>sudo chown -R connor-jump:connor-jump /home/connor-jump/.ssh</td><td></td></tr>
+<tr><td>echo "connor-jump ALL=(ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/connor-jump</td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
@@ -116,7 +118,16 @@
 <tr><td>sudo hostnamectl set-hostname</td><td></td></tr>
 <tr><td>sudo netplan apply</td><td></td></tr>
 <tr><td>sudo hostnamectl set-hostname DHCP01-east</td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>sudo add user connor </td><td></td></tr>
+<tr><td>sudo usermod -aG sudo connor </td><td></td></tr>
+<tr><td>passwd connor</td><td></td></tr>
+<tr><td>sudo add user connor-jump</td><td></td></tr>
+<tr><td>sudo mkdir /home/connor-jump/.ssh</td><td></td></tr>
+<tr><td>sudo touch /home/connor-jump/.ssh/authorized_keys</td><td></td></tr>
+<tr><td>sudo chmod 700 /home/connor/.ssh</td><td></td></tr>
+<tr><td>sudo chmod 600 /home/connor/.ssh/authorized_keys</td><td></td></tr>
+<tr><td>sudo chown -R connor-jump:connor-jump /home/connor-jump/.ssh</td><td></td></tr>
+<tr><td>echo "connor-jump ALL=(ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/connor-jump</td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
