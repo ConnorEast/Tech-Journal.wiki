@@ -9,7 +9,7 @@
 <li><b><i>WEB01:</i></b> -- IP:172.16.50.3 -- Default: 172.16.50.3</li>
 </ul>
 <br>
-<p>The following boxes will be added to the network. Current IP space has not been specified. Check the IP space as assigned in the midterm itself.</p>
+<p>The following boxes will be added to the network. Current IP space has not been specified. Check the IP space as assigned in the midterm itself. In each of the boxes respective sections implement the appropriate IP.</p>
 <ul>
 <li><b><i>Traveler:</i></b> --> Windows 10 VM --> Default Gateway: 10.0.17.132 [WAN]</li>
 <li><b><i>Edge01:</i></b> --> Vyos Firewall --> 3 V-Network Adapters for DFGW</li>
