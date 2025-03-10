@@ -51,6 +51,8 @@
 <tr><td>set service dns forwarding listen-address '172.16.150.3'
 <tr><td>set service dns forwarding listen-address '172.16.150.2'
 <tr><td>set service dns forwarding system</td></tr>
+<tr><td>Commit</td><td></td></tr>
+<tr><td>Save</td><td></td></tr>
 </table>
 <hr>
 <br>
