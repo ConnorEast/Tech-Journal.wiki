@@ -59,6 +59,7 @@
 <h3><b><i>NGINX01</i></b></h3>
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
+<tr><td><b><-- Networking configuration --></b></td><td></td></tr>
 <tr><td>cd /etc/netplan</td><td></td></tr>
 <tr><td>vi 00-installer-config.yaml</td><td>
 <p>Insert the following:</p>
@@ -78,9 +79,11 @@
 </td></tr>
 <tr><td>sudo netplan apply</td><td></td></tr>
 <tr><td>sudo hostnamectl set-hostname NGINX01-east</td><td></td></tr>
+<tr><td><b><-- User Creation --></b></td><td></td></tr>
 <tr><td>sudo add user connor </td><td></td></tr>
 <tr><td>sudo usermod -aG sudo connor </td><td></td></tr>
 <tr><td>passwd connor</td><td></td></tr>
+<tr><td><b><-- ssh key user config --></b></td><td></td></tr>
 <tr><td>sudo add user connor-jump</td><td></td></tr>
 <tr><td>sudo mkdir /home/connor-jump/.ssh</td><td></td></tr>
 <tr><td>sudo touch /home/connor-jump/.ssh/authorized_keys</td><td></td></tr>
