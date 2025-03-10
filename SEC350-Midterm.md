@@ -55,6 +55,31 @@
 <h3><b><i>NGINX01</i></b></h3>
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
+<tr><td>cd /etc/netplan</td><td></td></tr>
+<tr><td>vi 00-installer-config.yaml</td><td>
+<p>Insert the following:</p>
+<ul><li>network:</li>
+<li>ethernets:</li>
+<li>ens160: <i>[Or applicable ethernet]</i></li>
+<li>dhcp4: false</li>
+<li>addresses:</li>
+<li>- [Insert IP address]</li>
+<li>nameservers:</li>
+<li>addresses: [insert default gateway in brackets]</li>
+<li>routes:</li>
+<li>- to: default</li>
+<li>- via: [Default gateway IP]</li>
+<li>version: 2</li>
+</ul>
+</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
@@ -66,13 +91,55 @@
 <h3><b><i>DHCP01</i></b></h3>
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
+<tr><td>cd /etc/netplan</td><td></td></tr>
+<tr><td>vi 00-installer-config.yaml</td><td>
+<p>Insert the following:</p>
+<ul><li>network:</li>
+<li>ethernets:</li>
+<li>ens160: <i>[Or applicable ethernet]</i></li>
+<li>dhcp4: false</li>
+<li>addresses:</li>
+<li>- [Insert IP address]</li>
+<li>nameservers:</li>
+<li>addresses: [insert default gateway in brackets]</li>
+<li>routes:</li>
+<li>- to: default</li>
+<li>- via: [Default gateway IP]</li>
+<li>version: 2</li>
+</ul>
+</td></tr>
 <tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+
 </table>
 
 <hr><br>
 <h3><b><i>Traveler</i></b></h3>
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 </table>
 
