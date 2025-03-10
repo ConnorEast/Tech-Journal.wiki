@@ -16,25 +16,8 @@
 <li><b><i>NGINX01:</i></b> --> Ubuntu Linux VM --> Default Gateway: 172.16.50.2 [DMZ]</li>
 <li><b><i>DHCP01:</i></b> --> Ubuntu Linux VM --> Default Gateway: 172.16.150.2 [LAN]</li>
 </ul>
-<hr><br>
+<hr><br><br>
 <h3><b><i>Edge 01</i></b></h3>
-<p>Default Logon <--> User:vy0s ; Password:Ch@mpl@1n!22 ;</p>
-<table>
-<tr><th>Command:</th><th>Image / Appended Content</th></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-</table>
-<hr>
-<h3><b><i>Edge</i></b></h3>
 <p>Default Logon <--> User:vy0s ; Password:Ch@mpl@1n!22 ;</p>
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
@@ -72,6 +55,10 @@
 <h3><b><i>NGINX01</i></b></h3>
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 </table>
 
