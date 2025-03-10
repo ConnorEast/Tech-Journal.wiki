@@ -74,8 +74,8 @@
 <li>version: 2</li>
 </ul>
 </td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>sudo netplan apply</td><td></td></tr>
+<tr><td>sudo hostnamectl set-hostname NGINX01-east</td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
@@ -110,10 +110,10 @@
 <li>version: 2</li>
 </ul>
 </td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>sudo netplan apply</td><td></td></tr>
+<tr><td>sudo hostnamectl set-hostname</td><td></td></tr>
+<tr><td>sudo netplan apply</td><td></td></tr>
+<tr><td>sudo hostnamectl set-hostname DHCP01-east</td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
