@@ -25,6 +25,7 @@
 <tr><td>configure</td><td></td></tr>
 <tr><td>set system name-server 10.0.17.2</td><td></td></tr>
 <tr><td>set system host-name edge-east</td><td></td></tr>
+<tr><td>set protocol static route 0.0.0.0/0 next-hop 10.0.17.2</td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td><b><-- Ethernet Setup --></b></td><td></td></tr>
 <tr><td>set interfaces ethernet eth0 description Sec350-WAN</td><td></td></tr>
