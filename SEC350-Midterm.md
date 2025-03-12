@@ -95,11 +95,12 @@
 <tr><td><b><-- NGINX Installation --></b></td><td></td></tr>
 <tr><td>sudo yum update</td><td></td></tr>
 <tr><td>sudo yum upgrade</td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>sudo yum install nginx php</td><td></td></tr>
+<tr><td>sudo systemctl status nginx</td><td></td></tr>
+<tr><td><b><-- Web Page Creation --></b></td><td></td></tr>
+<tr><td>rm /var/www/html/*</td><td></td></tr>
+<tr><td>vi /var/www/html/index.html</td><td>Make A special HTML page.</td></tr>
+<tr><td>systemctl restart nginx</td><td></td></tr>
 <tr><td></td><td></td></tr>
 </table>
 
@@ -138,7 +139,31 @@
 <tr><td>sudo chmod 600 /home/connor/.ssh/authorized_keys</td><td></td></tr>
 <tr><td>sudo chown -R connor-jump:connor-jump /home/connor-jump/.ssh</td><td></td></tr>
 <tr><td>echo "connor-jump ALL=(ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/connor-jump</td><td></td></tr>
-
+<tr><td><b><-- DHCP Installation & Setup --></b></td><td></td></tr>
+<tr><td>sudo apt update</td><td></td></tr>
+<tr><td>sudo apt upgrade</td><td></td></tr>
+<tr><td>sudo apt install isc-dhcp-server</td><td></td></tr>
+<tr><td>sudo systemctl status isc-dhcp-server</td><td></td></tr>
+<tr><td>sudo vi /etc/dhcp/dhcpd.conf</td><td>
+<ul>
+<li>subnet 172.16.150.0 netmask 255.255.255.0 {</li>
+<li>range 172.16.150.100 172.16.150.150;</li>
+<li>option routers 172.16.150.2;</li>
+<li>option subnet-mask 255.255.255.0;</li>
+<li>option domain-name-servers 172.16.150.2;</li>
+</ul>
+</td></tr>
+<tr><td>ip a</td><td>locate ethernet header [ens18 or other] and note it down</td></tr>
+<tr><td>sudo vi /etc/default/isc-dhcp-server</td><td>
+<ul>
+<li>INTERFACESv4="[Insert ENS instance as noted in previous sect.]"</li>
+</ul>
+</td></tr>
+<tr><td>systemctl restart isc-dhcp-server</td><td></td></tr>
+<tr><td>systemctl status isc-dhcp-server</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
 </table>
 
 <hr><br>
