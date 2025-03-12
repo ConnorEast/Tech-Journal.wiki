@@ -192,6 +192,9 @@
 <p>Command used: 'show configuration commands | grep -v "syslogglobal"\|:ntp\|:login\|:console\|:config\|:hw-id\|:loopback\|:contrack'</p>
 </body>
 </html>
+
+***
+
 > set firewall name DMZ-to-LAN default-action 'drop'  
 > set firewall name DMZ-to-LAN enable-default-log
 > set firewall name DMZ-to-LAN rule 1 action 'accept'
