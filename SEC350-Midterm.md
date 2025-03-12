@@ -92,6 +92,12 @@
 <tr><td>sudo chmod 600 /home/connor/.ssh/authorized_keys</td><td></td></tr>
 <tr><td>sudo chown -R connor-jump:connor-jump /home/connor-jump/.ssh</td><td></td></tr>
 <tr><td>echo "connor-jump ALL=(ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/connor-jump</td><td></td></tr>
+<tr><td><b><-- NGINX Installation --></b></td><td></td></tr>
+<tr><td>sudo yum update</td><td></td></tr>
+<tr><td>sudo yum upgrade</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
@@ -132,11 +138,6 @@
 <tr><td>sudo chmod 600 /home/connor/.ssh/authorized_keys</td><td></td></tr>
 <tr><td>sudo chown -R connor-jump:connor-jump /home/connor-jump/.ssh</td><td></td></tr>
 <tr><td>echo "connor-jump ALL=(ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/connor-jump</td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
 
 </table>
 
