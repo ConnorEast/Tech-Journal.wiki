@@ -217,20 +217,23 @@
 <tr><td>configure</td><td></td></tr>
 <tr><td>set firewall name WAN-to-DMZ default-action drop</td><td></td></tr>
 <tr><td>set firewall name WAN-to-DMZ enable-default-log</td><td></td></tr>
-<tr><td>set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ</td><td></td></tr>
 <tr><td>set firewall name WAN-to-DMZ rule 10 action 'accept'</td><td></td></tr>
 <tr><td>set firewall name WAN-to-DMZ rule 10 destination address '<b>[INSERT NGNX SERVER IP]</b>'</td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>set firewall name WAN-to-DMZ rule 10 destination port 80,443</td><td></td></tr>
+<tr><td>set firewall name WAN-to-DMZ rule 10 protocol tcp</td><td></td></tr>
+<tr><td>set firewall name WAN-to-DMZ rule 10 description "access to web"</td><td></td></tr>
+<tr><td>set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ</td><td></td></tr>
+<tr><td>commit</td><td></td></tr>
+<tr><td>save</td><td></td></tr>
 <tr><td><b><-- Firewall DMZ-to-WAN Setup --></b></td><td></td></tr>
 <tr><td>configure</td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>set firewall name DMZ-to-WAN default-action drop</td><td></td></tr>
+<tr><td>set firewall name DMZ-to-WAN enable-default-log</td><td></td></tr>
+<tr><td>set firewall name DMZ-to-WAN rule 1 action accept</td><td></td></tr>
+<tr><td>set firewall name DMZ-to-WAN rule 1 state establish 'enable'</td><td></td></tr>
+<tr><td>set zone-policy zone WAN from DMZ firewall name DMZ-to-WAN</td><td></td></tr>
+<tr><td>commit</td><td></td></tr>
+<tr><td>save</td><td></td></tr>
 <tr><td><b><-- Firewall LAN-to-WAN Setup --></b></td><td></td></tr>
 <tr><td>configure</td><td></td></tr>
 <tr><td></td><td></td></tr>
@@ -249,8 +252,8 @@
 <tr><td></td><td></td></tr>
 <tr><td><b><-- Firewall LAN-to-DMZ Setup --></b></td><td></td></tr>
 <tr><td>configure</td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>set firewall name LAN-to-DMZ default-action drop</td><td></td></tr>
+<tr><td>set firewall name LAN-to-DMZ enable-default-log</td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
@@ -259,8 +262,8 @@
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td><b><-- Firewall DMZ-to-LAN Setup --></b></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>set firewall name DMZ-to-LAN default-action drop</td><td></td></tr>
+<tr><td>set firewall name DMZ-to-LAN enable-default-log</td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 </table>
