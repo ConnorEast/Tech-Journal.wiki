@@ -79,7 +79,7 @@
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
 <tr><td><b><-- Networking configuration --></b></td><td></td></tr>
 <tr><td>cd /etc/netplan</td><td></td></tr>
-<tr><td>vi 00-installer-config.yaml</td><td>
+<tr><td><a href ="https://github.com/ConnorEast/Tech-Journal/wiki/Lab-6.1-Port-Forwarding-and-Jump-Boxes">vi 00-installer-config.yaml</a></td><td>
 <p>Insert the following:</p>
 <ul><li>network:</li>
 <li>ethernets:</li>
