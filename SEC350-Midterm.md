@@ -36,6 +36,8 @@
 <tr><td>set interfaces ethernet eth1 address 172.16.150.2/24</td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td><b><-- Setting up Nat Rules --></b></td><td></td></tr>
+<tr><td>set protocols rip interface eth2</td><td></td></tr>
+<tr><td>set protocols rip network 172.16.50.0/29</td><td></td></tr>
 <tr><td>set nat source rule 10 description "Nat DMZ to WAN"</td><td></td></tr>
 <tr><td>set nat source rule 10 outbound-interface eth0</td><td></td></tr>
 <tr><td>set nat source rule 10 source address 172.16.50.0/29</td><td></td></tr>
@@ -54,6 +56,17 @@
 <tr><td>set service dns forwarding system</td></tr>
 <tr><td>Commit</td><td></td></tr>
 <tr><td>Save</td><td></td></tr>
+<tr><td><b><-- MGMT network Forwarding NAT --></b></td><td></td></tr>
+<tr><td>configure</td><td></td></tr>
+<tr><td>set nat source rule 30 description "MGMT TO WAN"</td><td></td></tr>
+<tr><td>set nat source rule 30 outbound-interface eth0</td><td></td></tr>
+<tr><td>set nat source rule 30 source address 172.16.200.0/28</td><td></td></tr>
+<tr><td>set nat source rule 30 translation address masquerade</td><td></td></tr>
+<tr><td>set service dns forwarding listen-address 172.16.200.2</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
 </table>
 <hr>
 <br>
