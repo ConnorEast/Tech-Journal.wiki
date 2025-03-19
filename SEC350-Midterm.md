@@ -206,6 +206,31 @@
 <p>Default Logon <--> User:vy0s ; Password:Ch@mpl@1n!22 ;</p>
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
+<tr><td><b><-- Zone Interfaces --></b></td><td></td></tr>
+<tr><td>configure</td><td></td></tr>
+<tr><td>set zone-policy zone WAN interface eth0</td><td></td></tr>
+<tr><td>set zone-policy zone DMZ interface eth1</td><td></td></tr>
+<tr><td>set zone-policy zone LAN interface eth2</td><td></td></tr>
+<tr><td>commit</td><td></td></tr>
+<tr><td>save</td><td></td></tr>
+<tr><td><b><-- Firewall WAN-to-DMZ Setup --></b></td><td></td></tr>
+<tr><td>configure</td><td></td></tr>
+<tr><td>set firewall name WAN-to-DMZ default-action drop</td><td></td></tr>
+<tr><td>set firewall name WAN-to-DMZ enable-default-log</td><td></td></tr>
+<tr><td>set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ</td><td></td></tr>
+<tr><td>set firewall name WAN-to-DMZ rule 10 action 'accept'</td><td></td></tr>
+<tr><td>set firewall name WAN-to-DMZ rule 10 destination address '<b>[INSERT NGNX SERVER IP]</b>'</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td><b><-- Firewall DMZ-to-WAN Setup --></b></td><td></td></tr>
+<tr><td>configure</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
 <tr><td><b><-- Firewall LAN-to-WAN Setup --></b></td><td></td></tr>
 <tr><td>configure</td><td></td></tr>
 <tr><td></td><td></td></tr>
@@ -238,7 +263,7 @@
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
-
+</table>
 
 
 
