@@ -264,18 +264,23 @@
 <tr><td>set firewall name LAN-to-DMZ rule 20 destination address 172.16.50.0/29</td><td></td></tr>
 <tr><td>set firewall name LAN-to-DMZ rule 20 destination port 22</td><td></td></tr>
 <tr><td>set firewall name LAN-to-DMZ rule 20 protocol tcp</td><td></td></tr>
+<tr><td>set firewall name LAN-to-DMZ rule 30 action accept</td><td></td></tr>
+<tr><td>set firewall name LAN-to-DMZ rule 30 destination address 172.16.50.4</td><td></td></tr>
+<tr><td>set firewall name LAN-to-DMZ rule 30 destination port 1514, 1515</td><td></td></tr>
+<tr><td>set firewall name LAN-to-DMZ rule 30 protocol tcp</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
 <tr><td>set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ</td><td></td></tr>
 <tr><td>commit</td><td></td></tr>
 <tr><td>save</td><td></td></tr>
 <tr><td><b><-- Firewall DMZ-to-LAN Setup --></b></td><td></td></tr>
 <tr><td>set firewall name DMZ-to-LAN default-action drop</td><td></td></tr>
 <tr><td>set firewall name DMZ-to-LAN enable-default-log</td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>set firewall name DMZ-to-LAN rule 1 action accept</td><td></td></tr>
+<tr><td>set firewall name DMZ-to-LAN rule 1 state establish enable</td><td></td></tr>
+<tr><td>set firewall name DMZ-to-LAN rule 1 state related enable</td><td></td></tr>
 <tr><td>set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN</td><td></td></tr>
 <tr><td>commit</td><td></td></tr>
 <tr><td>save</td><td></td></tr>
