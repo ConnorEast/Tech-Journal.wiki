@@ -17,7 +17,7 @@
 <li><b><i>DHCP01:</i></b> --> Ubuntu Linux VM --> Default Gateway: 172.16.150.2 [LAN]</li>
 </ul>
 <hr><br>
-<img src="https://github.com/user-attachments/assets/67f7086e-cf29-44c7-aa52-aa86c13f0a63">
+<img src="https://github.com/user-attachments/assets/67f7086e-cf29-44c7-aa52-aa86c13f0a63"><br>
 <span>Created By Ina</span>
 <br>
 <hr>
