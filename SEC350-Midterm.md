@@ -16,7 +16,11 @@
 <li><b><i>NGINX01:</i></b> --> Ubuntu Linux VM --> Default Gateway: 172.16.50.2 [DMZ]</li>
 <li><b><i>DHCP01:</i></b> --> Ubuntu Linux VM --> Default Gateway: 172.16.150.2 [LAN]</li>
 </ul>
-<hr><br><br>
+<hr><br>
+<img src="https://github.com/user-attachments/assets/67f7086e-cf29-44c7-aa52-aa86c13f0a63">
+<span>Created By Ina</span>
+<br>
+<hr>
 <h3><b><i>Edge 01</i></b></h3>
 <p>Default Logon <--> User:vy0s ; Password:Ch@mpl@1n!22 ;</p>
 <table>
