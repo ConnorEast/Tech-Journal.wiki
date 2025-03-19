@@ -206,6 +206,16 @@
 <p>Default Logon <--> User:vy0s ; Password:Ch@mpl@1n!22 ;</p>
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
+<tr><td><b><-- Port Forwarding NGINX--></b></td><td></td></tr>
+<tr><td>configure</td><td></td></tr>
+<tr><td>set nat destination rule 10 inbound-interface eth0</td><td></td></tr>
+<tr><td>set nat destination rule 10 translation address <b>[INSERT NGNIX SERVER IP]<b></td><td></td></tr>
+<tr><td>set nat destination rule 10 translation port 80</td><td></td></tr>
+<tr><td>set nat destination rule 10 protocol tcp</td><td></td></tr>
+<tr><td>set nat destination rule 10 description "HTTP>NGINX"</td><td></td></tr>
+<tr><td>set nat destination rule 10 source port 80</td><td></td></tr>
+<tr><td>commit</td><td></td></tr>
+<tr><td>save</td><td></td></tr>
 <tr><td><b><-- Zone Interfaces --></b></td><td></td></tr>
 <tr><td>configure</td><td></td></tr>
 <tr><td>set zone-policy zone WAN interface eth0</td><td></td></tr>
