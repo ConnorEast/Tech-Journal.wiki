@@ -188,6 +188,91 @@
 <tr><td></td><td></td></tr>
 </table>
 <hr><br>
+
+<h3><b><i>Edge 01 Part 2</i></b></h3>
+<p>Default Logon <--> User:vy0s ; Password:Ch@mpl@1n!22 ;</p>
+<table>
+<tr><th>Command:</th><th>Image / Appended Content</th></tr>
+<tr><td><b><-- Firewall LAN-to-WAN Setup --></b></td><td></td></tr>
+<tr><td>configure</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td><b><-- Firewall WAN-to-LAN Setup --></b></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td><b><-- Firewall LAN-to-DMZ Setup --></b></td><td></td></tr>
+<tr><td>configure</td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td><b><-- Firewall DMZ-to-LAN Setup --></b></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 </body>
 </html>
 
