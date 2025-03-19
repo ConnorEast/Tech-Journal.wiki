@@ -268,10 +268,10 @@
 <tr><td>set firewall name LAN-to-DMZ rule 30 destination address 172.16.50.4</td><td></td></tr>
 <tr><td>set firewall name LAN-to-DMZ rule 30 destination port 1514, 1515</td><td></td></tr>
 <tr><td>set firewall name LAN-to-DMZ rule 30 protocol tcp</td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>set firewall name LAN-to-DMZ rule 40 action accept</td><td></td></tr>
+<tr><td>set firewall name LAN-to-DMZ rule 40 destination address 172.16.50.4</td><td></td></tr>
+<tr><td>set firewall name LAN-to-DMZ rule 40 destination port 443</td><td></td></tr>
+<tr><td>set firewall name LAN-to-DMZ rule 40 protocol tcp</td><td></td></tr>
 <tr><td>set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ</td><td></td></tr>
 <tr><td>commit</td><td></td></tr>
 <tr><td>save</td><td></td></tr>
