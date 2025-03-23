@@ -74,7 +74,9 @@
 </table>
 <hr>
 <br>
+
 <h3><b><i>NGINX01</i></b></h3>
+<p>Default Logon <--> User:champuser ; Password:Ch@mpl@1n!22 ;</p>
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
 <tr><td><b><-- Networking configuration --></b></td><td></td></tr>
@@ -123,6 +125,7 @@
 
 <hr><br>
 <h3><b><i>DHCP01</i></b></h3>
+<p>Default Logon <--> User:champuser ; Password:Ch@mpl@1n!22 ;</p>
 <table>
 <tr><th>Command:</th><th>Image / Appended Content</th></tr>
 <tr><td>cd /etc/netplan</td><td></td></tr>
