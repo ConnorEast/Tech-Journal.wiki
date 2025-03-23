@@ -180,10 +180,8 @@
 </ul>
 </td></tr>
 <tr><td>systemctl restart isc-dhcp-server</td><td></td></tr>
-<tr><td>systemctl status isc-dhcp-server</td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>systemctl status isc-dhcp-server</td><td>If this works go to the WKS01 device and change it to DHCP then use -ipconfig /release; -ipconfig /renew;</td></tr>
+<tr><td>sudo dhcpd -t -cf /etc/dhcp/dhcpd.conf</td><td>Use this command for troubleshooting syntax</td></tr>
 </table>
 
 <hr><br>
