@@ -300,7 +300,7 @@
 <tr><td>commit</td><td></td></tr>
 <tr><td>save</td><td></td></tr>
 </table>
-
+<h4><a href="https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Midterm-Config"> Config File </a></h4>
 
 
 
