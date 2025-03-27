@@ -21,6 +21,21 @@ set firewall name DMZ-to-WAN rule 10 destination port '22'
 set firewall name DMZ-to-WAN rule 10 protocol 'tcp'
 set firewall name DMZ-to-WAN rule 10 state related 'enable'
 ```
+### WAN-to-DMZ
+```bash
+set firewall name WAN-to-DMZ default-action 'drop'
+set firewall name WAN-to-DMZ enable-default-log
+set firewall name WAN-to-DMZ rule 10 action 'accept'
+set firewall name WAN-to-DMZ rule 10 description 'access to web'
+set firewall name WAN-to-DMZ rule 10 destination address '172.16.50.3'
+set firewall name WAN-to-DMZ rule 10 destination port '80,443'
+set firewall name WAN-to-DMZ rule 10 protocol 'tcp'
+set firewall name WAN-to-DMZ rule 20 action 'accept'
+set firewall name WAN-to-DMZ rule 20 description 'SSH to jump'
+set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'
+set firewall name WAN-to-DMZ rule 20 destination port '22'
+set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
+```
 ### LAN-to-DMZ
 ```bash
 set firewall name LAN-to-DMZ default-action 'drop'
@@ -29,9 +44,9 @@ set firewall name LAN-to-DMZ rule 10 action 'accept'
 set firewall name LAN-to-DMZ rule 10 destination address '172.16.50.3'
 set firewall name LAN-to-DMZ rule 10 destination port '80,443'
 set firewall name LAN-to-DMZ rule 10 protocol 'tcp'
-set firewall name LAN-to-DMZ rule 10 source address '172.16.150.0/24'
+set firewall name LAN-to-DMZ rule 10 source address '[172.16.150.0/24](http://172.16.150.0/24)'
 set firewall name LAN-to-DMZ rule 20 action 'accept'
-set firewall name LAN-to-DMZ rule 20 destination address '172.16.50.0/29'
+set firewall name LAN-to-DMZ rule 20 destination address '[172.16.50.0/29](http://172.16.50.0/29)'
 set firewall name LAN-to-DMZ rule 20 destination port '22'
 set firewall name LAN-to-DMZ rule 20 protocol 'tcp'
 set firewall name LAN-to-DMZ rule 20 source address '172.16.150.10'
@@ -46,18 +61,8 @@ set firewall name LAN-to-DMZ rule 40 protocol 'tcp'
 ```
 ### LAN-to-WAN
 ```bash
-set firewall name WAN-to-DMZ default-action 'drop'
-set firewall name WAN-to-DMZ enable-default-log
-set firewall name WAN-to-DMZ rule 10 action 'accept'
-set firewall name WAN-to-DMZ rule 10 description 'access to web'
-set firewall name WAN-to-DMZ rule 10 destination address '172.16.50.3'
-set firewall name WAN-to-DMZ rule 10 destination port '80,443'
-set firewall name WAN-to-DMZ rule 10 protocol 'tcp'
-set firewall name WAN-to-DMZ rule 20 action 'accept'
-set firewall name WAN-to-DMZ rule 20 description 'SSH to jump'
-set firewall name WAN-to-DMZ rule 20 destination address '172.16.50.4'
-set firewall name WAN-to-DMZ rule 20 destination port '22'
-set firewall name WAN-to-DMZ rule 20 protocol 'tcp'
+set firewall name LAN-to-WAN enable-default-log
+set firewall name LAN-to-WAN rule 1 action 'accept'
 ```
 ### WAN-to-LAN
 ```bash
