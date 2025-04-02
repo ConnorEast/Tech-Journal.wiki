@@ -31,14 +31,13 @@ Week 8:
 > [NA]()  
   
 Week 9:  
-> [NA]()  
-> [NA]()  
-> [NA]()  
+> [Midterm Prep](https://github.com/ConnorEast/Tech-Journal/wiki/SEC350-Midterm)  
+> [Midterm Config](https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Midterm-Config)  
   
 Week 10:   
-> [NA]()  
-> [NA]()  
-> [NA]()  
+> [Lab 9.1 RDP](https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Lab9.1)  
+> [Lab 9.1 Technical Drawing](https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Lab9.2)  
+> [Project 2:](https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Project2)  
   
 Week 11:  
 > [NA]()  
