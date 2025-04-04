@@ -20,15 +20,33 @@
 <img src="https://github.com/user-attachments/assets/60e1d6a4-204f-46ea-88bc-5b95748ef87c">
 <p><b>Step 3:</b> Create a named user.</p>
 <span>The named user already exists</span>
-<p><b>Step 4:</b> DMZ->LAN rules</p>
+<p><b>Step 4:</b> Vyos Rules Interface</p>
 <table><tr><th>Interface</th><th>Command</th></tr>
-<tr><td>edge02</td><td>
+<tr><th>edge02: DMZ <-> LAN</th><td>
 <ul><li></li>
 <li></li>
 <li></li>
 <li></li>
-</td></tr>
-
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+</td>
+</tr>
+<tr><th>edge02: LAN <-> MGMT</th><td>
+<ul><li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
+</td>
+</tr>
+</table>
 <h3>Deliverable 1:</h3>
 
 <span>this should be a google drive based video that illustrates your successful RDP connection and that shows your SSH command [putty or openssh].  Make sure to document this because it is a commonly used method to access windows systems via an SSH jump box.
