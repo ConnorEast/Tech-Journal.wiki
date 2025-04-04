@@ -2,7 +2,7 @@
 <html><head></head><body>
 <h2>Adhoc VPN with SSH</h2>
 <h3>Task overview</h3>
-<span>This project is a large scale project which requires the installation of new firewall accounts, RDP intergration and external accessibility for a individual for MGMT02 Access from the WAN. This needs to be secured with multiple forms of authentication add needs to use a Local admin account.</span>
+<span>This project is a large-scale project which requires the installation of new firewall accounts, RDP integration and external accessibility for a individual for MGMT02 Access from the WAN. This needs to be secured with multiple forms of authentication add needs to use a Local admin account. </span>
 <h3>Goals:</h3>
 <ul>
 <li>Enable RDP on MGMT02: <a href="">source</a></li>
@@ -13,13 +13,21 @@
 </ul>
 <hr><br>
 <h3>Configuration</h3>
-<p>Step 1: On MGMT02 enable "Remote Desktop through settings"</p>
+<p><b>Step 1:</b> On MGMT02 enable "Remote Desktop through settings"</p>
 <img src="https://github.com/user-attachments/assets/3593f4e7-61b5-4780-8047-6df0e7962747">
-<p>Go to the MGMT02 Firewall and add port rules for 3398</p>
+<p><b>Step 2:</b> Go to the MGMT02 Firewall and add port rules for 3398</p>
 <img src="https://github.com/user-attachments/assets/851d230c-e719-48b7-a8c8-1cee500f3013">
 <img src="https://github.com/user-attachments/assets/60e1d6a4-204f-46ea-88bc-5b95748ef87c">
-
-
+<p><b>Step 3:</b> Create a named user.</p>
+<span>The named user already exists</span>
+<p><b>Step 4:</b> DMZ->LAN rules</p>
+<table><tr><th>Interface</th><th>Command</th></tr>
+<tr><td>edge02</td><td>
+<ul><li></li>
+<li></li>
+<li></li>
+<li></li>
+</td></tr>
 
 <h3>Deliverable 1:</h3>
 
