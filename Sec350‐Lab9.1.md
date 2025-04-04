@@ -13,6 +13,12 @@
 </ul>
 <hr><br>
 <h3>Configuration</h3>
+<p>Step 1: On MGMT02 enable "Remote Desktop through settings"</p>
+<img src="https://github.com/user-attachments/assets/3593f4e7-61b5-4780-8047-6df0e7962747">
+<p>Go to the MGMT02 Firewall and add port rules for 3398</p>
+<img src="https://github.com/user-attachments/assets/851d230c-e719-48b7-a8c8-1cee500f3013">
+<img src="https://github.com/user-attachments/assets/60e1d6a4-204f-46ea-88bc-5b95748ef87c">
+
 
 
 <h3>Deliverable 1:</h3>
