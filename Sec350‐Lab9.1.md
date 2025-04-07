@@ -23,26 +23,31 @@
 <p><b>Step 4:</b> Vyos Rules Interface</p>
 <table><tr><th>Interface</th><th>Command</th></tr>
 <tr><th>edge02: DMZ <-> LAN</th><td>
-<ul><li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<ul><li>set firewall name DMZ-to-LAN rule 10 action accept</li>
+<li>set firewall name DMZ-to-LAN rule 10 description "RDP to LAN"</li>
+<li>set firewall name DMZ-to-LAN rule 10 destination address 172.16.150.3</li>
+<li>set firewall name DMZ-to-LAN rule 10 destination port 3389</li>
+<tr><th>Nat Rules</th><td>
+<li>set nat destination rule 20 inbound-interface eth0</li>
+<li>set nat destination rule 20 translation address 172.16.150.3</li>
+<li>set nat destination rule 20 protocol tcp</li>
+<li>set nat destination rule 20 translation port 3389</li>
+<li>set nat destination rule 20 destination port 3389</li>
 </ul>
 </td>
 </tr>
 <tr><th>edge02: LAN <-> MGMT</th><td>
-<ul><li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<ul><li>set firewall name LAN-to-MGMT rule 10 action accept</li>
+<li>set firewall name LAN-to-MGMT rule 10 protocol tcp</li>
+<li>set firewall name LAN-to-MGMT rule 10 destination port 3389</li>
+<li>set firewall name LAN-to-MGMT rule 10 source address 172.16.150.0/24</li>
+<li>set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.11</li>
+<tr><th>Nat Rules</th><td>
+<li>set nat destination rule 10 inbound-interface eth0</li>
+<li>set nat destination rule 10 translation address 172.16.200.11</li>
+<li>set nat destination rule 10 protocol tcp</li>
+<li>set nat destination rule 10 translation port 3389</li>
+<li>set nat destination rule 10 destination port 3389</li>
 </ul>
 </td>
 </tr>
