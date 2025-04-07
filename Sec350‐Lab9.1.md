@@ -27,7 +27,7 @@
 <li>set firewall name DMZ-to-LAN rule 10 description "RDP to LAN"</li>
 <li>set firewall name DMZ-to-LAN rule 10 destination address 172.16.150.3</li>
 <li>set firewall name DMZ-to-LAN rule 10 destination port 3389</li>
-<tr><th>Nat Rules</th><td>
+<br><br><tr><th>Nat Rules</th><td>
 <li>set nat destination rule 20 inbound-interface eth0</li>
 <li>set nat destination rule 20 translation address 172.16.150.3</li>
 <li>set nat destination rule 20 protocol tcp</li>
