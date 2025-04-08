@@ -9,7 +9,7 @@
 <li>Create named local Admin account: <a href="">source</a></li>
 <li>Create DMZ->LAN rules for RDP [Source port: 3389]: <a href="">source</a></li>
 <li>Create LAN->MGMT rules for RDP [Source port: 3389]: <a href="">source</a></li>
-<li>Transfer SSH from Wan DFGW to connect to mgmt02: <a href="">source</a></li>
+<li>Transfer SSH from Wan DFGW to connect to mgmt02: <a href="https://github.com/DefiantCoder/Tech-Journals/wiki/SEC-350-Lab-9.1-----*-RDP-over-SSH-*">source</a></li>
 </ul>
 <hr><br>
 <h3>Configuration</h3>
