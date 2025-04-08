@@ -52,10 +52,17 @@
 </td>
 </tr>
 </table>
+
 <h3>Deliverable 1:</h3>
 
 <span>this should be a google drive based video that illustrates your successful RDP connection and that shows your SSH command [putty or openssh].  Make sure to document this because it is a commonly used method to access windows systems via an SSH jump box.
 </span>
+
+
+<h3>Images:</h3>
+<h4>Command: <i>ssh -v -N -L 3390:172.16.200.11:3389 connor@10.0.17.132</i></h4>
+<img src="https://github.com/user-attachments/assets/50061a5c-bbfa-46ec-8335-5b9e745ffd47">
+<img src="https://github.com/user-attachments/assets/db3b6158-02a6-471e-94db-54e2b9ffd80f">
 
 
 
