@@ -65,7 +65,7 @@
 </body></html>
 
     
-## Edge Firewall Following RDP\  
+## Edge Firewall Following RDP 
 `vyos@edge-east:~$ show configuration commands | grep -v "syslogglobal"\|ntp\|login\|console\|config\|hw-id\|loopback\|contrack  
 set firewall name DMZ-to-LAN default-action 'drop'  
 set firewall name DMZ-to-LAN enable-default-log  
