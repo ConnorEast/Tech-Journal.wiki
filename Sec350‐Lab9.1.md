@@ -64,10 +64,10 @@
 <img src="https://github.com/user-attachments/assets/50061a5c-bbfa-46ec-8335-5b9e745ffd47">
 <img src="https://github.com/user-attachments/assets/db3b6158-02a6-471e-94db-54e2b9ffd80f">
 </body></html>
-  
-***
-
-  
+       
+        
+``  
+    
 ## Edge Firewall Following RDP  
 `vyos@edge-east:~$ show configuration commands | grep -v "syslogglobal"\|ntp\|login\|console\|config\|hw-id\|loopback\|contrack  
 set firewall name DMZ-to-LAN default-action 'drop'  
