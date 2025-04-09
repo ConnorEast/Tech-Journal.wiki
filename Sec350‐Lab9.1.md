@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html><head></head><body>
 <h2>Adhoc VPN with SSH</h2>
 <h3>Task overview</h3>
