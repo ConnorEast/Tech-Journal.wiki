@@ -76,9 +76,10 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 <li>Go through the install process and transfer the client config file from jump to traveler
 <br><span><i>--- Activate your Wireguard Network</i><span></li>
 <li>
-<br>![image](https://github.com/user-attachments/assets/40ac2f37-9be7-4989-bd2f-5a6e6a425b1c)<br>
+<br><img src="https://github.com/user-attachments/assets/40ac2f37-9be7-4989-bd2f-5a6e6a425b1c"><br>
 <br><span><i>--- </i><span></li>
 <li>
+<br><img src="https://github.com/user-attachments/assets/b80d5c5c-8d39-4ce5-ac8a-c93d8b8a3608"><br>
 <br><span><i>--- </i><span></li>
 <li>
 <br><span><i>--- </i><span></li>
