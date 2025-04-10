@@ -46,12 +46,16 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 <li>sudo apt install wireguard
 <br><span><i>--- Installs the wireguard service on jump allows for remote access</i><span></li>
 <li>wg genkey | sudo tee /etc/wireguard/private.key
-<br><span><i>--- Creates a private WireGuard key which is encoded in base64</i><span></li>
+<br><span><i>--- Creates a private WireGuard key which is encoded in base64</i><span></li><br>
+<img src="https://github.com/user-attachments/assets/b1ce4880-690f-483e-8f15-e8befdc4f07b">
+<br>
 <li>sudo chmod go= /etc/wireguard/private.key 
 <br><span><i>--- This updates the permissions for the private key</i><span></li>
+<li>sudo cat /etc/wireguard/private.key | wg pubkey | sudo tee /etc/wireguard/public.key
+<br><span><i>--- This reads the private key and uses its output in the proccess of creating a public key. Following this it saves the file as public.key</i><span></li>
 <li>
-<br><span><i>--- </i><span></li>
-<li>
+![image](https://github.com/user-attachments/assets/4c1fba53-2c30-4125-a572-bf8645aada3c)
+
 <br><span><i>--- </i><span></li>
 <li>
 <br><span><i>--- </i><span></li>
@@ -62,4 +66,11 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 <li>
 <br><span><i>--- </i><span></li>
 </ul>
+<hr>
+<table>
+<tr><th>Key</th><th>Code</th></tr>
+<tr><td>Private</td><td>GKbMB22k/arVR/4h1AJdjC1Gwe2E9VCzCbBRFpd6YFU=</td></tr>
+<tr><td>Public</td><td></td></tr>
+
+</table>
 </body></html>
