@@ -10,7 +10,8 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 <h3> Wire guard Research </h3>
 <ul><li>Default Port: [51820]</li>
 <li></li></ul>
-
+<hr>
+<h3>Firewall configuration</h3>
 <h4>Edge Configuration</h4>
 <table>
 <tr><th><b>Edge01 NAT Rules</b></th><th></th></tr>
@@ -37,7 +38,8 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 <tr><td>set firewall name LAN-to-MGMT rule 10 protocol tcp_udp</td><td></td></tr>
 <tr><td>set firewall name LAN-to-MGMT rule 10 source address 172.16.50.4</td><td></td></tr>
 </table>
-
+<hr>
+<h3>Wireguard configuration setup</h3>
 
 
 
