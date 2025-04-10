@@ -25,11 +25,18 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 <tr><th><b>Temporary network access</b></th><th></th></tr>
 <tr><td>set firewall name DMZ-to-WAN rule 999 action accept</td><td></td></tr>
 <tr><td>set firewall name DMZ-to-WAN source address 172.16.50.4</td><td></td></tr>
-<tr><td></td><td></td></tr>
 </table>
-
-
-
+<h4>Management Firewall</h4>
+<p>for Assignment 9.2 I completed the firewall rules neccessary for the LAN-to-MGMT connection. Below is my firewall rules for RDP access to Management 02</p>
+<table>
+<tr><th><b>MGMT02 Firewall Rules</b></th><th></th></tr>
+<tr><th>Command</th><th>Purpose</th></tr>
+<tr><td>set firewall name LAN-to-MGMT rule 10 action accept</td><td></td></tr>
+<tr><td>set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.11</td><td></td></tr>
+<tr><td>set firewall name LAN-to-MGMT rule 10 destination port 3389,3390</td><td></td></tr>
+<tr><td>set firewall name LAN-to-MGMT rule 10 protocol tcp_udp</td><td></td></tr>
+<tr><td>set firewall name LAN-to-MGMT rule 10 source address 172.16.50.4</td><td></td></tr>
+</table>
 
 
 
