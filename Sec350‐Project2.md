@@ -3,7 +3,7 @@
 <h3>Assignment Prompt:</h3>
 <span>We've hired Tanisha,  a remote systems administrator.  This administrator will have access to our most sensitive systems via MGMT02 on the MGMT Segment.  We need to ensure that the access method is secure, encrypted and features multiple authentication steps.  
 
-Your job is to allow Tanisha the ability to administer the network via RDP session into MGMT02.  You will research and deploy a VPN solution to make this happen.  The VPN server should be deployed to either edge01 or jump.  You have wide discretion in picking the solution to use.  Some of these include OpenVPN, Wireguard, Zerotier, Radius, Teleport as well as many others.  You will also need to employ new firewall rules and possibly zones to enable the DMZ based VPN server to connect to MGMT02. (note, Chrome Remote Desktop is not what we are after).
+Your job is to allow Tanisha the ability to administer the network via RDP session into MGMT02.  You will research and deploy a VPN solution to make this happen.  The VPN server should be deployed to either edge01 or jump.  You have wide discretion in picking the solution to use. Some of these include OpenVPN, Wireguard, Zerotier, Radius, Teleport as well as many others.  You will also need to employ new firewall rules and possibly zones to enable the DMZ based VPN server to connect to MGMT02. (note, Chrome Remote Desktop is not what we are after).
 </span>
 <br>
 <hr>
@@ -40,11 +40,22 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 </table>
 <hr>
 <h3>Wireguard configuration setup</h3>
-
-
-
-
-
-
-
+<ul>
+<li>sudo apt update
+<br><span><i>May take some time as it will update Wazuh</i><span></li>
+<li>sudo apt install wireguard</li>
+<li>wg genkey | sudo tee /etc/wireguard/private.key</li>
+<li>sudo chmod go= /etc/wireguard/private.key</li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
 </body></html>
