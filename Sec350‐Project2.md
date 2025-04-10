@@ -51,7 +51,6 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 <br><span><i>--- This updates the permissions for the private key</i><span></li>
 <li>sudo cat /etc/wireguard/private.key | wg pubkey | sudo tee /etc/wireguard/public.key
 <br><span><i>--- This reads the private key and uses its output in the proccess of creating a public key. Following this it saves the file as public.key</i><span></li>
-<br><img src="https://github.com/user-attachments/assets/fda16381-7740-47e1-b7a6-b29409d08db4">
 <li> Create the file wg0.conf under /etc/wireguard
 <br><span><i>--- </i><span></li>
 <br><img src="https://github.com/user-attachments/assets/0faee19c-1278-4365-9690-fbc75d997764">
