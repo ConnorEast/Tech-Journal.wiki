@@ -42,7 +42,7 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 <h3>Wireguard configuration setup</h3>
 <ul>
 <li>sudo apt update
-<br><span><i>May take some time as it will update Wazuh</i><span></li>
+<br><span><i>--- May take some time as it will update Wazuh</i><span></li>
 <li>sudo apt install wireguard</li>
 <li>wg genkey | sudo tee /etc/wireguard/private.key</li>
 <li>sudo chmod go= /etc/wireguard/private.key</li>
