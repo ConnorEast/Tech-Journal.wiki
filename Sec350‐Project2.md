@@ -53,11 +53,11 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 <br><span><i>--- This reads the private key and uses its output in the proccess of creating a public key. Following this it saves the file as public.key</i><span></li>
 <li> Create the file wg0.conf under /etc/wireguard
 <br><span><i>--- </i><span></li>
-<br><img src="https://github.com/user-attachments/assets/0faee19c-1278-4365-9690-fbc75d997764">
+<br><img src="https://github.com/user-attachments/assets/1281d65e-475b-48c4-b133-5193ac5f27cc">
 <br>
 <li>Create the file client.conf
 <br><span><i>--- </i><span></li>
-<br><img src="https://github.com/user-attachments/assets/b8d64d6a-586a-420c-b756-8a4b2a6bc97b"><br>
+<br><img src="https://github.com/user-attachments/assets/e742271c-376f-4b60-80a5-d803c2645ed4"><br>
 <li>run the command "wg-quick up wg0"
 <br><span><i>--- </i><span></li>
 <br><img src="https://github.com/user-attachments/assets/6e806449-cce7-4fc3-81e9-2b4e68695461"><br>
@@ -74,8 +74,9 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 <li> On Traveler download the <a href="https://www.wireguard.com/install/">Wireguard Client</a>
 <br><img src="https://github.com/user-attachments/assets/600bb4cf-afe3-47f4-9d20-ab528510bccd"><br>
 <li>Go through the install process and transfer the client config file from jump to traveler
-<br><span><i>--- </i><span></li>
+<br><span><i>--- Activate your Wireguard Network</i><span></li>
 <li>
+<br>![image](https://github.com/user-attachments/assets/40ac2f37-9be7-4989-bd2f-5a6e6a425b1c)<br>
 <br><span><i>--- </i><span></li>
 <li>
 <br><span><i>--- </i><span></li>
