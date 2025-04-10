@@ -13,9 +13,18 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 
 <h4>Edge Configuration</h4>
 <table>
-<tr><th></th><th></th></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><th><b>Edge01 NAT Rules</b></th><th></th></tr>
+<tr><th>Command</th><th>Purpose</th></tr>
+<tr><td>set nat destination rule 30 inbound-interface eth0</td><td></td></tr>
+<tr><td>set nat destination rule 30 destination port 51820</td><td></td></tr>
+<tr><td>set nat destination rule 30 port 51820</td><td></td></tr>
+<tr><td>set nat rule 30 protocol udp</td><td></td></tr>
+<tr><td>set nat rule 30 translation address 172.16.50.4</td><td></td></tr>
+<tr><td>set nat destination rule 30 translation port 51820</td><td></td></tr>
+<tr><td>set nat destination rule 30 description "WG client to Jump forwarding"</td><td></td></tr>
+<tr><th><b>Temporary network access</b></th><th></th></tr>
+<tr><td>set firewall name DMZ-to-WAN rule 999 action accept</td><td></td></tr>
+<tr><td>set firewall name DMZ-to-WAN source address 172.16.50.4</td><td></td></tr>
 <tr><td></td><td></td></tr>
 </table>
 
