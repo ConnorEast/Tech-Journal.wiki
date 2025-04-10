@@ -49,16 +49,17 @@ Your job is to allow Tanisha the ability to administer the network via RDP sessi
 <br><span><i>--- Creates a private WireGuard key which is encoded in base64</i><span></li>
 <li>sudo chmod go= /etc/wireguard/private.key 
 <br><span><i>--- This updates the permissions for the private key</i><span></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>
+<br><span><i>--- </i><span></li>
+<li>
+<br><span><i>--- </i><span></li>
+<li>
+<br><span><i>--- </i><span></li>
+<li>
+<br><span><i>--- </i><span></li>
+<li>
+<br><span><i>--- </i><span></li>
+<li>
+<br><span><i>--- </i><span></li>
 </ul>
 </body></html>
