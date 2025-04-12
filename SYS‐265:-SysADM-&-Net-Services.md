@@ -31,7 +31,7 @@ Week 6:
 > [NA]()  
   
 Week 7:  
-> [NA]()  
+> [Yaml](https://github.com/ConnorEast/Tech-Journal/wiki/%5BADM_SEC%5D%E2%80%90%5BADGPO%5D%E2%80%90%5B%5D)  
 > [NA]()  
 > [NA]()  
   
