@@ -7,7 +7,7 @@
 <br><span>--- My Jump box hosts Wazuh and by proxy is exempt from this.</span></li>
 <li>Active Directory Domain Services must be installed on MGMT02
 <br><span>--- </li>
-<li>Access to the following ports must be allowed through the firewall
+<li>Access to the following ports must be allowed through the firewall</li></ul>
 <br><table><tr><th>Non-Ephemeral Port</th><th>Purpose</th></tr>
 <tr><td><b><i>UDP:</i></b> Port 88</td><td></td></tr>
 <tr><td><b><i>UDP:</i></b> Port 138</td><td></td></tr>
@@ -23,7 +23,7 @@
 <tr><th>Ephemeral Port</th><th>Purpose</th></tr>
 <tr><td><b><i>UDP_TCP:</i></b> Ports 1025-5000</td><td></td></tr>
 <tr><td><b><i>UDP_TCP:</i></b> Port 49152-65535</td><td></td></tr>
-</li>
+<ul>
 <li>
 <br><span>--- </span></li>
 <li>
