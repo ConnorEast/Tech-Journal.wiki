@@ -22,7 +22,7 @@
 <tr><td><b><i>UDP_TCP:</i></b> Port 53</td><td></td></tr>
 <tr><th>Ephemeral Port</th><th>Purpose</th></tr>
 <tr><td><b><i>UDP_TCP:</i></b> Ports 1025-5000</td><td></td></tr>
-<tr><td><b><i>UDP_TCP:</i></b> Port 49152-65535</td><td></td></tr>
+<tr><td><b><i>UDP_TCP:</i></b> Port 49152-65535</td><td></td></tr></table>
 <ul>
 <li>
 <br><span>--- </span></li>
