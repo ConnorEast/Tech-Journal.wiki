@@ -43,7 +43,15 @@
 <br>--- For the "Deployment Configuration" section add the domain name east.local
 <br>--- Set a DSRM password
 <br>--- Commit all changes and allow server to restart</li>
-
+<br><img src="https://github.com/user-attachments/assets/49eaf554-f519-4ab0-9970-df6687794add"><br>
+<li>
+<br>--- 
+<br>--- 
+<br>--- 
+<br>--- 
+<br>--- 
+<br>--- 
+</li>
 
 
 <br><hr>
