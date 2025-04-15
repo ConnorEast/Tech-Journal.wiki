@@ -33,28 +33,16 @@
 <br><span>--- </span></li>
 </ul>
 <br><hr>
-<table>
-<tr><th></th><th></th></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><th></th><th></th></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-
-
-
+<ul>
+<li>MGMT Box Installation
+<br>--- Go to Server Manager.
+<br>--- Select "Add Roles and Features".
+<br>--- Select "MGMT02-East" as your server in server selection.
+<br>--- Under Server Roles select "Active Directory Domain Services".
+<br>--- Complete the install and promote the Server.
+<br>--- For the "Deployment Configuration" section add the domain name east.local
+<br>--- Set a DSRM password
+<br>--- Commit all changes and allow server to restart</li>
 
 
 
