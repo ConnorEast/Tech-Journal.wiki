@@ -40,7 +40,7 @@ Week 10:
 > [Project 2:](https://github.com/ConnorEast/Tech-Journal/wiki/Sec350%E2%80%90Project2)  
   
 Week 11:  
-> [NA]()  
+> [Windows Logging Assignment](https://github.com/ConnorEast/Tech-Journal/wiki/SSEC350-Lab-10.1-%E2%80%90%E2%80%90-Windows-Logging)  
 > [NA]()  
 > [NA]()  
   
