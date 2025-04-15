@@ -34,7 +34,7 @@
 </ul>
 <br><hr>
 <ul>
-<li>MGMT Box Installation
+<li><b><i>MGMT Box Installation</i></b>
 <br>--- Go to Server Manager.
 <br>--- Select "Add Roles and Features".
 <br>--- Select "MGMT02-East" as your server in server selection.
