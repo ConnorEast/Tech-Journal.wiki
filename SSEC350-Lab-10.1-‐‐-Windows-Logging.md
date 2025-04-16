@@ -46,6 +46,7 @@
 <br>--- Set a DSRM password
 <br>--- Commit all changes and allow server to restart</li>
 <br><img src="https://github.com/user-attachments/assets/49eaf554-f519-4ab0-9970-df6687794add"><br>
+<hr?>
 <li><b><i>Management Firewall commands</i></b>
 <br><pre>
 # Allow AD traffic from LAN to MGMT02 (main services)
@@ -64,8 +65,7 @@ set firewall name LAN-to-MGMT rule 41 protocol 'tcp_udp'
 set firewall name LAN-to-MGMT rule 41 destination port '49152-65535'
 set firewall name LAN-to-MGMT rule 41 source address '172.16.150.0/24'
 
-</pre>
-<br>--- </li>
+</pre></li><br><hr>
 <li><b><i>Domain Joining Windows Box</i></b>
 <br>--- Go to "System and security"
 <br>--- Go to System and select "Change Settings"
