@@ -65,7 +65,7 @@ set firewall name LAN-to-MGMT rule 41 protocol 'tcp_udp'
 set firewall name LAN-to-MGMT rule 41 destination port '49152-65535'
 set firewall name LAN-to-MGMT rule 41 source address '172.16.150.0/24'
 
-</pre></li><br><hr>
+</pre></li><hr><br>
 <li><b><i>Domain Joining Windows Box</i></b>
 <br>--- Go to "System and security"
 <br>--- Go to System and select "Change Settings"
