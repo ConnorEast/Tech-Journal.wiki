@@ -13,7 +13,8 @@
 <tr><td><b><i>UDP:</i></b> Port 88</td><td></td></tr>
 <tr><td><b><i>UDP:</i></b> Port 138</td><td></td></tr>
 <tr><td><b><i>UDP:</i></b> Port 389</td><td></td></tr>
-<tr><td><b><i>UDP:</i></b> Port </td><td></td></tr>
+<tr><td><b><i>TCP:</i></b> Port 135</td><td></td></tr>
+<tr><td><b><i>TCP:</i></b> Port 636</td><td></td></tr>
 <tr><td><b><i>TCP:</i></b> Port 3269</td><td></td></tr>
 <tr><td><b><i>TCP:</i></b> Port 3268</td><td></td></tr>
 <tr><td><b><i>TCP:</i></b> Port 139</td><td></td></tr>
@@ -21,6 +22,7 @@
 <tr><td><b><i>UDP_TCP:</i></b> Port 445</td><td></td></tr>
 <tr><td><b><i>UDP_TCP:</i></b> Port 335</td><td></td></tr>
 <tr><td><b><i>UDP_TCP:</i></b> Port 53</td><td></td></tr>
+<tr><td><b><i>UDP_TCP:</i></b> Port 128</td><td></td></tr>
 <tr><th>Ephemeral Port</th><th>Purpose</th></tr>
 <tr><td><b><i>UDP_TCP:</i></b><a href="https://docs.vyos.io/en/latest/configuration/firewall/groups.html"> Ports 1025-5000</a></td><td></td></tr>
 <tr><td><b><i>UDP_TCP:</i></b><a href="https://docs.vyos.io/en/latest/configuration/firewall/groups.html">Port 49152-65535</a></td><td></td></tr></table>
@@ -44,14 +46,34 @@
 <br>--- Set a DSRM password
 <br>--- Commit all changes and allow server to restart</li>
 <br><img src="https://github.com/user-attachments/assets/49eaf554-f519-4ab0-9970-df6687794add"><br>
-<li>
-<br>--- 
-<br>--- 
-<br>--- 
-<br>--- 
-<br>--- 
-<br>--- 
-</li>
+<li><b><i>Management Firewall commands</i></b>
+<br><pre>
+# Allow AD traffic from LAN to MGMT02 (main services)
+set firewall name LAN-to-MGMT rule 40 action 'accept'
+set firewall name LAN-to-MGMT rule 40 description 'Allow AD traffic to MGMT02'
+set firewall name LAN-to-MGMT rule 40 destination address '172.16.200.11'
+set firewall name LAN-to-MGMT rule 40 protocol 'tcp_udp'
+set firewall name LAN-to-MGMT rule 40 destination port '53,88,123,135,137-139,389,445,464,636,3268,3269'
+set firewall name LAN-to-MGMT rule 40 source address '172.16.150.0/24'
+
+# Allow dynamic RPC ports
+set firewall name LAN-to-MGMT rule 41 action 'accept'
+set firewall name LAN-to-MGMT rule 41 description 'Allow AD dynamic RPC ports'
+set firewall name LAN-to-MGMT rule 41 destination address '172.16.200.11'
+set firewall name LAN-to-MGMT rule 41 protocol 'tcp_udp'
+set firewall name LAN-to-MGMT rule 41 destination port '49152-65535'
+set firewall name LAN-to-MGMT rule 41 source address '172.16.150.0/24'
+
+</pre>
+<br>--- </li>
+<li><b><i>Domain Joining Windows Box</i></b>
+<br>--- Go to "System and security"
+<br>--- Go to System and select "Change Settings"
+<br>--- In System Properties select "Change"
+<br>--- Change the type to Domain and enter the forest name
+<br>--- Use Administrative level account to complete setup
+<br>--- </li>
+<br><img src="https://github.com/user-attachments/assets/f049a24a-5140-413c-ac2b-66d285a53372"><br>
 
 
 <br><hr>
