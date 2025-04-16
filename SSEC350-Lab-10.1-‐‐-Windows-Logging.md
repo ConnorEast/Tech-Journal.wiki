@@ -71,15 +71,14 @@ set firewall name LAN-to-MGMT rule 41 source address '172.16.150.0/24'
 <br>--- Go to System and select "Change Settings"
 <br>--- In System Properties select "Change"
 <br>--- Change the type to Domain and enter the forest name
-<br>--- Use Administrative level account to complete setup
-<br>--- </li>
+<br>--- Use Administrative level account to complete setup</li>
 <br><img src="https://github.com/user-attachments/assets/f049a24a-5140-413c-ac2b-66d285a53372"><br>
 
 
 <br><hr>
 <h2>Deliverables</h2>
 <h4>Deliverable 1:</h4>
-
+<img src="https://github.com/user-attachments/assets/22282f98-a835-4776-831a-1065eedbdb77">
 <h4>Deliverable 2:</h4>
 
 <h4>Deliverable 3:</h4>
