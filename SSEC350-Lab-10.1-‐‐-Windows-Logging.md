@@ -73,7 +73,37 @@ set firewall name LAN-to-MGMT rule 41 source address '172.16.150.0/24'
 <br>--- Change the type to Domain and enter the forest name
 <br>--- Use Administrative level account to complete setup</li>
 <br><img src="https://github.com/user-attachments/assets/f049a24a-5140-413c-ac2b-66d285a53372"><br>
+<hr><br>
 
+<li><b><i>WKS1 Wazuh Agent Setup</i></b>
+<br>--- Open Wazuh at "https://172.16.50.4"
+<br>--- Select "Wazuh > Agents"
+<br>--- On the page "Agents" select "Deploy new agent"
+<br>--- On the page labeled "Deploy new agents", put in the needed information.
+<br>--- At the bottom a powershell script should be outputted, run it in an admin powershell box.
+<br>--- Following installation open ports 1514 and 1515 on the windows firewall
+<br>--- Run "NET STOP wazuhsvc"
+<br>--- Run "NET START wazuhsvc"
+</li>
+<br><img src="https://github.com/user-attachments/assets/89b3c8d5-d801-485f-a23f-5d19ca60a6d5"><br>
+<br><img src="https://github.com/user-attachments/assets/5d53a5e2-b3b7-4d70-85d8-1140e1a3f2aa"><br>
+<li><b><i>MGMT02 Wazuh Agent Setup</i></b>
+<br>--- On MGMT02 set the following rules to open web traffic to MGMT02
+<br><pre>
+set firewall name MGMT-to-LAN rule 40 action 'accept'
+set firewall name MGMT-to-LAN rule 40 description 'Allow MGMT02 web requests'
+set firewall name MGMT-to-LAN rule 40 protocol 'tcp'
+set firewall name MGMT-to-LAN rule 40 destination port '80,443'
+set firewall name MGMT-to-LAN rule 40 source address '172.16.200.11'
+</pre><br>
+<br>--- Download Chrome as your default browser [Cause its nicer]
+<br>--- Open Wazuh at "https://172.16.50.4"
+<br>--- Select "Wazuh > Agents"
+<br>--- On the page "Agents" select "Deploy new agent"
+<br>--- On the page labeled "Deploy new agents", put in the needed information.
+<br>--- At the bottom a powershell script should be outputted, run it in an admin powershell box.
+<br>--- 
+<br>--- </li>
 
 <br><hr>
 <h2>Deliverables</h2>
