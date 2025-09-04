@@ -59,21 +59,29 @@
 
 
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-80da3039-7fff-ea3f-6c8d-642be1e6af5c"><br /><p dir="ltr" style="line-height:1.3800000000000001;margin-top:0pt;margin-bottom:10pt;"><span style="font-size:11pt;font-family:Calibri,sans-serif;color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Evidence 1: System file 1</span></p><div dir="ltr" style="margin-left:0pt;" align="left">
+File name | APHostRes.dll.mui
+-- | --
+File size | 9 KB
+File type | .mui
+MD5 | b2d6f1d76d3fadbf48c5a94419ca19eb
+SHA1 | a50140aa7846887ff5ea1facba246ccf3b4b252f
+SHA256 | a1facf4f284f23f465d070af834f57ace4bbd250c52568ac7e74267ce2529540
+SSDeep | NA
+ImpHash | NA
+Packer / compiler info | NA
+Compile time | NA
+Number of Sections | OX2
+File Entropy | 5.1941
+Packer/Encryption Detected? | NA
+File extension match Magic Header? | ox5A4D
+New Exe Header Value | oxBo
 
-
-
-<table>
-<tr><th></th><th></th><th></th></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-<tr><td></td><td></td><td></td></tr>
-</table>
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
 
 
 
