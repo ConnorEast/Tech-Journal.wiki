@@ -54,7 +54,7 @@
         )
 }</pre>
 <hr><br><br>
-
+<h1> Assignment 2: File Analysis</h1>
 <h3>Evidence 1: System file 1</h3>
 <table>
 <tr><td>File name</td><td>APHostRes.dll.mui</td></tr>
@@ -66,86 +66,92 @@
 <tr><td>SSDeep</td><td>NA</td></tr>
 <tr><td>ImpHash</td><td>NA</td></tr>
 <tr><td>Packer / compiler info</td><td>NA</td></tr>
-<tr><td>Compile time</td><td>NA</td></tr>
-<tr><td>Number of Sections</td><td>OX2</td></tr>
-<tr><td>File Entropy</td><td></td></tr>
-<tr><td>Packer/Encryption Detected?</td><td></td></tr>
-<tr><td>File extension match Magic Header?</td><td></td></tr>
-<tr><td>New Exe Header Value</td><td></td></tr>
+<tr><td>Compile time</td><td>NA</td>NA</tr>
+<tr><td>Number of Sections</td><td>OX2</td>OX2</tr>
+<tr><td>File Entropy</td><td>5.1941</td></tr>
+<tr><td>Packer/Encryption Detected?</td><td>NA</td></tr>
+<tr><td>File extension match Magic Header?</td><td>ox5A4D</td></tr>
+<tr><td>New Exe Header Value</td><td>oxBo</td></tr>
 </table>
 <h3>Evidence 1: System file 2</h3>
 <table>
-<tr><td>File name</td><td></td></tr>
-<tr><td>File size</td><td></td></tr>
-<tr><td>File type</td><td></td></tr>
-<tr><td>MD5</td><td></td></tr>
-<tr><td>SHA1</td><td></td></tr>
-<tr><td>SHA256</td><td></td></tr>
-<tr><td>SSDeep</td><td></td></tr>
-<tr><td>ImpHash</td><td></td></tr>
-<tr><td>Packer / compiler info</td><td></td></tr>
-<tr><td>Compile time</td><td></td></tr>
-<tr><td>Number of Sections</td><td></td></tr>
-<tr><td>File Entropy</td><td></td></tr>
-<tr><td>Packer/Encryption Detected?</td><td></td></tr>
-<tr><td>File extension match Magic Header?</td><td></td></tr>
-<tr><td>New Exe Header Value</td><td></td></tr>
+<tr><td>File name</td><td>cdosys.dll.mui</td></tr>
+<tr><td>File size</td><td> 34.5 KB</td></tr>
+<tr><td>File type</td><td>.mui</td></tr>
+<tr><td>MD5</td><td>4c42940eba51e81dad399f185181247b</td></tr>
+<tr><td>SHA1</td><td>dd09d32a2c5d8915adee929fed9b3ebbaa186ea8</td></tr>
+<tr><td>SHA256</td><td>a8502d75a3e5af75199a5ce0fb10f85a379af3ce3ce4b04dcc44731497a1959b</td></tr>
+<tr><td>SSDeep</td><td>NA</td></tr>
+<tr><td>ImpHash</td><td>NA</td></tr>
+<tr><td>Packer / compiler info</td><td>NA</td></tr>
+<tr><td>Compile time</td><td>NA</td>NA</tr>
+<tr><td>Number of Sections</td><td>OX2</td>OX2</tr>
+<tr><td>File Entropy</td><td>4.6218</td></tr>
+<tr><td>Packer/Encryption Detected?</td><td>NA</td></tr>
+<tr><td>File extension match Magic Header?</td><td>0x5A4D</td></tr>
+<tr><td>New Exe Header Value</td><td>0xB0</td></tr>
 </table>
 <h3>Evidence 1: System file 3</h3>
 <table>
-<tr><td>File name</td><td></td></tr>
-<tr><td>File size</td><td></td></tr>
-<tr><td>File type</td><td></td></tr>
-<tr><td>MD5</td><td></td></tr>
-<tr><td>SHA1</td><td></td></tr>
-<tr><td>SHA256</td><td></td></tr>
-<tr><td>SSDeep</td><td></td></tr>
-<tr><td>ImpHash</td><td></td></tr>
-<tr><td>Packer / compiler info</td><td></td></tr>
-<tr><td>Compile time</td><td></td></tr>
-<tr><td>Number of Sections</td><td></td></tr>
-<tr><td>File Entropy</td><td></td></tr>
-<tr><td>Packer/Encryption Detected?</td><td></td></tr>
-<tr><td>File extension match Magic Header?</td><td></td></tr>
-<tr><td>New Exe Header Value</td><td></td></tr>
+<tr><td>File name</td><td>comctl32.dll.mui</td></tr>
+<tr><td>File size</td><td>5 KB</td></tr>
+<tr><td>File type</td><td>.mui</td></tr>
+<tr><td>MD5</td><td>9a4f0bc86552d548db7174388c2d0398</td></tr>
+<tr><td>SHA1</td><td>c608684f26e791f4930c72743f8f72368945d03f</td></tr>
+<tr><td>SHA256</td><td>e5090ad836cdb7cdab5c7e4748117c371218d39ce5e395f25386da5169a55ffc</td></tr>
+<tr><td>SSDeep</td><td>NA</td></tr>
+<tr><td>ImpHash</td><td>NA</td></tr>
+<tr><td>Packer / compiler info</td><td>NA</td></tr>
+<tr><td>Compile time</td><td>NA</td>NA</tr>
+<tr><td>Number of Sections</td><td>OX2</td>OX2</tr>
+<tr><td>File Entropy</td><td>3.8501</td></tr>
+<tr><td>Packer/Encryption Detected?</td><td>NA</td></tr>
+<tr><td>File extension match Magic Header?</td><td>0x5A4D</td></tr>
+<tr><td>New Exe Header Value</td><td>0xB0</td></tr>
 </table>
 <h3>Evidence 1: System file 4</h3>
 <table>
-<tr><td>File name</td><td></td></tr>
-<tr><td>File size</td><td></td></tr>
-<tr><td>File type</td><td></td></tr>
-<tr><td>MD5</td><td></td></tr>
-<tr><td>SHA1</td><td></td></tr>
-<tr><td>SHA256</td><td></td></tr>
-<tr><td>SSDeep</td><td></td></tr>
-<tr><td>ImpHash</td><td></td></tr>
-<tr><td>Packer / compiler info</td><td></td></tr>
-<tr><td>Compile time</td><td></td></tr>
-<tr><td>Number of Sections</td><td></td></tr>
-<tr><td>File Entropy</td><td></td></tr>
-<tr><td>Packer/Encryption Detected?</td><td></td></tr>
-<tr><td>File extension match Magic Header?</td><td></td></tr>
-<tr><td>New Exe Header Value</td><td></td></tr>
+<tr><td>File name</td><td>comdlg32.dll.mui</td></tr>
+<tr><td>File size</td><td>44 KB</td></tr>
+<tr><td>File type</td><td>.mui</td></tr>
+<tr><td>MD5</td><td>51bf41c750a1527c167a54fc5046bc20</td></tr>
+<tr><td>SHA1</td><td>e518ae156855cf7f08002d0274aa645de2033111</td></tr>
+<tr><td>SHA256</td><td>ecc08ccfc4bfcf913323c5650468422197940dd34ecb7ab7e28e53dbf99ad6e6</td></tr>
+<tr><td>SSDeep</td><td>NA</td></tr>
+<tr><td>ImpHash</td><td>NA</td></tr>
+<tr><td>Packer / compiler info</td><td>NA</td></tr>
+<tr><td>Compile time</td><td>NA</td>NA</tr>
+<tr><td>Number of Sections</td><td>OX2</td>OX2</tr>
+<tr><td>File Entropy</td><td>4.3144</td></tr>
+<tr><td>Packer/Encryption Detected?</td><td>NA</td></tr>
+<tr><td>File extension match Magic Header?</td><td>0x5A4D</td></tr>
+<tr><td>New Exe Header Value</td><td>0xB0</td></tr>
 </table>
 <h3>Evidence 1: System file 5</h3>
 <table>
-<tr><td>File name</td><td></td></tr>
-<tr><td>File size</td><td></td></tr>
-<tr><td>File type</td><td></td></tr>
-<tr><td>MD5</td><td></td></tr>
-<tr><td>SHA1</td><td></td></tr>
-<tr><td>SHA256</td><td></td></tr>
-<tr><td>SSDeep</td><td></td></tr>
-<tr><td>ImpHash</td><td></td></tr>
-<tr><td>Packer / compiler info</td><td></td></tr>
-<tr><td>Compile time</td><td></td></tr>
-<tr><td>Number of Sections</td><td></td></tr>
-<tr><td>File Entropy</td><td></td></tr>
-<tr><td>Packer/Encryption Detected?</td><td></td></tr>
-<tr><td>File extension match Magic Header?</td><td></td></tr>
-<tr><td>New Exe Header Value</td><td></td></tr>
+<tr><td>File name</td><td>Windows.Media.Speech.UXRes.dll.mui</td></tr>
+<tr><td>File size</td><td>6.5 KB</td></tr>
+<tr><td>File type</td><td>.mui</td></tr>
+<tr><td>MD5</td><td>4f55758e2b5d9a814a7fb7e08fb5d58b</td></tr>
+<tr><td>SHA1</td><td>92de62d664e3c99dab8f6ce8d33392d1850d98aa</td></tr>
+<tr><td>SHA256</td><td>1feae3acb89cdab97dc2aa10479f2900c999847e2ae87cb9dfe7cb95b06db586</td></tr>
+<tr><td>SSDeep</td><td>NA</td></tr>
+<tr><td>ImpHash</td><td>NA</td></tr>
+<tr><td>Packer / compiler info</td><td>NA</td></tr>
+<tr><td>Compile time</td><td>NA</td>NA</tr>
+<tr><td>Number of Sections</td><td>OX2</td>OX2</tr>
+<tr><td>File Entropy</td><td>4.2541</td></tr>
+<tr><td>Packer/Encryption Detected?</td><td>NA</td></tr>
+<tr><td>File extension match Magic Header?</td><td>0x5A4D</td></tr>
+<tr><td>New Exe Header Value</td><td>0xB0</td></tr>
 </table>
-
+<hr><br><br>
+<h1> Assignment 2: Malware Motes</h1>
+<h3>Evidence 1: System file 1</h3>
+<h4>What indicators of compromise are associated with this malware?</h4>
+<ol><li><b>A PDF with a .exe file in the same file location is suspicious. The fact its in a zipped file indicates an attempt to get around windows defender.</b></li></ol>
+<h4>What functionality does the malware appear to have if executed?</h4>
+<ol><li><b>It creates a directory and sets a file in schedule tasks. My assumption based on the information relayed by Browmal would be that this is likely a c2c server setup malware. IF I am incorrect then it is a Remote Access Trojan. Svchost is an actual windows system process which according to [pcrisk.com](http://pcrisk.com/) can be infected or malware can be made to look like a legitimate service</b></li></ol>
 
 
 
