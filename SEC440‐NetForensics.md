@@ -2,7 +2,7 @@
 
 ### Assignment 1
 
-[Lab Setup and Cursory Analysis assignment]()
+[Lab Setup and Cursory Analysis assignment](https://github.com/ConnorEast/Tech-Journal/wiki/Lab-Setup-And-Cursory-Analysis)
 
 ***
 ### Assignment 2
