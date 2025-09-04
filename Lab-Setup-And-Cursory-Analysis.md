@@ -11,7 +11,7 @@
 <tr><td>Sigcheck</td><td>96efa256749fde2ef157baee9677e417047a0d77325ad97ca800fa10c4bf0dbf</td><td>https://learn.microsoft.com/en-us/sysinternals/downloads/sigcheck</td></tr>
 <tr><td>Strings</td><td>b1a0a3dc5f639af1c98ae5832676727646eb3d543640e65e310dff747e733a25</td><td>https://learn.microsoft.com/en-us/sysinternals/downloads/strings</td></tr>
 <tr><td>upx-5.0.2-win64</td><td>4f1f3df0b2af164507541544325b89395723bbdc</td><td>https://upx.github.io/</td></tr>
-<tr><tdyara-master-v4.5.4-win64></td><td>60a536027e94b0b4093f2911a7a22324c4db0cff</td><td>https://virustotal.github.io/yara/</td></tr>
+<tr><td>yara-master-v4.5.4-win64></td><td>60a536027e94b0b4093f2911a7a22324c4db0cff</td><td>https://virustotal.github.io/yara/</td></tr>
 </table>
 <table>
 <h3>Locate the sha256 hash files for the following files/.exe</h3>
