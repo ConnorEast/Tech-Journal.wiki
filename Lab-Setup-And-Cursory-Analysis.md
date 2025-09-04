@@ -27,8 +27,7 @@
 <img width="470" height="436" alt="image" src="https://github.com/user-attachments/assets/80515c4f-d13a-4106-ba50-3d2ed8d6bdd7" />
 <img width="499" height="291" alt="image" src="https://github.com/user-attachments/assets/49a072f0-14f0-42ff-9589-38c96d41169e" />
 <h4>Llama generated script</h4>
-<table><tr><td><pre>
-rule PE_Executable
+<pre>rule PE_Executable
 {
     meta:
         description = "Detects Portable Executable files (PE)"
@@ -51,14 +50,7 @@ rule PE_Executable
             $data_directory or
             $resource_directory
         )
-}
-
-
-
-
-
-
-</pre></td></tr></table>
+}</pre>
 
 
 
