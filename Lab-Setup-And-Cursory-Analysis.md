@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <body>
-<h2><b>DISCLAIMER:</b><h2>
+<h2><b>DISCLAIMER:</b></h2>
 <span>None of the files related to this lab are allowed to be uploaded and as such here is a synapsis of the steps which occured during the setup proccess for this assignment. Anything may be changed at any time depending on the whims of your specific professor.</span>
 <hr><br>
 <h1> Assignment one: Malware Analysis Lab Setup </h1>
@@ -23,6 +23,7 @@
 <tr><td>browmal.zip</td><td>NA</td><td>https://github.com/thedunston/browmal/</td></tr>
 </table>
 <hr><br>
+<h1> Assignment one: Section Two AI </h1>
 <span>Following this we then did some minor research on <a href="https://yara.readthedocs.io/en/stable/gettingstarted.html">YARA files</a> before downloading <a href="https://github.com/Mozilla-Ocho/llamafile">Llamafile</a> and running it natively through command prompt. to run it use ".\google_gemma-3-12b-it-Q4_K_M.exe -ngl 0" or ".\google_gemma-3-12b-it-Q4_K_M.exe". Using the AI I asked it a question to create a YARA search. Below is what I got as a response</span>
 <img width="1716" height="822" alt="Untitled" src="https://github.com/user-attachments/assets/dbd96e61-94fc-4418-9188-710723d59ba5" />
 <img width="470" height="436" alt="image" src="https://github.com/user-attachments/assets/80515c4f-d13a-4106-ba50-3d2ed8d6bdd7" />
