@@ -1,6 +1,8 @@
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/Fall-2025/"> <b><i><< Previous Page</i></b> </a>
+
 ### Assignment 1
 
-[Lab Setup and Cursory Analysis assignment](https://github.com/ConnorEast/Tech-Journal/wiki/Lab-Setup-And-Cursory-Analysis)
+[Lab Setup and Cursory Analysis assignment]()
 
 ***
 ### Assignment 2
