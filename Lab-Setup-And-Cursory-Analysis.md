@@ -22,8 +22,43 @@
 <tr><td>sigcheck64a.exe</td><td>NA</td><td>https://learn.microsoft.com/en-us/sysinternals/downloads/sigcheck</td></tr>
 <tr><td>browmal.zip</td><td>NA</td><td>https://github.com/thedunston/browmal/</td></tr>
 </table>
+<span>Following this we then did some minor research on <a href="https://yara.readthedocs.io/en/stable/gettingstarted.html">YARA files</a> before downloading <a href="https://github.com/Mozilla-Ocho/llamafile">Llamafile</a> and running it natively through command prompt. to run it use ".\google_gemma-3-12b-it-Q4_K_M.exe -ngl 0" or ".\google_gemma-3-12b-it-Q4_K_M.exe". Using the AI I asked it a question to create a YARA search. Below is what I got as a response</span>
+<img width="1716" height="822" alt="Untitled" src="https://github.com/user-attachments/assets/dbd96e61-94fc-4418-9188-710723d59ba5" />
+<img width="470" height="436" alt="image" src="https://github.com/user-attachments/assets/80515c4f-d13a-4106-ba50-3d2ed8d6bdd7" />
+<img width="499" height="291" alt="image" src="https://github.com/user-attachments/assets/49a072f0-14f0-42ff-9589-38c96d41169e" />
+<h4>Llama generated script</h4>
+<table><tr><td>
+rule PE_Executable
+{
+    meta:
+        description = "Detects Portable Executable files (PE)"
+        author = "AI Assistant"
+        date = "2024-10-27"
+        
+    strings:
+        $pe_header = "MZ" ascii wide  // Magic number for PE files
+        $pe_header2 = "PE" ascii wide
+        $import_directory = "kernel32" ascii wide
+        $import_directory2 = "ntdll" ascii wide
+        $data_directory = "DATA" ascii wide
+        $resource_directory = "RSRC" ascii wide
+        
+    condition:
+        $pe_header and
+        (
+            $import_directory or
+            $import_directory2 or
+            $data_directory or
+            $resource_directory
+        )
+}
 
 
+
+
+
+
+</td</tr></table>
 
 
 
