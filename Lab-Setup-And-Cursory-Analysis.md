@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<head></head>
 <body>
 <h2><b>DISCLAIMER:</b></h2>
 <span>None of the files related to this lab are allowed to be uploaded and as such here is a synapsis of the steps which occured during the setup proccess for this assignment. Anything may be changed at any time depending on the whims of your specific professor.</span>
