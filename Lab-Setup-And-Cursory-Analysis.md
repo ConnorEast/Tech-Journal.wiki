@@ -147,6 +147,7 @@
 </table>
 <hr><br><br>
 <h1> Assignment 2: Malware Motes</h1>
+<img width="1097" height="259" alt="{46199F81-DB19-4914-A16E-655646649959}" src="https://github.com/user-attachments/assets/588ad81a-ff3a-424a-a6ca-3c4f301f6d8b" />
 <h3>Evidence 1: System file 1</h3>
 <h4>What indicators of compromise are associated with this malware?</h4>
 <ol><li><b>A PDF with a .exe file in the same file location is suspicious. The fact its in a zipped file indicates an attempt to get around windows defender.</b></li></ol>
