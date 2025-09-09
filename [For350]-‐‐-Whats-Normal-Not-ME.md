@@ -12,15 +12,20 @@
 <li>Navigate to "Application Control Policies" => "AppLocker"</li>
 <li>Right click "Executable Rules" and select "Create Default Rules"</li>
 </ol>
-</table>
-<img width="308" height="194" alt="image" src="https://github.com/user-attachments/assets/d1cbfd20-0788-49bf-b271-d50977306ac8" />
-<table><ol>
+</td></tr></table>
+<img width="700" height="512" alt="image" src="https://github.com/user-attachments/assets/d1cbfd20-0788-49bf-b271-d50977306ac8" />
 
-<li></li>
-<li></li>
-<li></li>
+<table><tr><td><ol>
+<tr><td>[ADM] cmd</td><td>copy c:\windows\system32\calc.exe</td><td></td></tr>
+<tr><td>[ADM] cmd</td><td>.\test_calc.exe</td><td></td></tr>
+<td>You must do the following on our VM for test_calc to run</td><td>
+<li>Reinstall from Microsoft store</li>
 </ul>
-</td><td></td></tr>
+</td><td>NA</td></tr>
+</table>
+<img width="700" height="512" alt="image" src="https://github.com/user-attachments/assets/c6f47972-cc76-4132-8aa8-8cf143ba1eb5" />
+
+<table>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
