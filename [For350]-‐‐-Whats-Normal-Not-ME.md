@@ -11,8 +11,10 @@
 <li>Go to LSC</li>
 <li>Navigate to "Application Control Policies" => "AppLocker"</li>
 <li>Right click "Executable Rules" and select "Create Default Rules"</li>
+</ol>
+</table>
 <img width="308" height="194" alt="image" src="https://github.com/user-attachments/assets/d1cbfd20-0788-49bf-b271-d50977306ac8" />
-
+<table><ol>
 
 <li></li>
 <li></li>
