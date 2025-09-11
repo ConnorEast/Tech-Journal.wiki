@@ -6,13 +6,13 @@
 <table>
 <tr><th>Running location</th><th>Command/Steps</th><th>Purpose</th></tr>
 <tr><td>[ADM] CMD</td><td>mkdir C:\Users\connor\Malware</td><td>Creates a folder called malware which will be secured</td></tr>
-<tr><td>Local Security Policies</td></tr>
+<tr><td>Local Security Policies</td><td>
 <ul>
 <li>Go to LSC</li>
 <li>Navigate to "Application Control Policies" => "AppLocker"</li>
 <li>Right click "Executable Rules" and select "Create Default Rules"</li>
 </ol>
-</td></tr></table>
+</td><td></td></tr></table>
 <img width="700" height="512" alt="image" src="https://github.com/user-attachments/assets/d1cbfd20-0788-49bf-b271-d50977306ac8" />
 
 <table><tr><td><ol>
