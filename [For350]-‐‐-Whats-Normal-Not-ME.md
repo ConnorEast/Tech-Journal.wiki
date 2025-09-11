@@ -6,7 +6,7 @@
 <table>
 <tr><th>Running location</th><th>Command/Steps</th><th>Purpose</th></tr>
 <tr><td>[ADM] CMD</td><td>mkdir C:\Users\connor\Malware</td><td>Creates a folder called malware which will be secured</td></tr>
-<tr><td>Local Security Policies</td><td>
+<tr><td>Local Security Policies</td></tr>
 <ul>
 <li>Go to LSC</li>
 <li>Navigate to "Application Control Policies" => "AppLocker"</li>
@@ -18,7 +18,7 @@
 <table><tr><td><ol>
 <tr><td>[ADM] cmd</td><td>copy c:\windows\system32\calc.exe</td><td></td></tr>
 <tr><td>[ADM] cmd</td><td>.\test_calc.exe</td><td></td></tr>
-<td>You must do the following on our VM for test_calc to run</td><td>
+<tr><td>You must do the following on our VM for test_calc to run</td></tr>
 <li>Reinstall from Microsoft store</li>
 </ul>
 </td><td>NA</td></tr>
