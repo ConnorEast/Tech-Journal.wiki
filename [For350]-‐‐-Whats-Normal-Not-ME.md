@@ -93,7 +93,6 @@ AcRes.dll | C:\Windows\apppatch\AcRes.dll
 <h3>Assignment 2: Digital Signature Verification</h3>
 <pre><code class="language-bash">sigcheck C:\Windows\[filename]
 </code></pre>
-<p><strong>Resource</strong>: <a href="https://docs.microsoft.com/en-us/sysinternals/downloads/sigcheck">Sigcheck - Sysinternals | Microsoft Learn</a></p>
 <h3>7. Hash Analysis with CYMRU</h3>
 <p>Check file hashes against the CYMRU Hash Registry to identify known malicious files:</p>
 <pre><code class="language-bash">certutil -hashfile [filepath] sha256
@@ -106,12 +105,7 @@ nslookup [hash].hash.cymru.com
 <h2>Finding Similar Files with ssdeep</h2>
 <h4>Purpose</h3>
 <p>ssdeep is used to determine similarity between files even when traditional hashes differ. When files are split into chunks, they can maintain similarities if there aren't too many significant changes from the original file.</p>
-<h4>Resource</h4>
-<ul>
-<li><strong>WinbinDex</strong>: https://winbindex.m417z.com</li>
-<li>Provides searchable interface to Microsoft's Symbol server</li>
-</ul>
-<h4>Process</h4>
+<h4>Assignment 3: </h4>
 <ol>
 <li>Download two 64-bit versions of calc.exe from Windows 11</li>
 <li>Generate ssdeep signature: <code>ssdeep -s hashOfFile.blob &gt; calc1.txt</code></li>
@@ -147,18 +141,5 @@ nslookup [hash].hash.cymru.com
 <li>Abnormal section structures</li>
 <li>Unexpected file locations</li>
 </ul>
-<h2>Submission Requirements</h2>
-<p>Create a video explaining:</p>
-<ol>
-<li>Overall summary of findings and what constitutes "normal" behavior</li>
-<li>ssdeep output explanation</li>
-<li>nslookup tool discoveries for Windows files</li>
-<li>Results from the test hash lookup</li>
-</ol>
-<h2>References</h2>
-<ol>
-<li><a href="https://docs.google.com/document/d/1MRl3-JsX9utC79F-WXS36j1CItpUx95XBZkjnIJjGLc/edit?usp=sharing">Cursory Analysis Notes</a></li>
-<li><a href="https://research.cyfidant.com/pe-interact.html">Interactive PE Header</a></li>
-</ol></body></html><!--EndFragment-->
 </body>
 </html>
