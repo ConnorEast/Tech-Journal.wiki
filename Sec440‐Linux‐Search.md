@@ -13,9 +13,16 @@
 <tr><td>restart audit.d</td><td>
 <img width="619" height="231" alt="image" src="https://github.com/user-attachments/assets/98aae5be-99d8-4d8f-aa48-7f4cb98da702" />
 </td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>check log population</td><td>
+<img width="613" height="229" alt="image" src="https://github.com/user-attachments/assets/a4df22e9-8c7a-431b-8555-ffd0370792af" />
+</td></tr>
+<tr><td>run wget https://research.cyfidant.com</td><td>
+<img width="622" height="224" alt="image" src="https://github.com/user-attachments/assets/ec2bbf68-0fb3-434c-93de-797eec91b60d" />
+</td></tr>
+<tr><td>Check log for wget</td><td>
+<img width="637" height="364" alt="image" src="https://github.com/user-attachments/assets/92365b71-65a2-4dec-8017-e070cdb52a52" />
+<img width="1006" height="83" alt="image" src="https://github.com/user-attachments/assets/7cd528ab-58d9-4b24-8372-0576b109dec9" />
+</td></tr>
 <tr><td></td><td></td></tr>
 </table>
 
