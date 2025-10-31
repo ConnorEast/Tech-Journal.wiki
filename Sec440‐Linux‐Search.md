@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html><body>
+<h3>Pre-lab setup</h3>
 <table><tr><th>Lab Steps:</th><th>Proof:</th></tr>
 <tr><td>Install net tools</td><td>
 <img width="616" height="158" alt="image" src="https://github.com/user-attachments/assets/456ce4df-48b8-4584-ad5c-a379aac0a6b7" />
@@ -23,9 +24,20 @@
 <img width="637" height="364" alt="image" src="https://github.com/user-attachments/assets/92365b71-65a2-4dec-8017-e070cdb52a52" />
 <img width="1006" height="83" alt="image" src="https://github.com/user-attachments/assets/7cd528ab-58d9-4b24-8372-0576b109dec9" />
 </td></tr>
-<tr><td></td><td></td></tr>
 </table>
+<br><hr>
+<h3>Actual Lab Steps</h3>
+<table><tr><th>Step</th><th>Purpose</th></tr>
+<tr><td>Step 1</td><td><i>Install SetupThreathunt and verifylab scripts</i>
+<br><img width="827" height="410" alt="image" src="https://github.com/user-attachments/assets/aa0e6eca-5740-4373-9aea-a084f5e350bc" />
+<br><img width="757" height="240" alt="image" src="https://github.com/user-attachments/assets/dd204f2b-bf07-4260-ad95-e83e884d3320" />
 
-
-
+</td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
 </body></html>
