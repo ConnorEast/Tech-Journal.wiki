@@ -27,9 +27,10 @@
 </table>
 <br><hr>
 <h3>Actual Lab Steps</h3>
-<table><tr><th>Step</th><th>Purpose</th></tr>
-<tr><td>Step 1</td><td><i>Install SetupThreathunt and verifylab scripts</i>
-</td></tr>
+<span><b><i>Step 1:</i></b> Install SetupThreathunt and verifylab scripts
+<br><span>--- The professor shared two items through GoogleDrive for us to download. one being a malicious script while the other confirms the artifacts have been emplaced upon the system.</span>
+</span>
+
 <br><img width="827" height="410" alt="image" src="https://github.com/user-attachments/assets/aa0e6eca-5740-4373-9aea-a084f5e350bc" />
 <br><img width="757" height="240" alt="image" src="https://github.com/user-attachments/assets/dd204f2b-bf07-4260-ad95-e83e884d3320" />
 <tr><td></td><td></td></tr>
