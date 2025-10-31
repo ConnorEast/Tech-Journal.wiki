@@ -5,27 +5,27 @@
 [Lab Setup and Cursory Analysis assignment](https://github.com/ConnorEast/Tech-Journal/wiki/Lab-Setup-And-Cursory-Analysis)
 
 ***
-### Assignment 2
+### Windows Threat hunt pre-run
 
 [to be updated]()
 
 ***
-### Assignment 3
+### Windows Threat hunt
 
 [to be updated]()
 
 ***
-### Assignment 4
+### Linux Threat Hunt pre-hunt
+
+[Linux Threat Hunting Lab](https://github.com/ConnorEast/Tech-Journal/wiki/Sec440%E2%80%90Linux%E2%80%90Search)
+
+***
+### Linux Threat Hunt
 
 [to be updated]()
 
 ***
-### Assignment 5
-
-[to be updated]()
-
-***
-### Assignment 6
+### AD joined hunt
 
 [to be updated]()
 
