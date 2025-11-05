@@ -18,7 +18,7 @@
 
 <h3>Deliverables</h3>
 <img width="370" height="285" alt="image" src="https://github.com/user-attachments/assets/1675b626-92bf-4989-9733-ee0e594ea2cb" />
-
+<pre>Shows the files which are still present on the system<pre>
 
 <h3>Copying file</h3>
 <img width="932" height="226" alt="image" src="https://github.com/user-attachments/assets/ea28ea1b-d790-4841-a8ff-59d937c0afaf" />
