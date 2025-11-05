@@ -24,12 +24,26 @@ Use the Ltrace command
 <img width="996" height="328" alt="image" src="https://github.com/user-attachments/assets/60856b23-c1e9-4189-99da-10cf0dae71de" />
 <table>
 <tr><th>Lines</th><th>Meaning</th></tr>
-<tr><td>Example 1: chmod("/tmp/test_script.sh", 0755...)</td><td></td></tr>
-<tr><td>Example 1: fwrite("@reboot /tmp/test_script.sh\n", 1, 28, 0x60b6dbfc56b0)</td><td></td></tr>
+<tr><td>Example 1: chmod("/tmp/test_script.sh", 0755...)</td><td>
+<ul>
+<li><b><i>chmod</i></b>: used to allow different permissions.</li>
+<li><b><i>/tmp/test_script.sh</i></b>: The file being changed</li>
+<li><b><i>0755</i></b>:Admin full permissions. User Read Write. Guest Read Write.</li>
+</ul>
+</td></tr>
+<tr><td>Example 1: fwrite("@reboot /tmp/test_script.sh\n", 1, 28, 0x60b6dbfc56b0)</td><td>
+<ul>
+<li><b><i>fwrite</i></b>: Writes content to a file</li>
+<li><b><i>"@reboot /tmp/test_script.sh\n"</i></b>: The string to be written</li>
+
+
+
+</ul>
+</td></tr>
 <tr><td>[none] fopen("/tmp/test_script.sh", "w"...)</td><td></td></tr>
 <tr><td>[none] chmod("/tmp/test_script.sh", 0755...) = 0</td><td></td></tr>
 <tr><td>[none] puts(" [+] Created Executable Script: /tmp/test_script.sh") = 53</td><td></td></tr>
-<tr><td>[none]</td>fwrite("@reboot /tmp/test_script.sh\n", 1, 28, 0x60b6dbfc56b0)<td></td></tr>
+<tr><td>[none] fwrite("@reboot /tmp/test_script.sh\n", 1, 28, 0x60b6dbfc56b0)</td><td></td></tr>
 <tr><td>[none] chmod("/tmp/test_script.sh", 0755...) = 0</td><td></td></tr>
 <tr><td>[none] chmod("/tmp/test_script.sh", 0755...) = 0</td><td></td></tr>
 <tr><td>[none] fopen("/tmp/test_script.sh", "w"...) = 0x60b6dbfc56b0</td><td></td></tr>
