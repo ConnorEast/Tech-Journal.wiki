@@ -1,25 +1,23 @@
 <h2>Lab Setup</h2>
-<pre>
 Install Podman:
-   ~~~ sudo apt install podman
+<pre>   ~~~ sudo apt install podman</pre>
 
 Edit "/etc/containers/registry.conf" and add:
-   ~~~ unqualified-search-registries = ["docker.io"]
+<pre>   ~~~ unqualified-search-registries = ["docker.io"]</pre>
 
 Install python3-pip and podman-compose:
-   ~~~ sudo apt install python3-pip
-   ~~~ pip install podman-compose
+<pre>   ~~~ sudo apt install python3-pip</pre>
+<pre>   ~~~ pip install podman-compose</pre>
 
 Install malware sample using git:
-   ~~~ sudo apt install git
-   ~~~ git clone [INSERT-REPOSITORY]
+<pre>   ~~~ sudo apt install git</pre>
+<pre>   ~~~ git clone [INSERT-REPOSITORY]</pre>
 
 Begin the testing process for the sample
-   ~~~ bash linux_malware_analysis_container samples/test_malware_simulator
+<pre>   ~~~ bash linux_malware_analysis_container samples/test_malware_simulator</pre>
 
 Use the Ltrace command
-   ~~~ ltrace-full samples/test_malware_simulator
-</pre>
+<pre>   ~~~ ltrace-full samples/test_malware_simulator</pre>
 
 <br><hr>
 <img width="796" height="381" alt="image" src="https://github.com/user-attachments/assets/15922b9a-6e2b-45f4-bb29-1a62fb10f8b2" />
