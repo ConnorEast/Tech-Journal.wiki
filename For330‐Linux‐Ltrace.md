@@ -38,14 +38,6 @@ Use the Ltrace command
 <li><b><i>Output</i></b>: This script prints a success message to stdout.</li>
 </ul>
 </td></tr>
-<tr><td>[none] fwrite("@reboot /tmp/test_script.sh\n", 1, 28, 0x60b6dbfc56b0)</td><td>
-<ul>
-<li><b><i>@reboot /tmp/test_script.sh\n</i></b>: The string to be written</li>
-<li><b><i>1</i></b>: The size of each element</li>
-<li><b><i>28</i></b>: The number of items to write</li>
-<li><b><i>0x60b6dbfc56b0</i></b>: File Pointer</li>
-</ul>
-</td></tr>
 <tr><td>[none] chmod("/tmp/test_script.sh", 0755...) = 0</td><td>
 <ul>
 <li><b><i>chmod</i></b>: used to change read write and execute permissions.</li>
@@ -65,43 +57,53 @@ Use the Ltrace command
 <table>
 <img width="880" height="155" alt="image" src="https://github.com/user-attachments/assets/9bcc2fa5-5496-4ccd-bfa3-587c9d0e3189" />
 <table>
-<tr><th></th><th></th></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><th>Lines</th><th>Meaning</th></tr>
+<tr><td>Example 1: fopen("/tmp/.bashrc_test", "W"...)</td><td>
+<ul><li><b><i>fopen</i></b>: Opens a file</li>
+<li><b><i>"/tmp/.bashrc_test"</i></b>: The file to open</li>
+<li><b><i>W</i></b>:The file will be opened with write permissions</li>
+</td></tr>
+<tr><td>fopen("/tmp/.bashrc_test", "W"...) = 0x60b6dbfc56b0</td><td>
+<ul><li><b><i>fopen</i></b>: Opens a file</li>
+<li><b><i>"/tmp/.bashrc_test"</i></b>: The file to open</li>
+<li><b><i>W</i></b>:The file will be opened with write permissions</li>
+<li><b><i>0x60b6dbfc56b0</li>: The file saved location</ul>
+</td></tr>
 <table>
 <img width="881" height="126" alt="image" src="https://github.com/user-attachments/assets/b40fdc89-984f-44b3-b5d3-2b9e59e6bb9c" />
 <table>
-<tr><th></th><th></th></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><th>Lines</th><th>Meaning</th></tr>
+<tr><td>Example 1: fopen("/tmp/.test.service", "W"...)</td><td>
+<ul><li><b><i>fopen</i></b>: Opens a file</li>
+<li><b><i>"/tmp/.test.service"</i></b>: The file to open</li>
+<li><b><i>W</i></b>:The file will be opened with write permissions</li>
+</td></tr>
+<tr><td>fopen("/tmp/.test.service", "W"...) = 0x60b6dbfc56b0</td><td>
+<ul><li><b><i>fopen</i></b>: Opens a file</li>
+<li><b><i>"/tmp/.test.service"</i></b>: The file to open</li>
+<li><b><i>W</i></b>:The file will be opened with write permissions</li>
+<li><b><i>0x60b6dbfc56b0</li>: The file saved location</ul>
+</td></tr>
+<table>
 <table>
 <img width="938" height="141" alt="image" src="https://github.com/user-attachments/assets/9ebf452a-96d6-4612-9191-78bb9321dfef" />
 <table>
-<tr><th></th><th></th></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><th>Lines</th><th>Meaning</th></tr>
+<tr><td>Example 1: fopen("/tmp/crontab_test", "W"...)</td><td>
+<ul><li><b><i>fopen</i></b>: Opens a file</li>
+<li><b><i>"/tmp/crontab_test"</i></b>: The file to open</li>
+<li><b><i>W</i></b>:The file will be opened with write permissions</li>
+</td></tr>
+<tr><td>fopen("/tmp/.test.service", "W"...) = 0x60b6dbfc56b0</td><td>
+<ul><li><b><i>fopen</i></b>: Opens a file</li>
+<li><b><i>"/tmp/crontab_test"</i></b>: The file to open</li>
+<li><b><i>W</i></b>:The file will be opened with write permissions</li>
+<li><b><i>0x60b6dbfc56b0</li>: The file saved location</ul>
+</td></tr>
 <table>
 <img width="889" height="94" alt="image" src="https://github.com/user-attachments/assets/8ecddedc-7581-4bc9-96a0-b8334c8cace5" />
 <table>
-<tr><th></th><th></th></tr>
+<tr><th>Lines</th><th>Meaning</th></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
 <tr><td></td><td></td></tr>
