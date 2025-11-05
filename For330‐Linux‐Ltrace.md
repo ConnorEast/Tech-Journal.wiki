@@ -183,13 +183,13 @@ Use the Ltrace command
 <span>This shows that the "/etc/passwd" file is being read, opened and items are being printed showing access.</span>
 <img width="825" height="229" alt="image" src="https://github.com/user-attachments/assets/1dc30256-055a-455a-bceb-352b83ada42d" /><br>
 <span>This shows that the "/etc/shadow" file is being read, opened and items are being printed showing access.</span>
-<h3>Copy ltrace_behavior file to host</h3>
 
 <h3>Deliverables</h3>
-<img width="370" height="285" alt="image" src="https://github.com/user-attachments/assets/1675b626-92bf-4989-9733-ee0e594ea2cb" />
+<img width="964" height="277" alt="image" src="https://github.com/user-attachments/assets/dc97d7e7-9234-497e-8182-89fe47414f35" />
 <pre>Shows the files which are still present on the system</pre><br><hr>
 
-<h3>Copying file</h3>
+
+<h3>Copy ltrace_behavior file to host</h3>
 <img width="932" height="226" alt="image" src="https://github.com/user-attachments/assets/ea28ea1b-d790-4841-a8ff-59d937c0afaf" />
 <pre>With the box open, select "CNTR + ALT +F3" in order to open a new terminal.</pre>
 <img width="1446" height="331" alt="image" src="https://github.com/user-attachments/assets/694a8a0e-0b43-4ae9-8f42-660970afbed4" />
