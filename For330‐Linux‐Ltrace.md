@@ -54,7 +54,7 @@ Use the Ltrace command
 <li><b><i>0x60b6dbfc56b0</i></b>: The file pointer returned</li>
 </ul>
 </td></tr>
-<table>
+</table>
 <img width="880" height="155" alt="image" src="https://github.com/user-attachments/assets/9bcc2fa5-5496-4ccd-bfa3-587c9d0e3189" />
 <table>
 <tr><th>Lines</th><th>Meaning</th></tr>
@@ -69,7 +69,7 @@ Use the Ltrace command
 <li><b><i>W</i></b>:The file will be opened with write permissions</li>
 <li><b><i>0x60b6dbfc56b0</li>: The file saved location</ul>
 </td></tr>
-<table>
+</table>
 <img width="881" height="126" alt="image" src="https://github.com/user-attachments/assets/b40fdc89-984f-44b3-b5d3-2b9e59e6bb9c" />
 <table>
 <tr><th>Lines</th><th>Meaning</th></tr>
@@ -84,8 +84,7 @@ Use the Ltrace command
 <li><b><i>W</i></b>:The file will be opened with write permissions</li>
 <li><b><i>0x60b6dbfc56b0</li>: The file saved location</ul>
 </td></tr>
-<table>
-<table>
+</table>
 <img width="938" height="141" alt="image" src="https://github.com/user-attachments/assets/9ebf452a-96d6-4612-9191-78bb9321dfef" />
 <table>
 <tr><th>Lines</th><th>Meaning</th></tr>
@@ -100,7 +99,7 @@ Use the Ltrace command
 <li><b><i>W</i></b>:The file will be opened with write permissions</li>
 <li><b><i>0x60b6dbfc56b0</li>: The file saved location</ul>
 </td></tr>
-<table>
+</table>
 <img width="889" height="94" alt="image" src="https://github.com/user-attachments/assets/8ecddedc-7581-4bc9-96a0-b8334c8cace5" />
 <table>
 <tr><th>Lines</th><th>Meaning</th></tr>
@@ -110,7 +109,7 @@ Use the Ltrace command
 <li><b><i>/tmp/temp_data.dat</i></b>: The file being removed.</li>
 <li><b><i>0</i></b>: The returned value indicating success.</li>
 </ul></td></tr>
-<table>
+</table>
 <img width="877" height="153" alt="image" src="https://github.com/user-attachments/assets/5f11b551-6c48-4817-9991-50a3acbbf5e9" />
 <table>
 <tr><th>Lines</th><th>Meaning</th></tr>
@@ -127,12 +126,107 @@ Use the Ltrace command
 <li><b><i>/var/tmp/cache.dat</i></b>: The file being removed.</li>
 <li><b><i>0</i></b>: The returned value indicating success.</li>
 </ul></td></tr>
-<table>
+</table>
 <img width="881" height="457" alt="image" src="https://github.com/user-attachments/assets/9d1d6edf-c742-44c3-ae6b-952f99caf8c2" />
+<table>
+<tr><th>Lines</th><th>Meaning</th></tr>
+<tr><td>[None] fopen("/tmp/test_file", "w"...) = 0x60b6dbfc56b0</td><td>
+<ul>
+<li><b><i>fopen</i></b>: Opens a file</li>
+<li><b><i>/tmp/test_file</i></b>: The file path</li>
+<li><b><i>"w"</i></b>: The mode (write mode, creates or truncates file)</li>
+<li><b><i>0x60b6dbfc56b0</i></b>: The file pointer returned</li>
+</ul></td></tr>
+<tr><td>[None] puts(" [+] File Write: /tmp/test_file"...) = 37</td><td>
+<ul>
+<li><b><i>Output</i></b>: Prints a string to the test_file and returns 37.</li>
+</ul></td></tr>
+<tr><td>[None] access("/tmp/test_file", "0") = 0</td><td>
+<ul>
+<li><b><i>access</i></b>: Checks file accessibility/existence</li>
+<li><b><i>/tmp/test_file</i></b>: The file path to check</li>
+<li><b><i>0</i></b>: Checks if file exists</li>
+<li><b><i>0</i></b>: Returns that the file exists</li>
+</ul></td></tr>
+<tr><td>[None] chmod("/tmp/test_file", "0644"...) = 0</td><td>
+<ul>
+<li><b><i>chmod</i></b>: Changes file permissions</li>
+<li><b><i>/tmp/test_file.txt</i></b>: The file path</li>
+<li><b><i>0644</i></b>: The permission mode (rw-r--r--)</li>
+<li><b><i>0</i></b>: Return value indicating success</li>
+</ul></td></tr>
+<tr><td>[None] rename("/tmp/test_file", "/tmp/test_renamed"...) = 0</td><td>
+<ul>
+<li><b><i>rename</i></b>:Renames/moves a file</li>
+<li><b><i>/tmp/test_file.txt</i></b>: The original file</li>
+<li><b><i>/tmp/test_renamed.tx</i></b>: The file path to the new file</li>
+<li><b><i>0</i></b>: Return value indicating success</li>
+</ul></td></tr>
+</table>
 <img width="902" height="69" alt="image" src="https://github.com/user-attachments/assets/0c93a0c6-51c1-4e4a-909c-40ea29e73ad5" />
+<table>
+<tr><td>[None] rename("/tmp/test_file", "/tmp/test_renamed"...) = 0</td><td>
+<ul>
+<li><b><i>rename</i></b>:Renames/moves a file</li>
+<li><b><i>/tmp/test_file.txt</i></b>: The original file</li>
+<li><b><i>/tmp/test_renamed.tx</i></b>: The file path to the new file</li>
+<li><b><i>0</i></b>: Return value indicating success</li>
+</ul></td></tr>
+</table>
 <img width="855" height="113" alt="image" src="https://github.com/user-attachments/assets/a9a68ca0-aefb-4e78-b72a-f3f37abb75d4" />
+<table>
+<tr><th>Lines</th><th>Meaning</th></tr>
+<tr><td></td><td>
+<ul>
+<tr><td></td><td>
+<ul>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+</ul></td></tr>
+<tr><td></td><td>
+<ul>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+</ul></td></tr>
+<table>
 <img width="649" height="299" alt="image" src="https://github.com/user-attachments/assets/370acebe-2b42-4cd9-a053-9eea269719d9" />
+<table>
+<tr><th>Lines</th><th>Meaning</th></tr>
+<tr><td></td><td>
+<ul>
+<tr><td></td><td>
+<ul>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+</ul></td></tr>
+<tr><td></td><td>
+<ul>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+</ul></td></tr>
+<table>
 <img width="838" height="463" alt="image" src="https://github.com/user-attachments/assets/a03d1e77-a14b-46a1-8379-82c96ddc2068" />
+<table>
+<tr><th>Lines</th><th>Meaning</th></tr>
+<tr><td></td><td>
+<ul>
+<tr><td></td><td>
+<ul>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+</ul></td></tr>
+<tr><td></td><td>
+<ul>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+<li><b><i></i></b>:</li>
+</ul></td></tr>
+<table>
 
 <img width="819" height="387" alt="image" src="https://github.com/user-attachments/assets/26fe5e91-2d59-4ee5-bc5f-43f6731aa2aa" />
 <img width="825" height="229" alt="image" src="https://github.com/user-attachments/assets/1dc30256-055a-455a-bceb-352b83ada42d" />
