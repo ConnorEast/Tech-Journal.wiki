@@ -22,10 +22,69 @@ Use the Ltrace command
 <br><hr>
 <h3>Contents of ltrace_behavior file</h3>
 <img width="996" height="328" alt="image" src="https://github.com/user-attachments/assets/60856b23-c1e9-4189-99da-10cf0dae71de" />
+<table>
+<tr><th>Lines</th><th>Meaning</th></tr>
+<tr><td>Example 1: chmod("/tmp/test_script.sh", 0755...)</td><td></td></tr>
+<tr><td>Example 1: fwrite("@reboot /tmp/test_script.sh\n", 1, 28, 0x60b6dbfc56b0)</td><td></td></tr>
+<tr><td>[none] fopen("/tmp/test_script.sh", "w"...)</td><td></td></tr>
+<tr><td>[none] chmod("/tmp/test_script.sh", 0755...) = 0</td><td></td></tr>
+<tr><td>[none] puts(" [+] Created Executable Script: /tmp/test_script.sh") = 53</td><td></td></tr>
+<tr><td>[none]</td>fwrite("@reboot /tmp/test_script.sh\n", 1, 28, 0x60b6dbfc56b0)<td></td></tr>
+<tr><td>[none] chmod("/tmp/test_script.sh", 0755...) = 0</td><td></td></tr>
+<tr><td>[none] chmod("/tmp/test_script.sh", 0755...) = 0</td><td></td></tr>
+<tr><td>[none] fopen("/tmp/test_script.sh", "w"...) = 0x60b6dbfc56b0</td><td></td></tr>
+<tr><td>[none] chmod("/tmp/test_script.sh", 0755...) = 0</td><td></td></tr>
+<tr><td>[none] fopen("/tmp/test_script.sh", "w"...) = 0x60b6dbfc56b0</td><td></td></tr>
+<tr><td>[none] fopen("/tmp/test_script.sh", "w"...) = 0x60b6dbfc56b0</td><td></td></tr>
+<table>
 <img width="880" height="155" alt="image" src="https://github.com/user-attachments/assets/9bcc2fa5-5496-4ccd-bfa3-587c9d0e3189" />
+<table>
+<tr><th></th><th></th></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<table>
 <img width="881" height="126" alt="image" src="https://github.com/user-attachments/assets/b40fdc89-984f-44b3-b5d3-2b9e59e6bb9c" />
+<table>
+<tr><th></th><th></th></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<table>
 <img width="938" height="141" alt="image" src="https://github.com/user-attachments/assets/9ebf452a-96d6-4612-9191-78bb9321dfef" />
+<table>
+<tr><th></th><th></th></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<table>
 <img width="889" height="94" alt="image" src="https://github.com/user-attachments/assets/8ecddedc-7581-4bc9-96a0-b8334c8cace5" />
+<table>
+<tr><th></th><th></th></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<tr><td></td><td></td></tr>
+<table>
 <img width="877" height="153" alt="image" src="https://github.com/user-attachments/assets/5f11b551-6c48-4817-9991-50a3acbbf5e9" />
 <img width="881" height="457" alt="image" src="https://github.com/user-attachments/assets/9d1d6edf-c742-44c3-ae6b-952f99caf8c2" />
 <img width="902" height="69" alt="image" src="https://github.com/user-attachments/assets/0c93a0c6-51c1-4e4a-909c-40ea29e73ad5" />
