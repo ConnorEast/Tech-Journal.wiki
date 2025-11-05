@@ -24,13 +24,6 @@ Use the Ltrace command
 <img width="996" height="328" alt="image" src="https://github.com/user-attachments/assets/60856b23-c1e9-4189-99da-10cf0dae71de" />
 <table>
 <tr><th>Lines</th><th>Meaning</th></tr>
-<tr><td>Example 1: chmod("/tmp/test_script.sh", 0755...)</td><td>
-<ul>
-<li><b><i>chmod</i></b>: used to change read write and execute permissions.</li>
-<li><b><i>/tmp/test_script.sh</i></b>: The file being changed</li>
-<li><b><i>0755</i></b>Makes the files executable</li>
-</ul>
-</td></tr>
 <tr><td>Example 1: fwrite("@reboot /tmp/test_script.sh\n", 1, 28, 0x60b6dbfc56b0)</td><td>
 <ul>
 <li><b><i>fwrite</i></b>: Writes content to a file/</li>
@@ -38,21 +31,6 @@ Use the Ltrace command
 <li><b><i>1</i></b>: the size of each element/</li>
 <li><b><i>28</i></b>: The number of items to write.</li>
 <li><b><i>0x60b6dbfc56b0</i></b>: The file pointer</li>
-
-</ul>
-</td></tr>
-<tr><td>[none] fopen("/tmp/test_script.sh", "w"...)</td><td>
-<ul>
-<li><b><i>fopen</i></b>:opens a file</li>
-<li><b><i>/tmp/test_script.sh</i></b>: the file to be opened</li>
-<li><b><i>w</i></b>: opens the file in write mode</li>
-</ul>
-</td></tr>
-<tr><td>[none] chmod("/tmp/test_script.sh", 0755...) = 0</td><td>
-<ul>
-<li><b><i>chmod</i></b>: used to change read write and execute permissions.</li>
-<li><b><i>/tmp/test_script.sh</i></b>: the file to be changed</li>
-<li><b><i>0755</i></b>: makes the file executable</li>
 </ul>
 </td></tr>
 <tr><td>[none] puts(" [+] Created Executable Script: /tmp/test_script.sh") = 53</td><td>
@@ -74,38 +52,6 @@ Use the Ltrace command
 <li><b><i>/tmp/test_script.sh</i></b>: The file path</li>
 <li><b><i>0755</i></b>: The permission mode (rwxr-xr-x)</li>
 <li><b><i>0</i></b>: Return value indicating success</li>
-</ul>
-</td></tr>
-<tr><td>[none] chmod("/tmp/test_script.sh", 0755...) = 0</td><td>
-<ul>
-<li><b><i>chmod</i></b>: used to change read write and execute permissions.</li>
-<li><b><i>/tmp/test_script.sh</i></b>: The file path</li>
-<li><b><i>0755</i></b>: The permission mode (rwxr-xr-x)</li>
-<li><b><i>0</i></b>: Return value indicating success</li>
-</ul>
-</td></tr>
-<tr><td>[none] fopen("/tmp/test_script.sh", "w"...) = 0x60b6dbfc56b0</td><td>
-<ul>
-<li><b><i>fopen</i></b>: Opens a file</li>
-<li><b><i>"/tmp/test_script.sh"</i></b>: The file path</li>
-<li><b><i>W</i></b>: opens the file in write mode</li>
-<li><b><i>0x60b6dbfc56b0</i></b>: The file pointer returned</li>
-</ul>
-</td></tr>
-<tr><td>[none] chmod("/tmp/test_script.sh", 0755...) = 0</td><td>
-<ul>
-<li><b><i>chmod</i></b>: used to change read write and execute permissions.</li>
-<li><b><i>/tmp/test_script.sh</i></b>: The file path</li>
-<li><b><i>0755</i></b>: The permission mode (rwxr-xr-x)</li>
-<li><b><i>0</i></b>: Return value indicating success</li>
-</ul>
-</td></tr>
-<tr><td>[none] fopen("/tmp/test_script.sh", "w"...) = 0x60b6dbfc56b0</td><td>
-<ul>
-<li><b><i>fopen</i></b>: Opens a file</li>
-<li><b><i>"/tmp/test_script.sh"</i></b>: The file path</li>
-<li><b><i>W</i></b>: opens the file in write mode</li>
-<li><b><i>0x60b6dbfc56b0</i></b>: The file pointer returned</li>
 </ul>
 </td></tr>
 <tr><td>[none] fopen("/tmp/test_script.sh", "w"...) = 0x60b6dbfc56b0</td><td>
