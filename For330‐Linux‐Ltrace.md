@@ -2,4 +2,12 @@
 <h1>Contents of ltrace_behavior</h1>
 <img width="996" height="328" alt="image" src="https://github.com/user-attachments/assets/60856b23-c1e9-4189-99da-10cf0dae71de" />
 <img width="880" height="155" alt="image" src="https://github.com/user-attachments/assets/9bcc2fa5-5496-4ccd-bfa3-587c9d0e3189" />
+<img width="881" height="126" alt="image" src="https://github.com/user-attachments/assets/b40fdc89-984f-44b3-b5d3-2b9e59e6bb9c" />
+<img width="938" height="141" alt="image" src="https://github.com/user-attachments/assets/9ebf452a-96d6-4612-9191-78bb9321dfef" />
+<img width="889" height="94" alt="image" src="https://github.com/user-attachments/assets/8ecddedc-7581-4bc9-96a0-b8334c8cace5" />
+<img width="877" height="153" alt="image" src="https://github.com/user-attachments/assets/5f11b551-6c48-4817-9991-50a3acbbf5e9" />
+<img width="881" height="457" alt="image" src="https://github.com/user-attachments/assets/9d1d6edf-c742-44c3-ae6b-952f99caf8c2" />
+<img width="902" height="69" alt="image" src="https://github.com/user-attachments/assets/0c93a0c6-51c1-4e4a-909c-40ea29e73ad5" />
+<img width="855" height="113" alt="image" src="https://github.com/user-attachments/assets/a9a68ca0-aefb-4e78-b72a-f3f37abb75d4" />
+
 
