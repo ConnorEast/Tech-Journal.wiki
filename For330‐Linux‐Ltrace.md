@@ -174,7 +174,7 @@ Use the Ltrace command
 </ul></td></tr>
 </table>
 <img width="855" height="113" alt="image" src="https://github.com/user-attachments/assets/a9a68ca0-aefb-4e78-b72a-f3f37abb75d4" /><br>
-<span>The content above shows the creation of an executable /tmp/test_dir/ directory location. It then shows the removal of the folder location.</span>
+<span>The content above shows the creation of an executable /tmp/test_dir/ directory location. It then shows the removal of the folder location.</span><br>
 <img width="649" height="299" alt="image" src="https://github.com/user-attachments/assets/370acebe-2b42-4cd9-a053-9eea269719d9" /><br>
 <span>Shows the changing of permissions of a "/tmp/test_script.sh" file. it then opens it with write permission, puts content in it and allows it to be run at startup in binbash.</span>
 <img width="838" height="463" alt="image" src="https://github.com/user-attachments/assets/a03d1e77-a14b-46a1-8379-82c96ddc2068" /><br>
