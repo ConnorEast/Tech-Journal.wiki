@@ -18,7 +18,7 @@
 
 <h3>Deliverables</h3>
 <img width="370" height="285" alt="image" src="https://github.com/user-attachments/assets/1675b626-92bf-4989-9733-ee0e594ea2cb" />
-<pre>Shows the files which are still present on the system<pre>
+<pre>Shows the files which are still present on the system</pre><br><hr>
 
 <h3>Copying file</h3>
 <img width="932" height="226" alt="image" src="https://github.com/user-attachments/assets/ea28ea1b-d790-4841-a8ff-59d937c0afaf" />
@@ -26,4 +26,4 @@
 <img width="1446" height="331" alt="image" src="https://github.com/user-attachments/assets/694a8a0e-0b43-4ae9-8f42-660970afbed4" />
 <pre>Run the command "podman cp [podmanID]:/tmp/ltrace_analysis/[FILENAME].txt trace_analysis.txt"</pre>
 <img width="1091" height="1065" alt="image" src="https://github.com/user-attachments/assets/6af79a89-3ee5-4182-a223-625cc4c92b63" />
-<pre>cat the file to confirm the output is correct.</pre>
+<pre>cat the file to confirm the output is correct.</pre><br><hr>
