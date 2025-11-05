@@ -104,16 +104,30 @@ Use the Ltrace command
 <img width="889" height="94" alt="image" src="https://github.com/user-attachments/assets/8ecddedc-7581-4bc9-96a0-b8334c8cace5" />
 <table>
 <tr><th>Lines</th><th>Meaning</th></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
-<tr><td></td><td></td></tr>
+<tr><td>[None] unlink("/tmp/temp_data.dat"...) = 0</td><td>
+<ul>
+<li><b><i>unlink</i></b>: Deletes a file from a filesystem.</li>
+<li><b><i>/tmp/temp_data.dat</i></b>: The file being removed.</li>
+<li><b><i>0</i></b>: The returned value indicating success.</li>
+</ul></td></tr>
 <table>
 <img width="877" height="153" alt="image" src="https://github.com/user-attachments/assets/5f11b551-6c48-4817-9991-50a3acbbf5e9" />
+<table>
+<tr><th>Lines</th><th>Meaning</th></tr>
+<tr><td>[None] fopen("/var/tmp/cache.dat", "w"...) = 0x60b6dbfc56b0</td><td>
+<ul>
+<li><b><i>fopen</i></b>: opens a file.</li>
+<li><b><i>/var/tmp/cache.dat</i></b>: The file to be opened</li>
+<li><b><i>W</i></b>: Allows for Write</li>
+<li><b><i>0x60b6dbfc56b0</i></b>: Location of saved data</li>
+</ul></td></tr>
+<tr><td>[None] unlink("/var/tmp/cache.dat"...) = 0</td><td>
+<ul>
+<li><b><i>unlink</i></b>: Deletes a file from a filesystem.</li>
+<li><b><i>/var/tmp/cache.dat</i></b>: The file being removed.</li>
+<li><b><i>0</i></b>: The returned value indicating success.</li>
+</ul></td></tr>
+<table>
 <img width="881" height="457" alt="image" src="https://github.com/user-attachments/assets/9d1d6edf-c742-44c3-ae6b-952f99caf8c2" />
 <img width="902" height="69" alt="image" src="https://github.com/user-attachments/assets/0c93a0c6-51c1-4e4a-909c-40ea29e73ad5" />
 <img width="855" height="113" alt="image" src="https://github.com/user-attachments/assets/a9a68ca0-aefb-4e78-b72a-f3f37abb75d4" />
