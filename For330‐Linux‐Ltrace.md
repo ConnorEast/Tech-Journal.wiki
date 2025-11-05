@@ -21,5 +21,9 @@
 
 
 <h3>Copying file</h3>
-<img width="1457" height="173" alt="image" src="https://github.com/user-attachments/assets/a5f30e75-48cf-45e0-8ec8-fd402bb5e43d" />
-
+<img width="932" height="226" alt="image" src="https://github.com/user-attachments/assets/ea28ea1b-d790-4841-a8ff-59d937c0afaf" />
+<pre>With the box open, select "CNTR + ALT +F3" in order to open a new terminal.</pre>
+<img width="1446" height="331" alt="image" src="https://github.com/user-attachments/assets/694a8a0e-0b43-4ae9-8f42-660970afbed4" />
+<pre>Run the command "podman cp [podmanID]:/tmp/ltrace_analysis/[FILENAME].txt trace_analysis.txt"</pre>
+<img width="1091" height="1065" alt="image" src="https://github.com/user-attachments/assets/6af79a89-3ee5-4182-a223-625cc4c92b63" />
+<pre>cat the file to confirm the output is correct.</pre>
