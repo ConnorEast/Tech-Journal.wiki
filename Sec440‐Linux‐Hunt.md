@@ -31,6 +31,32 @@
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a894781b-b573-4a63-96f8-c802a2713546" /><br><br>
 
 <h3>Existing File Contents:</h3>
+<h5>scvhost.exe</h5>
+<span><i>This is an executable file so the contents can not be viewed normally. Permissions are viewable within the image below.</i></span>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/69fdc7c9-26b5-4b3f-bf21-7ff54e5dcaf4" />
-
-
+<h5>thuglyfe.service</h5>
+<span><i></i></span>
+<h5>thuglyfe.log</h5>
+<span><i></i></span>
+<h5>config.dat</h5>
+<span><i></i></span>
+<h5>network.dat</h5>
+<span><i></i></span>
+<h5>connections.dat</h5>
+<span><i></i></span>
+<h5>userlist.dat</h5>
+<span><i></i></span>
+<h5>accounts.dat</h5>
+<span><i></i></span>
+<h5>services.dat</h5>
+<span><i></i></span>
+<h5>cronjobs.dat</h5>
+<span><i></i></span>
+<h5>startup.dat</h5>
+<span><i></i></span>
+<h5>packages.dat</h5>
+<span><i></i></span>
+<h5>autorun.dat</h5>
+<span><i></i></span>
+<h5>data.txt</h5>
+<span><i></i></span>
