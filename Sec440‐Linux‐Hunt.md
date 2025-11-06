@@ -86,5 +86,7 @@
 <h4>data.txt</h4>
 <span><i>When run within the podman instance it shows Nothing</i></span>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/ebeae58d-1b59-4379-b3ab-dbd5093b2183" />
-
+<hr>
+<h4>ASEFA item proof</h4>
 <span><i></i></span>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/4a0391e1-b208-40ed-ade1-908234e54f7a" />
