@@ -28,4 +28,9 @@
 
 <h5>Copy ltrace_behavior file to host:</h5>
 <pre> podman cp d6386143ff06:/tmp/ltrace_analysis/trace_behavior_20251106_162130.txt trace_analysis.txt</pre>
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a894781b-b573-4a63-96f8-c802a2713546" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a894781b-b573-4a63-96f8-c802a2713546" /><br><br>
+
+<h3>Existing File Contents:</h3>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/69fdc7c9-26b5-4b3f-bf21-7ff54e5dcaf4" />
+
+
