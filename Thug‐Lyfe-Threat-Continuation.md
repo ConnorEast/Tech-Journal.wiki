@@ -1,26 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>THUG.Lyfe Malware Analysis | System Audit Comparison</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+<html >
 <body>
     <header>
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">
-                    <h1>🛡️ THUG.Lyfe Threat Group Investigation</h1>
+ <h3>THUG.Lyfe Threat Group Investigation</h3>
                     <p class="subtitle">System Audit Comparison & Fact Finding</p>
-                </div>
                 <div class="metadata">
                     <p><strong>Course:</strong> FOR 350 - Malware Analysis</p>
                     <p><strong>Author:</strong> Connor East</p>
                     <p><strong>Date:</strong> October 25, 2025</p>
-                </div>
-            </div>
-        </div>
     </header>
 
     <nav class="sticky-nav">
