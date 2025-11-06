@@ -11,7 +11,7 @@
 
 <h5>Install malware sample using git:</h5>
 <pre>   ~~~ sudo apt install git</pre>
-<pre>   ~~~ git clone [[INSERT-REPOSITORY]](https://github.com/thedunston/LinuxContainerAnalysis)</pre>
+<pre>   ~~~ git clone https://github.com/thedunston/LinuxContainerAnalysis</pre>
 
 <h5>Get the malware:</h5>
 <pre> ~~~ wget https://research.cyfidant.com/thuglyfeLinux.zip</pre>
