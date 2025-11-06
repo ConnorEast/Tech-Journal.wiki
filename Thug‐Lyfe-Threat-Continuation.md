@@ -10,8 +10,6 @@
                     <p><strong>Date:</strong> October 25, 2025</p>
     </header>
 
-    <nav class="sticky-nav">
-        <div class="container">
             <ul>
                 <li><a href="#executive-summary">Executive Summary</a></li>
                 <li><a href="#evidence">Original Evidence</a></li>
@@ -22,31 +20,26 @@
         </div>
     </nav>
 
-    <main class="container">
-        <section id="executive-summary" class="section">
+
             <h2>Executive Summary</h2>
-            <div class="summary-box">
+
                 <p>This forensic analysis compares two system audits: a baseline audit (SystemAudit-prior.csv) taken before malware execution and a post-infection audit (SystemAudit.csv) taken after running "thug_simulator.exe". The investigation reveals sophisticated malware behavior combining persistence mechanisms with aggressive anti-forensics techniques designed to conceal the attack.</p>
-            </div>
 
-            <div class="alert alert-critical">
-                <h3>⚠️ Assessment</h3>
+
+                <h3>Assessment</h3>
                 <p>The attack demonstrates <strong>advanced threat actor capabilities</strong> with a clear focus on persistence, privilege escalation, and evidence destruction. The comprehensive anti-forensics measures indicate awareness of digital forensic techniques and deliberate attempts to evade detection and analysis.</p>
-            </div>
 
-            <div class="grid">
-                <div class="card">
+
                     <h3>Known Malware</h3>
-                    <ul class="malware-list">
+                    <ul>
                         <li><code>svchost.exe</code>
                             <span class="hash">MD5: 5207fe630502c3ff2515dd49683c9b2e</span>
                         </li>
                         <li><code>SecurityAdvisory.docm</code></li>
                         <li><code>FrontPage.jpg</code></li>
                     </ul>
-                </div>
 
-                <div class="card">
+
                     <h3>System Activity</h3>
                     <ul>
                         <li><strong>35</strong> recent file shortcuts cleared</li>
@@ -55,12 +48,9 @@
                         <li><strong>2</strong> admin accounts created</li>
                         <li><strong>6</strong> Windows services activated</li>
                     </ul>
-                </div>
-            </div>
+ 
 
-            <div class="card">
                 <h3>Created Files (C:\Users\All Users\*)</h3>
-                <div class="file-grid">
                     <code>account.dat</code>
                     <code>apps.dat</code>
                     <code>autorun.dat</code>
@@ -71,11 +61,8 @@
                     <code>network.dat</code>
                     <code>services.dat</code>
                     <code>userlist.dat</code>
-                </div>
-            </div>
-        </section>
 
-        <section id="evidence" class="section">
+
             <h2>Original Evidence</h2>
             <table class="evidence-table">
                 <thead>
@@ -111,22 +98,14 @@
                     </tr>
                 </tbody>
             </table>
-        </section>
 
-        <section id="findings" class="section">
             <h2>Analysis By Category</h2>
-
-            <div class="finding">
-                <div class="finding-header">
                     <h3>🔧 Windows Services</h3>
                     <span class="badge badge-high">HIGH PRIORITY</span>
-                </div>
                 <p><strong>Items Found:</strong> 7 | <strong>Location:</strong> System Services && Tasks</p>
                 
                 <p>Six Windows services changed from 'Stopped' to 'Running' between audits. While these are legitimate system services, they can be used by malware to hide malicious processes.</p>
 
-                <div class="grid">
-                    <div>
                         <h4>Services Changed:</h4>
                         <ul>
                             <li>Capability Access Manager Service</li>
@@ -136,19 +115,12 @@
                             <li>Windows Backup</li>
                             <li>Windows Modules Installer</li>
                         </ul>
-                    </div>
-                    <div>
                         <h4>Task Created:</h4>
                         <ul>
                             <li><code>WindowsUpdateCheck</code> scheduled task</li>
                         </ul>
-                        <div class="alert alert-warning">
                             <p>This task runs a malicious <code>svchost.exe</code> from:</p>
                             <code>C:\ProgramData\SecurityUpdate\</code>
-                        </div>
-                    </div>
-                </div>
-            </div>
 
             <div class="finding">
                 <div class="finding-header">
