@@ -22,8 +22,8 @@
 ***
 ### Linux Threat Hunt
 
-[to be updated]()
-
+[Linux-ThreatHunt + Podman](https://github.com/ConnorEast/Tech-Journal/wiki/Sec440%E2%80%90Linux%E2%80%90Hunt)
+[Linux-ThreatHunt Base]()
 ***
 ### AD joined hunt
 
