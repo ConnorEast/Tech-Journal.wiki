@@ -29,8 +29,32 @@ unzip thuglyfeLinux.zip  (password is: password)
 cd thuglyfeLinux
 sudo ./thug_simulator
 </pre>
+<hr>
+<h3>Differential of Post and Prior outputs</h3>
+<h4>Creation of super user</h4>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/92275320-ef19-4924-a3d1-0d35f3d45364" />
+<h4>thuglyfe log file</h4>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/90ed216a-7410-4fd3-a915-c72454de70a7" />
+<h4>Creation of the new Service</h4>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/aa255df2-b1d2-4ff3-a72b-a56eeb064add" />
+<h4>SSH Attack evidence</h4>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c48b9de2-16cb-4c0f-80f1-632fb84660d4" />
+ 
 
-<table><tr><th>Prior to Execution</th><th>Post Execution</th></tr>
+
+<h4>.dat files</h4>
+<pre>find / -name "*.dat" -type f -ctime 0 2>/dev/null</pre>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2c6bba9f-2723-44ee-879f-9f773a2b5524" />
+
+
+
+
+
+
+
+
+<br><hr><br><h3>Output of finder.sh post and following execution</h3>
+<table><tr><td>Prior to Execution</td><td>Post Execution</td></tr>
 <tr><td>
 <pre>
 List User Accounts
@@ -1636,10 +1660,4 @@ grep https://research.cyfidant.com /var/log/audit/audit.log
 </pre>
 </td></tr>
 </table>
-<table><tr><th>Differential</th></tr>
-<tr><td>
-
-</td></tr>
-</table>
-
 </body></html>
