@@ -1,6 +1,6 @@
 <!DOCTYPE html><html><head></head><body>
 <h2>finder.sh script</h2>
-<table><tr><td>
+<table><tr><td><pre>
 echo "List User Accounts"
 awk -F: '{print $1}' /etc/passwd | sort
 echo "-------------------------------- Networks opening"
