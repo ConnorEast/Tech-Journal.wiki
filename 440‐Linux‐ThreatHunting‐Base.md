@@ -1,7 +1,6 @@
 <!DOCTYPE html><html><head></head><body>
 <h2>finder.sh script</h2>
 <table><tr><th>
-<pre>
 echo "List User Accounts"
 awk -F: '{print $1}' /etc/passwd | sort
 echo "-------------------------------- Networks opening"
@@ -23,7 +22,6 @@ echo "--------------------------------- suid"
 find / -perm -4000
 echo "--------------------------------- Malicious Commands"
 cat ~/.bash_history
-</pre>
 </th></tr></table>
 
 
