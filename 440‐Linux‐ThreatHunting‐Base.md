@@ -832,12 +832,6 @@ grep https://research.cyfidant.com /var/log/audit/audit.log
 </td>
 <td>
 <pre>
-
-</pre>
-</td></tr>
-</table>
-<table><tr><th>Differential</th></tr>
-<tr><td>
 <pre>
 List User Accounts
 _apt
@@ -1639,6 +1633,12 @@ grep wget /var/log/audit/audit.loc
 grep wget /var/log/audit/audit.log
 grep https://research.cyfidant.com /var/log/audit/audit.log
 </pre>
+</pre>
+</td></tr>
+</table>
+<table><tr><th>Differential</th></tr>
+<tr><td>
+
 </td></tr>
 </table>
 
