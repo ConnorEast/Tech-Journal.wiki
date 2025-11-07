@@ -1,6 +1,6 @@
 <!DOCTYPE html><html><head></head><body>
 <h2>finder.sh script</h2>
-<table><tr><th>
+<table><tr><td>
 <p>echo "List User Accounts"</p>
 <p>awk -F: '{print $1}' /etc/passwd | sort</p>
 <p>echo "-------------------------------- Networks opening"</p>
@@ -22,7 +22,7 @@
 <p>find / -perm -4000</p>
 <p>echo "--------------------------------- Malicious Commands"</p>
 <p>cat ~/.bash_history</p>
-</th></tr></table>
+</td></tr></table>
 
 
 
