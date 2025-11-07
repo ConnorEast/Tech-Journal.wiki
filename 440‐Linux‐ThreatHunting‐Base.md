@@ -33,13 +33,16 @@ sudo ./thug_simulator
 <h3>Differential of Post and Prior outputs</h3>
 <h4>Creation of super user</h4>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/92275320-ef19-4924-a3d1-0d35f3d45364" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bf787849-a071-48f1-a43b-998fa4059572" />
+
 <h4>thuglyfe log file</h4>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/90ed216a-7410-4fd3-a915-c72454de70a7" />
 <h4>Creation of the new Service</h4>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/aa255df2-b1d2-4ff3-a72b-a56eeb064add" />
 <h4>SSH Attack evidence</h4>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/c48b9de2-16cb-4c0f-80f1-632fb84660d4" />
- 
+<h4>Recent access to the user accounts</h4>
+<img width="1050" height="458" alt="image" src="https://github.com/user-attachments/assets/60143dd2-e981-4ae0-b78a-aca9b4059587" />
 
 
 <h4>.dat files</h4>
