@@ -6,5 +6,5 @@
 <h3>LTrace Command:</h3>
 <span>I first ran "bash linux_malware_analysis_container.sh samples/sample1" which opens up a remote podman instance for dynamic analysis</span>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/5593eebf-3005-41e3-ba0a-d7203bb78dea" />
-
-<span></span>
+<br>
+<span>I then ran the Ltrace command</span>
