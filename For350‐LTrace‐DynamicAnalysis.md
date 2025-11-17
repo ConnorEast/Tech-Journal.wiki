@@ -10,7 +10,8 @@
 <br>
 <span>I then ran the Ltrace command</span>
 <img width="801" height="635" alt="image" src="https://github.com/user-attachments/assets/2b8ee6b0-d75a-4b23-8d77-c3296b461256" />
-
+<br>
+<span>I then copied both the output of the raw ltrace output and the behavioral report to my main device. I opened a terminal with "CNTR + ALT +F3" and ran the following command syntax to copy the files "podman cp [podmanID]:/tmp/ltrace_analysis/[FILENAME].txt [FileName].txt"</span>
 
 
 
