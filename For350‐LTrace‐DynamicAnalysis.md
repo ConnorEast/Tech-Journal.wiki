@@ -15,7 +15,18 @@
 ~~~ "podman cp [podmanID]:/tmp/ltrace_analysis/[FILENAME].txt [FileName].txt"</pre>
 <img width="1425" height="131" alt="image" src="https://github.com/user-attachments/assets/a54402ca-2d0e-477b-830a-6251a5101f76" />
 <img width="891" height="148" alt="image" src="https://github.com/user-attachments/assets/f9b73793-4f96-4701-a420-cb0b5d823df3" />
+<br><hr><br>
+<h3>Browmal Testing:</h3>
+<img width="563" height="274" alt="{12226367-F2ED-4EC3-A723-183D8889A119}" src="https://github.com/user-attachments/assets/e042b3aa-8586-4542-b847-b61f7ac98743" />
+<img width="1384" height="828" alt="{A050FD66-6FD6-40EA-8AC9-72DE3A315633}" src="https://github.com/user-attachments/assets/dc5134bc-723c-4cd5-8d19-5c8c41ebeac2" />
+<pre>MD5:
+SHA1:
+Sha256:
+SSDeep:
 
+File Entopy: 6.2642
+Sections: 31
+</pre>
 
 
 
