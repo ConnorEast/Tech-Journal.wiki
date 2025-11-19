@@ -35,8 +35,8 @@
 <b>4.a. "Alerts" page.</b>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/41137146-d6ca-46ef-80e1-18e5675b528d" />
 <br>
-<b>4.b. "Incidents" page</b
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c399454d-d67a-4b03-bc92-c50d785719b9" />
+<b>4.b. "Incidents" page</b>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/019cbc59-a9a4-4cb2-b20c-47b7df03d206" />
 <br>
 <b>4.c. "Log explorer" page
 <img width="100%"  alt="image" src="https://github.com/user-attachments/assets/e874d309-7182-4823-b51f-e36dbd3aa168" />
