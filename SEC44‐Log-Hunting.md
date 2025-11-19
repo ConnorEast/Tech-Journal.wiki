@@ -51,4 +51,7 @@ e. RAM and Disk Usage
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/ae342ac6-a84f-4298-a280-21ce976e203c" />
 
 5. Locate the "Correlation Rules" and then find the Windows rule under "System" for "clearing_windows_event_logs.yml" and take a screenshot.
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/3186920c-4786-4638-8d4b-94bf814e6c16" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/bd4ee9df-1978-4afd-88ac-4801774c5406" />
+
 </article></body>
