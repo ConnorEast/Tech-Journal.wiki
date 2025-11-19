@@ -34,22 +34,22 @@
 3. Provide a link to their GitHub repository.
 <pre>https://github.com/utmstack/UTMStack</pre>
 4. When you login to the demo, take a screenshot of the:
-a. "Alerts" page.
+<b>4.a. "Alerts" page.</b>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/41137146-d6ca-46ef-80e1-18e5675b528d" />
-
-b. "Incidents" page
+<br>
+<b>4.b. "Incidents" page</b
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/c399454d-d67a-4b03-bc92-c50d785719b9" />
-
-c. "Log explorer" page
+<br>
+<b>4.c. "Log explorer" page
 <img width="100%"  alt="image" src="https://github.com/user-attachments/assets/e874d309-7182-4823-b51f-e36dbd3aa168" />
-
-d. "Integrations" page
+<br>
+<b>4.d. "Integrations" page</b>
 <img width="100%"  alt="image" src="https://github.com/user-attachments/assets/b37c1586-dd08-4abf-8aea-543637ae60ee" />
-
-e. RAM and Disk Usage
+<br>
+<b>4.e. RAM and Disk Usage</b>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/f6da6b8b-2724-4b21-b988-442a05e48eb1" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/ae342ac6-a84f-4298-a280-21ce976e203c" />
-
+<br>
 5. Locate the "Correlation Rules" and then find the Windows rule under "System" for "clearing_windows_event_logs.yml" and take a screenshot.
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/3186920c-4786-4638-8d4b-94bf814e6c16" />
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/bd4ee9df-1978-4afd-88ac-4801774c5406" />
