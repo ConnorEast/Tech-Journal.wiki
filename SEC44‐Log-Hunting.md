@@ -11,7 +11,14 @@
 </section>
 <hr>
 <section>
+<h2>Demo Page Setup</h2>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/a9a0578a-21b5-46d0-8ce9-2f8e5e4e0570" />
+
+
+
+<hr>
 <h2>Setup:</h2>
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5b1eb290-b0df-4210-b0d3-aec0e2780099" />
 
 
 
@@ -28,14 +35,20 @@ https://documentation.utmstack.com/v10/Getting%20started/introduction
 
 4. When you login to the demo, take a screenshot of the:
 a. "Alerts" page.
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/41137146-d6ca-46ef-80e1-18e5675b528d" />
 
 b. "Incidents" page
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c399454d-d67a-4b03-bc92-c50d785719b9" />
 
 c. "Log explorer" page
+<img width="100%"  alt="image" src="https://github.com/user-attachments/assets/e874d309-7182-4823-b51f-e36dbd3aa168" />
 
 d. "Integrations" page
+<img width="100%"  alt="image" src="https://github.com/user-attachments/assets/b37c1586-dd08-4abf-8aea-543637ae60ee" />
 
 e. RAM and Disk Usage
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f6da6b8b-2724-4b21-b988-442a05e48eb1" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ae342ac6-a84f-4298-a280-21ce976e203c" />
 
 5. Locate the "Correlation Rules" and then find the Windows rule under "System" for "clearing_windows_event_logs.yml" and take a screenshot.
 </article></body>
