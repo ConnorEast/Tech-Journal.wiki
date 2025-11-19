@@ -28,11 +28,11 @@
 <article>
 <h2>Deliverables:</h2>
 1. Provide the direct link to the documentation for UTMStack.
-https://documentation.utmstack.com/v10/Getting%20started/introduction
+<pre>https://documentation.utmstack.com/v10/Getting%20started/introduction</pre>
 2. Provide a link to the documentation for creating rules with UTMStack.
-
+<pre>https://documentation.utmstack.com/v10/correlation%20rules/customizable_rules</pre>
 3. Provide a link to their GitHub repository.
-
+<pre>https://github.com/utmstack/UTMStack</pre>
 4. When you login to the demo, take a screenshot of the:
 a. "Alerts" page.
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/41137146-d6ca-46ef-80e1-18e5675b528d" />
