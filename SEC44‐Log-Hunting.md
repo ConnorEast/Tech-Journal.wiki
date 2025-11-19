@@ -14,14 +14,12 @@
 <h2>Demo Page Setup</h2>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a9a0578a-21b5-46d0-8ce9-2f8e5e4e0570" />
 
-
-
 <hr>
 <h2>Setup:</h2>
 <img width="100%" alt="image" src="https://github.com/user-attachments/assets/5b1eb290-b0df-4210-b0d3-aec0e2780099" />
-
-
-
+<img width="100%"  alt="image" src="https://github.com/user-attachments/assets/c4575b0f-1b7b-446e-a4c5-604c720b1aee" />
+<img width="100%"  alt="image" src="https://github.com/user-attachments/assets/a312b90f-c13a-4380-b1b2-780d78851537" />
+<pre>It seems like as of now, there are no free trials allowed on the UTMStack downloads page. This account that is being used is my school account and I only just created the account. As such its not an issue with usage or previous downloads. You might be able to install it straight from the github.</pre>
 
 </section>
 <hr>
