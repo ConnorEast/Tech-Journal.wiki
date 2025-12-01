@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html><head></head><body>
+<span>There is no final</span>
 <ul>
 <li>Check for packing, LOLbins [living off the land] within the file, Check Sections (including Read/Write/Execute Permissions) for if they have more than 7 or less than 5 sectors. Check compiler, check first few bytes [MimeType] to see if it matches the file extension, Check strings for DLL Imports and check for embedded content.</li>
 <li>Use yara to search for odd strings/uri's and the quantity of them (http, https,ftp, scp, etc)</li>
