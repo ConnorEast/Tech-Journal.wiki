@@ -12,4 +12,16 @@
 <li>cat a binary? Type "reset"</li>
 <li>Dynamic analysis (use FakeNet-NG) or have it go through tor. Sysinternals can be used [procexp]</li>
 <li></li>
+<br><hr>
+<ul>
+<li>FlareVM</li>
+<li>FakeNG</li>
+<li>Elf File (Normal V Abnormal)</li>
+<li>Noriben (Python program for dynamic malware analysis)</li>
+<li>PDF analysis</li>
+<li>Browmal (upload a word document) or use olevba</li>
+<li>Office Macros (VBA &)</li>
+<li></li>
+
+</ul>
 </body></html>
