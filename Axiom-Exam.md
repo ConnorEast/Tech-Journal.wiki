@@ -51,6 +51,8 @@ Custom --- 1,264
 
 <tr><td></td><td></td></tr>
 
+
+</table>
 <h4>Notes:</h4>
 <ul><li>Decryption uses Fernet</li>
 <pre>--- Disk\Users\Brenda Baldwin\Dropbox\Computer Code\02_Decrypt Files\decryptFiles.txt</pre>
@@ -65,7 +67,6 @@ Custom --- 1,264
 <li></li>
 <li></li>
 </ul>
-</table>
 <br><br>
 <hr>
 <br><br>
