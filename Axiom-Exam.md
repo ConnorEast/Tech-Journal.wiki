@@ -25,7 +25,6 @@ Last Shutdown Date/Time  --- 6/26/2023 6:44:06.000 PM
 User Account  --- bbaldwin
 </pre></td></tr>
 
-<tr><td></td>
 <tr><td>Evidence Source Details <br>
 --- Artifacts Total. </td><td><pre>
 All Evidence --- 458,642
