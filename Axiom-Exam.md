@@ -50,6 +50,21 @@ Custom --- 1,264
 <tr><td></td><td></td></tr>
 
 <tr><td></td><td></td></tr>
+
+<h4>Notes:</h4>
+<ul><li>Decryption uses Fernet</li>
+<pre>--- Disk\Users\Brenda Baldwin\Dropbox\Computer Code\02_Decrypt Files\decryptFiles.txt</pre>
+<li>downloadFiles.txt was set up by steve.burgess [p@55w0rd] [192.168.22.118:38475]</li>
+<pre>--- Disk\Users\Brenda Baldwin\Dropbox\Computer Code\01_Download Files\downloadFiles.txt</pre>
+<li>encryptAndHideFiles.txt creates a hidden path where the folder is hidden using a fernet key</li>
+<pre>--- Disk\Users\Brenda Baldwin\Dropbox\Computer Code\03_Encrypt and Hide Files\encryptAndHideFiles.txt</pre>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+</ul>
 </table>
 <br><br>
 <hr>
