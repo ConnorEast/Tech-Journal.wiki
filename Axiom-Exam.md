@@ -60,7 +60,8 @@ Custom --- 1,264
 <pre>--- Disk\Users\Brenda Baldwin\Dropbox\Computer Code\01_Download Files\downloadFiles.txt</pre>
 <li>encryptAndHideFiles.txt creates a hidden path where the folder is hidden using a fernet key</li>
 <pre>--- Disk\Users\Brenda Baldwin\Dropbox\Computer Code\03_Encrypt and Hide Files\encryptAndHideFiles.txt</pre>
-<li></li>
+<li>AxCrypt-2.1.1636.0-setup.exe is found in the user downloads</li>
+<pre>--- Disk\Users\bbaldwin\Downloads\AxCrypt-2.1.1636.0-setup.exe</pre>
 <li></li>
 <li></li>
 <li></li>
