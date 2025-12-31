@@ -3,7 +3,7 @@
 <h3>Evidence Found</h3>
 <table><tr><th>Evidence</th><th>Operating System</th><th>Data Type</th><th>Size</th></tr>
 <tr><td>Dell Laptop</td><td>Microsoft NTFS</td><td>Microsoft NTFS</td><td>238.47GB</td></tr>
-<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td>Phone</td><td>Apple Iphone</td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td><td></td></tr>
 </table>
 <br><br>
