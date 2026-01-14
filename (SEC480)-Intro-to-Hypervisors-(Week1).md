@@ -6,7 +6,7 @@
 Consider the following (rough estimations for hardware are fine):
 <pre>Hardware:
 
-Server-grade rack-mounted solutions (can use resources from a second hand market like savemyserver, but don't worry about budget or pricing).
+Server-grade rack-mounted solutions.
 RAM & CPU resource needs.
 Consider Intel VT & AMD-V
 SSD vs HDD (and why)
