@@ -25,3 +25,5 @@ Compare options for VM storage
 NFS, iSCSI, direct attached, etc.
 Will there be separate vlans for storage
 Redundancy considerations</pre>
+<br><hr>
+<h3>Hardware</h3>
