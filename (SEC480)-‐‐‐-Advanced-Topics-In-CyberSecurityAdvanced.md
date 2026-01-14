@@ -1,7 +1,6 @@
 <!DOCTYPE html><head></head><body>
 <h3>Classes</h3>
-<hr><br>
-<a href=""> --- Intro to Hypervisors (Week1)</a>
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-Intro-to-Hypervisors-(Week1)"> --- Intro to Hypervisors (Week1)</a>
 <br>
 <a href=""> --- (Week2)</a>
 <br>
