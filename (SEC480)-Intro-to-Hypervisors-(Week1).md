@@ -27,3 +27,12 @@ Will there be separate vlans for storage
 Redundancy considerations</pre>
 <br><hr>
 <h3>Hardware</h3>
+<table><tr><th>Hardware</th><th>Price</th><th>Reasoning</th></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
