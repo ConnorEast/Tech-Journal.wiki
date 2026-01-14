@@ -28,8 +28,18 @@ Redundancy considerations</pre>
 <br><hr>
 <h3>Hardware</h3>
 <table><tr><th>Hardware</th><th>Price</th><th>Reasoning</th></tr>
+<tr><td>2 Dell R430</td><td></td><td></td></tr>
+<tr><td>4GB SSD</td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td></tr>
+</table>
+<h3>Software</h3>
+<table><tr><th>software</th><th>Price</th><th>Reasoning</th></tr>
+<tr><td>Hypervisor 1: Proxmox</td><td></td><td></td></tr>
+<tr><td>Hypervisor 2: Vsphere</td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
 <tr><td></td><td></td><td></td></tr>
