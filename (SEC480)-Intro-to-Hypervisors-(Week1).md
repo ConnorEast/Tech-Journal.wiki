@@ -58,5 +58,36 @@ Redundancy considerations</pre>
 </td></tr>
 </table>
 <table><tr><td>Redundant Storage:<br>
-— 2TB NFS SSD Drives, [Raid 1] (connected between 2 separate hosts for failover; available through proxmox nfs share)</td></tr></table><br><hr>
+— 2TB NFS SSD Drives, [Raid 1] (connected between 2 separate hosts for failover; available through proxmox nfs share)</td></tr></table><hr>
 <h3>Proxmox Vs ESXI Comparison</h3>
+<table><tr><th>Category</th><th>Proxmox</th><th>ESXI</th></tr></table>
+<tr><td>User Friendliness</td>
+<td>User-friendly web interface with strong community support and forums <a href="https://ultahost.com/blog/proxmox-vs-esxi/#:~:text=Proxmox%20is%20cost%2Deffective%20and,invest%20in%20a%20commercial%20solution.">(Ultahost)</a>.</td>
+<td>User-friendly with extensive professional documentation and enterprise support</td></tr>
+<tr><td>Setup Ease</td>
+<td>Steeper learning curve, requires more manual configuration <a href="https://ultahost.com/blog/proxmox-vs-esxi/#:~:text=Proxmox%20is%20cost%2Deffective%20and,invest%20in%20a%20commercial%20solution.">(Ultahost)</a>.</td>
+<td>Streamlined setup process, easier for beginners</td></tr>
+<tr><td>Performance</td>
+<td>Superior IOPS performance - beat ESXi in 56 of 57 tests with 50% performance gains <a href="https://kb.blockbridge.com/technote/proxmox-vs-vmware-nvmetcp/">(blockbridge)</a></td>
+<td>Optimized resource allocation, efficient even under high workloads</td></tr>
+<tr><td>Security</td>
+<td>Strong security but requires regular updates to maintain protection <a href="https://pve.proxmox.com/wiki/Security_Reporting#:~:text=Infrastructure%20Issues,and%20contact%20us%20via%20email">(Wiki)</a></td>
+<td>Strong security with regular automatic updates</td></tr>
+<tr><td>Cost</td>
+<td>Free (Community Edition) <a href="https://learning.oreilly.com/library/view/mastering-proxmox/9781788397605/bc0ef7a1-efb1-4d14-8b94-eaa93643b248.xhtml">(O’Reilly)</a></td>
+<td>Standard: $1,394/CPU/year
+Enterprise Plus: $4,780/CPU/year <a href="https://v2cloud.com/blog/vmware-vsphere-licensing-and-costs">(V2Cloud)</a></td></tr>
+<tr><td>Built In Firewall</td>
+<td>IPTables-based, IPv4/IPv6, cluster-wide rules</td>
+<td>Stateless firewall, IPv4/IPv6, activity logging</td></tr>
+<tr><td>Storage Support</td>
+<td>Local, LVM, NFS, iSCSI, Ceph, GlusterFS, ZFS <a href="https://learning.oreilly.com/library/view/mastering-proxmox/9781788397605/bc0ef7a1-efb1-4d14-8b94-eaa93643b248.xhtml">(O’Reilly)</td>
+<td>VAAI, vSAN, VASA, iSCSI, NFS, multipathing</td></tr>
+<tr><td>Scalability</td>
+<td>Up to 32 nodes, 50,000 VMs per cluster <a href="https://www.veeam.com/blog/proxmox-vs-esxi.html#:~:text=To%20summarize%2C%20ESXi%20provides%20a,and%20configuration%20require%20more%20expertise.">(veeam)</a></td>
+<td>Up to 64 nodes, 8,000 VMs per cluster <a href="https://www.veeam.com/blog/proxmox-vs-esxi.html#:~:text=To%20summarize%2C%20ESXi%20provides%20a,and%20configuration%20require%20more%20expertise.">(veeam)</a></td></tr>
+<tr><td>Best For</td>
+<td>Budget-conscious deployments, native Linux/container support</td>
+<td>Enterprise environments requiring vendor support</td></tr>
+</table><br><hr><h3>Mid-sized Network Design</h3>
+<p>To begin with the network setup, I'd suggest using 2 core switches ([medium](https://medium.com/@ria07473/high-availability-and-redundancy-best-practices-in-ccie-enterprise-network-c6041ae06f16)) for redundancy running at 10GbE speeds with Layer 3 capabilities for handling inter-VLAN routing. These would connect to 4 Dell R720 servers and a few access switches for the employee network. You'd also need an edge firewall at the perimeter for internet access. I’d recommend VLAN segmentation between networks. VLAN 10 could handle Proxmox GUI/ iDRAC access. VLAN 20 would be for external web apps. VLAN 30 could handle file servers. VLAN 40 would be isolated and handle network storage to decrease both network congestion as well as the chance for PII to get out of the network. VLAN 50 would be for vms in development. Finally VLAN 100 for regular employee workstations and office devices. The purpose for Vlan segmentation is to decrease the attack surface present for attackers to target ([infosecinstitute](https://www.infosecinstitute.com/resources/management-compliance-auditing/vlan-network-chapter-5/)). Each R720 should have dual Intel [X710-DA2](https://www.intel.com/content/www/us/en/products/sku/83964/intel-ethernet-converged-network-adapter-x710da2/specifications.html) (10GbE) NICs bonded via LACP for VM traffic (VLANs 10, 20, 30, 50, 100) and another dual 10GbE pair bonded for dedicated storage traffic (VLAN 40 - isolated with no inter-VLAN routing). The onboard 1GbE ports handle management on VLAN 100. Each server connects to both core switches for redundancy and increased bandwidth. All VLANs would be set at switch level [likely cisco].</p>
