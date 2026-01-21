@@ -55,7 +55,44 @@
 <img width="1265" height="353" alt="{EA2CE445-9C80-4A2A-94AE-70FBF9645AF8}" src="https://github.com/user-attachments/assets/75312aaf-a5e6-4cf0-bae9-068a06da2632" />
 <img width="806" height="315" alt="{E195D810-2DDE-4469-92E9-42D4CF75D089}" src="https://github.com/user-attachments/assets/4b21ca2a-9ba7-416b-9587-cca21f5ce371" />
 <img width="632" height="558" alt="{AB3DEC35-14A2-4C64-A573-414F7C20D8D8}" src="https://github.com/user-attachments/assets/5b9a57f1-f91b-489c-8731-6240e1f6814a" />
-
-
+<table><tr><td></td></tr></table><br><hr>
+<h3>Vyos setup</h3>
+<img width="1026" height="776" alt="{F933C007-D09F-43A9-A47A-0D32A9169397}" src="https://github.com/user-attachments/assets/7e76ab43-7331-4aaf-8f0f-11f1fddb67a7" />
+<pre>
+configure
+</pre><br>
+<pre>
+show interfaces
+</pre><br>
+<pre>
+delete interfaces ethernet eth0 hw-id
+</pre><br>
+<pre>
+delete interfaces ethernet eth1 hw-id
+</pre><br>
+<pre>
+commit
+</pre><br>
+<pre>
+save
+</pre><br>
+<pre>
+set interfaces ethernet eth0 address dhcp
+</pre><br>
+<pre>
+set service ssh listen-address 0.0.0.0
+</pre><br>
+<pre>
+commit
+</pre><br>
+<pre>
+save
+</pre><br>
+<pre>
+exit
+</pre><br>
+<pre>
+poweroff
+</pre><br>
 
 </body></html>
