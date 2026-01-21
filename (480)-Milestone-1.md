@@ -38,13 +38,12 @@
 <img width="938" height="593" alt="{CB9E064A-FB61-4ACE-8E0F-A559718FA57B}" src="https://github.com/user-attachments/assets/dbb2d71a-b32c-4c3c-a4df-28dada9e4815" />
 <img width="564" height="194" alt="{C5BB286B-DDF4-4028-BF3E-92ADCC07944C}" src="https://github.com/user-attachments/assets/6de5d990-0733-4ad9-9f0a-a2a547d13d8c" />
 <img width="1267" height="283" alt="{D6975472-0B8D-4CC6-8F67-998B5A5DBDF7}" src="https://github.com/user-attachments/assets/4d6679f1-71fa-4df7-8b8a-592963d82558" />
-
-
-
-
-
-
 <table><tr><td></td></tr></table><br><hr>
+<h3>Install ISOs</h3>
+<img width="1218" height="679" alt="{276B59EB-87D2-4A85-8540-3F1A9E632590}" src="https://github.com/user-attachments/assets/92fea00a-443a-4135-b5de-e73e10f89bb2" />
+<table><tr><td>First Create your isos section</td></tr></table><br><hr>
+<img width="714" height="492" alt="{FFFE0F2F-A2C3-452B-9920-2E2D69C3D541}" src="https://github.com/user-attachments/assets/173a73a3-efc8-4a23-b9d9-ba34588fa5ac" />
+<img width="793" height="314" alt="{290A7280-1798-4CB8-A203-8F3A40D6AD06}" src="https://github.com/user-attachments/assets/a6d23a6d-dbce-420b-b626-0cacb176fd46" />
 
 
 
