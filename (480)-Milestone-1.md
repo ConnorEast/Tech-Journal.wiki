@@ -134,6 +134,7 @@ set nat source rule 10 translation address masquerade
 set system host-name 480-fw
 </pre><br>
 <pre>commit save</pre><br>
-<img width="727" height="292" alt="{0EDFD9EC-D152-4EC0-9D7A-789291931197}" src="https://github.com/user-attachments/assets/5aecff53-1622-4005-b9a6-3d89625d54fc" />
+<img width="723" height="423" alt="{36174682-F6F1-4CB5-9FE0-AB156143E7AD}" src="https://github.com/user-attachments/assets/fa90f2c3-d98a-42e9-8ffa-37131e984c97" />
+<img width="625" height="131" alt="{9DDB491A-ADF5-4CB0-9C2D-BB182EBF2705}" src="https://github.com/user-attachments/assets/844a5f59-eeb1-4097-8ada-ffdf0a127e0f" />
 
 </body></html>
