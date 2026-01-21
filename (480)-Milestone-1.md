@@ -15,7 +15,7 @@
 <img width="100%" src="https://github.com/user-attachments/assets/18519a3a-cbff-421d-90b8-32579c1d911d" />
 <img width="100%" src="https://github.com/user-attachments/assets/510c4c47-92fa-4a8e-bc50-a80cbdf999bd" />
 <img width="100%" src="https://github.com/user-attachments/assets/caad676d-ce9c-4fd6-bc81-55474aa04968" />
-
+<img width="100%" src="https://github.com/user-attachments/assets/23e6c877-13dd-4cbb-a83b-22d491371cc6" />
 <table><tr><td></td></tr></table><br><hr>
 <h3><a href="https://docs.google.com/spreadsheets/d/1l3XGh3CzE91iUslh7hnwOx2Mx2MJijMsYAfMc1RCVd4/edit?gid=0#gid=0">MGMT Network Configuration</a></h3>
 
