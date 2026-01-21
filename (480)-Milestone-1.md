@@ -94,5 +94,24 @@ exit
 <pre>
 poweroff
 </pre><br>
+<pre>
+
+</pre><br>
+<pre>
+
+</pre><br>
+<pre>
+
+</pre><br>
+<pre>
+
+</pre><br>
+<pre>
+
+</pre><br>
+<pre>
+
+</pre><br>
+<img width="727" height="292" alt="{0EDFD9EC-D152-4EC0-9D7A-789291931197}" src="https://github.com/user-attachments/assets/5aecff53-1622-4005-b9a6-3d89625d54fc" />
 
 </body></html>
