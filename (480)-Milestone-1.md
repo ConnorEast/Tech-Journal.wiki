@@ -18,6 +18,16 @@
 <img width="100%" src="https://github.com/user-attachments/assets/23e6c877-13dd-4cbb-a83b-22d491371cc6" />
 <table><tr><td></td></tr></table><br><hr>
 <h3><a href="https://docs.google.com/spreadsheets/d/1l3XGh3CzE91iUslh7hnwOx2Mx2MJijMsYAfMc1RCVd4/edit?gid=0#gid=0">MGMT Network Configuration</a></h3>
+<img width="100%"  src="https://github.com/user-attachments/assets/abc46eab-630e-427f-9555-dbd498f95a3a" />
+<img width="100%"  src="https://github.com/user-attachments/assets/e6cf7e84-a40c-4069-a195-25ec8618a753" />
+<img width="100%"  src="https://github.com/user-attachments/assets/a954d575-021c-4d66-9b62-dc1feb67b06c" />
+<img width="100%"  src="https://github.com/user-attachments/assets/3745a985-e582-434e-b963-6206ed6dbbbb" />
+<img width="100%"  src="https://github.com/user-attachments/assets/55c40364-0aba-4bb9-ba64-caa53658ffeb" />
+<img width="100%" src="https://github.com/user-attachments/assets/707cac19-8fa3-45fc-bcf7-93750c1de155" />
+<table><tr><th>Username</th><th>Password:</th></tr>
+<tr><td>root</td><td>Same as typical except entirely lowercase.</td></tr>
+
+
 
 <table><tr><td></td></tr></table><br><hr>
 <h3>Access ESXI Web Terminal</a></h3>
