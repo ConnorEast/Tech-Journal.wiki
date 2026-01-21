@@ -30,7 +30,19 @@
 
 
 <table><tr><td></td></tr></table><br><hr>
-<h3>Access ESXI Web Terminal</a></h3>
+<h3>Create New Datastore</a></h3>
+<img width="1279" height="309" alt="{387C4A51-06BD-4EAC-967F-8F3626FAA584}" src="https://github.com/user-attachments/assets/baf338b3-8460-495b-ab38-ea554212be7d" />
+<img width="927" height="300" alt="{D301851D-AE64-42DF-8BE5-48DCFD8795FC}" src="https://github.com/user-attachments/assets/93bd58de-e311-4393-b0a7-78e0dc81e1c3" />
+<img width="934" height="320" alt="{5309F806-02D1-4C37-BC0A-AC3859966AB3}" src="https://github.com/user-attachments/assets/d1188845-5380-4d9a-bf13-f7815fe3c0fe" />
+<img width="936" height="593" alt="{C7D2D34C-AC4D-4BB2-9AA5-A299D8FB2BEB}" src="https://github.com/user-attachments/assets/e21bbf80-e60d-4c37-a153-d8c4951ef2fa" />
+<img width="938" height="593" alt="{CB9E064A-FB61-4ACE-8E0F-A559718FA57B}" src="https://github.com/user-attachments/assets/dbb2d71a-b32c-4c3c-a4df-28dada9e4815" />
+<img width="564" height="194" alt="{C5BB286B-DDF4-4028-BF3E-92ADCC07944C}" src="https://github.com/user-attachments/assets/6de5d990-0733-4ad9-9f0a-a2a547d13d8c" />
+<img width="1267" height="283" alt="{D6975472-0B8D-4CC6-8F67-998B5A5DBDF7}" src="https://github.com/user-attachments/assets/4d6679f1-71fa-4df7-8b8a-592963d82558" />
+
+
+
+
+
 
 <table><tr><td></td></tr></table><br><hr>
 
