@@ -45,7 +45,16 @@
 <img width="714" height="492" alt="{FFFE0F2F-A2C3-452B-9920-2E2D69C3D541}" src="https://github.com/user-attachments/assets/173a73a3-efc8-4a23-b9d9-ba34588fa5ac" />
 <img width="793" height="314" alt="{290A7280-1798-4CB8-A203-8F3A40D6AD06}" src="https://github.com/user-attachments/assets/a6d23a6d-dbce-420b-b626-0cacb176fd46" />
 <img width="1109" height="139" alt="{919C4B46-2EA2-4C22-B02A-E0F23B8A2EE9}" src="https://github.com/user-attachments/assets/53190562-bc5f-4696-9534-0ae71f368423" />
-
+<img width="1024" height="495" alt="{C98F0240-0B30-43DA-B48F-2ABCBC21B54A}" src="https://github.com/user-attachments/assets/090a7cd7-6dee-4bd0-adad-71ecbed654cc" />
+<table><tr><td></td></tr></table><br><hr>
+<h3>VM Creation</h3>
+<img width="1276" height="372" alt="{AB612918-7C77-4CE1-8B22-348F57C6DEFD}" src="https://github.com/user-attachments/assets/6eac133c-f33b-4cf0-8a28-4eb300befe16" />
+<img width="937" height="401" alt="{4804BF08-FF74-48EF-B226-518ABC0BE7FB}" src="https://github.com/user-attachments/assets/47543697-dd4d-4e9c-ac44-6fc26c999465" />
+<img width="930" height="591" alt="{3086F1D6-C30F-47BC-9349-0AE9C481B9F3}" src="https://github.com/user-attachments/assets/d0cc1e89-e2c0-4c99-8b5f-c0bce3f81136" />
+<h3>Virtual Network Creation</h3>
+<img width="1265" height="353" alt="{EA2CE445-9C80-4A2A-94AE-70FBF9645AF8}" src="https://github.com/user-attachments/assets/75312aaf-a5e6-4cf0-bae9-068a06da2632" />
+<img width="806" height="315" alt="{E195D810-2DDE-4469-92E9-42D4CF75D089}" src="https://github.com/user-attachments/assets/4b21ca2a-9ba7-416b-9587-cca21f5ce371" />
+<img width="632" height="558" alt="{AB3DEC35-14A2-4C64-A573-414F7C20D8D8}" src="https://github.com/user-attachments/assets/5b9a57f1-f91b-489c-8731-6240e1f6814a" />
 
 
 
