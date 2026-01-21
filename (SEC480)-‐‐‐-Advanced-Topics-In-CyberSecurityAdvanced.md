@@ -2,7 +2,7 @@
 <h3>Classes</h3>
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-Intro-to-Hypervisors-(Week1)"> --- Intro to Hypervisors (Week1)</a>
 <br>
-<a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-Installing-ESXI---Notes(Week2)"> --- Week 2 Notes (Week2)</a>
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-Installing-ESXI---Notes(Week2)"> --- Week 2 Notes (Week2)</a><br>
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(480)-Milestone-1"> --- Week 2 Milestone 1</a>
 <br>
 <a href=""> --- (Week3)</a>
