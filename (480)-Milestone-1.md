@@ -77,9 +77,6 @@ commit
 save
 </pre><br>
 <pre>
-set interfaces ethernet eth0 address dhcp
-</pre><br>
-<pre>
 set service ssh listen-address 0.0.0.0
 </pre><br>
 <pre>
@@ -95,23 +92,48 @@ exit
 poweroff
 </pre><br>
 <pre>
-
+set interfaces ethernet eth0 address 192.168.3.17/24
 </pre><br>
 <pre>
-
+set protocols static route 0.0.0.0/0 next-hop 192.168.3.250
 </pre><br>
 <pre>
-
+set interfaces ethernet eth0 description ClassGW
 </pre><br>
 <pre>
-
+set interfaces ethernet eth1 description CyberLab
 </pre><br>
 <pre>
-
+set interfaces ethernet eth1 address 10.0.17.2/24 
 </pre><br>
 <pre>
-
+set system name-server 192.168.4.4
 </pre><br>
+<pre>
+set system name-server 192.168.4.5
+</pre><br>
+<pre>
+set service dns forwarding listen-address 10.0.17.2
+</pre><br>
+<pre>
+set service dns forwarding allow-from 10.0.17.0/24
+</pre><br>
+<pre>
+set service dns forwarding system
+</pre><br>
+<pre>
+set nat source rule 10 source address 10.0.17.0/24
+</pre><br>
+<pre>
+set nat source rule 10 outbound-interface eth0
+</pre><br>
+<pre>
+set nat source rule 10 translation address masquerade
+</pre><br>
+<pre>
+set system host-name 480-fw
+</pre><br>
+<pre>commit save</pre><br>
 <img width="727" height="292" alt="{0EDFD9EC-D152-4EC0-9D7A-789291931197}" src="https://github.com/user-attachments/assets/5aecff53-1622-4005-b9a6-3d89625d54fc" />
 
 </body></html>
