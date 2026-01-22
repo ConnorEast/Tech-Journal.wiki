@@ -38,16 +38,16 @@
 <img width="938" height="593" alt="{CB9E064A-FB61-4ACE-8E0F-A559718FA57B}" src="https://github.com/user-attachments/assets/dbb2d71a-b32c-4c3c-a4df-28dada9e4815" />
 <img width="564" height="194" alt="{C5BB286B-DDF4-4028-BF3E-92ADCC07944C}" src="https://github.com/user-attachments/assets/6de5d990-0733-4ad9-9f0a-a2a547d13d8c" />
 <img width="1267" height="283" alt="{D6975472-0B8D-4CC6-8F67-998B5A5DBDF7}" src="https://github.com/user-attachments/assets/4d6679f1-71fa-4df7-8b8a-592963d82558" />
-<table><tr><td></td></tr></table><br><hr>
+<table><tr><td>I went to "storage > New Datastore" and used the base VMFS datastore creation and the 900GB drive as storage. There were no issues of vm usage as I had to completely wipe the server previously.</td></tr></table><br><hr>
 <h3>Install ISOs</h3>
 <img width="1218" height="679" alt="{276B59EB-87D2-4A85-8540-3F1A9E632590}" src="https://github.com/user-attachments/assets/92fea00a-443a-4135-b5de-e73e10f89bb2" />
-<table><tr><td>First Create your isos section</td></tr></table><br><hr>
+<table><tr><td>First Create your isos section as seen above</td></tr></table>
 <img width="714" height="492" alt="{FFFE0F2F-A2C3-452B-9920-2E2D69C3D541}" src="https://github.com/user-attachments/assets/173a73a3-efc8-4a23-b9d9-ba34588fa5ac" />
 <img width="793" height="314" alt="{290A7280-1798-4CB8-A203-8F3A40D6AD06}" src="https://github.com/user-attachments/assets/a6d23a6d-dbce-420b-b626-0cacb176fd46" />
 <img width="1109" height="139" alt="{919C4B46-2EA2-4C22-B02A-E0F23B8A2EE9}" src="https://github.com/user-attachments/assets/53190562-bc5f-4696-9534-0ae71f368423" />
 <img width="1024" height="495" alt="{C98F0240-0B30-43DA-B48F-2ABCBC21B54A}" src="https://github.com/user-attachments/assets/090a7cd7-6dee-4bd0-adad-71ecbed654cc" />
-<table><tr><td></td></tr></table><br><hr>
-<h3>VM Creation</h3>
+<table><tr><td>I used the SCP command to transfer all of my files too the server. This decreased the wait time required for installation as no secondary medium [gui] was required.</td></tr></table><br><hr>
+<h3>Firewall Creation</h3>
 <img width="1276" height="372" alt="{AB612918-7C77-4CE1-8B22-348F57C6DEFD}" src="https://github.com/user-attachments/assets/6eac133c-f33b-4cf0-8a28-4eb300befe16" />
 <img width="937" height="401" alt="{4804BF08-FF74-48EF-B226-518ABC0BE7FB}" src="https://github.com/user-attachments/assets/47543697-dd4d-4e9c-ac44-6fc26c999465" />
 <img width="930" height="591" alt="{3086F1D6-C30F-47BC-9349-0AE9C481B9F3}" src="https://github.com/user-attachments/assets/d0cc1e89-e2c0-4c99-8b5f-c0bce3f81136" />
@@ -55,9 +55,10 @@
 <img width="1265" height="353" alt="{EA2CE445-9C80-4A2A-94AE-70FBF9645AF8}" src="https://github.com/user-attachments/assets/75312aaf-a5e6-4cf0-bae9-068a06da2632" />
 <img width="806" height="315" alt="{E195D810-2DDE-4469-92E9-42D4CF75D089}" src="https://github.com/user-attachments/assets/4b21ca2a-9ba7-416b-9587-cca21f5ce371" />
 <img width="632" height="558" alt="{AB3DEC35-14A2-4C64-A573-414F7C20D8D8}" src="https://github.com/user-attachments/assets/5b9a57f1-f91b-489c-8731-6240e1f6814a" />
-<table><tr><td></td></tr></table><br><hr>
+<table><tr><td>The pictures are self explanatory. I created a vyos firewall on the 480-internal network and connected it to the external class net as well.</td></tr></table><br><hr>
 <h3>Vyos setup</h3>
 <img width="1026" height="776" alt="{F933C007-D09F-43A9-A47A-0D32A9169397}" src="https://github.com/user-attachments/assets/7e76ab43-7331-4aaf-8f0f-11f1fddb67a7" />
+<table><tr><td>Below are the commands used for Vyos setup</td></tr></table><br>
 <pre>
 configure
 </pre><br>
@@ -136,7 +137,7 @@ set system host-name 480-fw
 <pre>commit save</pre><br>
 <img width="723" height="423" alt="{36174682-F6F1-4CB5-9FE0-AB156143E7AD}" src="https://github.com/user-attachments/assets/fa90f2c3-d98a-42e9-8ffa-37131e984c97" />
 <img width="625" height="131" alt="{9DDB491A-ADF5-4CB0-9C2D-BB182EBF2705}" src="https://github.com/user-attachments/assets/844a5f59-eeb1-4097-8ada-ffdf0a127e0f" />
-<table><tr><td></td></tr></table><br><hr>
+<table><tr><td>The images show proper connectivity.</td></tr></table><br><hr>
 <h3>Creating Xubuntu-Wan</h3>
 <img width="1268" height="822" alt="{ACA270BA-4382-4274-8EE1-76CCA4E21DDE}" src="https://github.com/user-attachments/assets/eb1626ab-4749-4f05-b55c-6e06fd15fa75" />
 <img width="1008" height="660" alt="{A4E65667-D19F-4C33-822D-20281B744CBF}" src="https://github.com/user-attachments/assets/9bc0f6db-0bcf-4019-bb76-a293c0a83e93" />
