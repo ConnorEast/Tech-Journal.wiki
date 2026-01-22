@@ -136,5 +136,11 @@ set system host-name 480-fw
 <pre>commit save</pre><br>
 <img width="723" height="423" alt="{36174682-F6F1-4CB5-9FE0-AB156143E7AD}" src="https://github.com/user-attachments/assets/fa90f2c3-d98a-42e9-8ffa-37131e984c97" />
 <img width="625" height="131" alt="{9DDB491A-ADF5-4CB0-9C2D-BB182EBF2705}" src="https://github.com/user-attachments/assets/844a5f59-eeb1-4097-8ada-ffdf0a127e0f" />
+<table><tr><td></td></tr></table><br><hr>
+<h3>Creating Xubuntu-Wan</h3>
+<img width="1268" height="822" alt="{ACA270BA-4382-4274-8EE1-76CCA4E21DDE}" src="https://github.com/user-attachments/assets/eb1626ab-4749-4f05-b55c-6e06fd15fa75" />
+<img width="1008" height="660" alt="{A4E65667-D19F-4C33-822D-20281B744CBF}" src="https://github.com/user-attachments/assets/9bc0f6db-0bcf-4019-bb76-a293c0a83e93" />
+
+
 
 </body></html>
