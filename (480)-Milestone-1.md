@@ -141,7 +141,17 @@ set system host-name 480-fw
 <h3>Creating Xubuntu-Wan</h3>
 <img width="1268" height="822" alt="{ACA270BA-4382-4274-8EE1-76CCA4E21DDE}" src="https://github.com/user-attachments/assets/eb1626ab-4749-4f05-b55c-6e06fd15fa75" />
 <img width="1008" height="660" alt="{A4E65667-D19F-4C33-822D-20281B744CBF}" src="https://github.com/user-attachments/assets/9bc0f6db-0bcf-4019-bb76-a293c0a83e93" />
+<img width="1006" height="662" alt="{07080973-A897-4F95-88B6-83A482DD852F}" src="https://github.com/user-attachments/assets/281fb84b-9ddd-4b8f-b9a9-084676ecd4f7" />
+<img width="1007" height="651" alt="{2FA17AB6-9512-4660-907A-EF4FAFA9C5A4}" src="https://github.com/user-attachments/assets/203bb2f6-86dc-47ac-8784-52d967724abc" />
+<img width="524" height="405" alt="{F7D48E87-4A8F-4DB0-A8BB-808EC3C8F34A}" src="https://github.com/user-attachments/assets/b4a80518-f2b1-4d22-9981-785d9bbdc907" />
+<img width="1215" height="768" alt="{66D32CE4-6DC7-49E5-9133-C6A4A136D8C0}" src="https://github.com/user-attachments/assets/b63c371a-6b1e-4609-b79f-827382b08304" />
+<table><tr><td>VM has full accessibility</td></tr></table><br><hr>
 
+<h2>Deliverables</h2>
+<p>traceroute</p>
+<img width="523" height="147" alt="{A563D517-A39D-4370-AB2E-EFDAFA486590}" src="https://github.com/user-attachments/assets/f7bd7f17-8828-4cad-8302-1355bba23e48" />
+<p>named user</p>
+<img width="344" height="113" alt="{17BBAEE9-31DC-4C64-BB7D-9470460BBD81}" src="https://github.com/user-attachments/assets/d4e5f6cb-120a-4f2f-a62c-39457689bf6e" />
 
 
 </body></html>
