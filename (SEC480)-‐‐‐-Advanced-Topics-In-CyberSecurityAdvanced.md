@@ -4,6 +4,7 @@
 <br>
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-Installing-ESXI---Notes(Week2)"> --- Week 2 Notes (Week2)</a><br>
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(480)-Milestone-1"> --- Week 2 Milestone 1</a>
+<a href="https://youtu.be/B3cmerYA3n8"> --- Milestone Confirmation Video </a>
 <br>
 <a href=""> --- (Week3)</a>
 <br>
