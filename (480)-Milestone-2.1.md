@@ -46,9 +46,24 @@ Change the segment to 480-WAN give it an ip of 10.0.17.4/24 and a hostname of dc
 Do remember to rename the computer before installing the forest if you didn't set it already.
 Complete configuration using powershell/ssh from xubuntu-wan
 <img width="851" height="326" alt="{E2078A9A-B2E9-4A5D-80C9-439D95332673}" src="https://github.com/user-attachments/assets/1aa510fc-9a57-4837-b979-3b0c993978a9" />
+<br>
+<h4>install adds (yourname.local)</h4>
+<pre>
+Install-WindowsFeature -name AD-Domain-Services -IncludeManagementTools
+Import-Module ADDSDeployment
+Install-ADDSForest -DomainName "east.local" -InstallDns
+Add-DnsServerPrimaryZone -NetworkID "10.0.17.0/24" -ReplicationScope "Forest"
+Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "east.local" -IPv4Address "10.0.17.3"
+Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "east.local" -IPv4Address "10.0.17.2"
+Add-DnsServerResourceRecordA -Name "dc1" -ZoneName "east.local" -IPv4Address "10.0.17.4"
+Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "east.local" -IPv4Address "10.0.17.100"
 
-Document all commands in your tech journal!
-install adds (yourname.local)
+</pre>
+<img width="614" height="256" alt="{01AEE49A-5533-432E-884D-39709E885762}" src="https://github.com/user-attachments/assets/b0a986fc-5235-436a-b21a-e3e3a99ccbca" />
+<img width="619" height="231" alt="{DA5B7C68-C253-45F9-97BA-D6C798D901CD}" src="https://github.com/user-attachments/assets/4fa69fa3-f80b-4d77-a0f9-8532d4b9683b" />
+<img width="602" height="424" alt="{1C051433-66DE-4F84-ACD3-EE0F257B9595}" src="https://github.com/user-attachments/assets/d9136f89-c275-444b-852d-b94cd2bce238" />
+
+
 install dns
 create A and PTR entries for 
 vcenter.yourname.local at 10.0.17.3
