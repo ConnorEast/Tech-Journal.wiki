@@ -1,8 +1,11 @@
-Installing Win Server 2019:
-Pull ISO to your datastore on ESXI
-ISOs: X:\ISOs\S25\SYS480
-Create new VM - 2cpu 4gb RAM, 90gb HDD, Network adapter on VMNet for now
-SELECT THIN PROVISION
+<!DOCTYPE html><html><head></head><body>
+<h3>Installing Win Server 2019:</h3>
+<ul><li>Install ISO. ---- ISOs: X:\ISOs\S25\SYS480</li>
+<li>Create new VM - 2cpu 4gb RAM, 90gb HDD [thin provision], Network adapter on VMNet for now</li>
+</ul>
+<img width="942" height="591" alt="{C0AB6B22-7DB4-4B02-B77A-5DADE918D961}" src="https://github.com/user-attachments/assets/95bcbe80-2cc6-4610-be29-82571a572840" />
+<img width="1274" height="901" alt="{90E133C6-6F8C-44B2-BF5F-D221EA5FC622}" src="https://github.com/user-attachments/assets/50f82ac3-91d0-4203-911e-92bd0a32164c" />
+
 4gb sounds low, but we will be mostly just interfacing via SSH after install, you can always change these settings later on if it gets laggy
 Standard - Desktop Experience
 Don’t set the admin password yet
@@ -54,3 +57,4 @@ create a dhcp scope from 10.0.17.101-150
 router should be 10.0.17.2
 dns server should be 10.0.17.4
 make sure to create a named domain admin (yourname-adm.yourlastname.local)
+</body>
