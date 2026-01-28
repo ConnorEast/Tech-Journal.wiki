@@ -19,6 +19,7 @@ This may take up to an hour! Go get some coffee and clean up Tech Journals</li><
 Install VMware tools
 Right click in host console, guest OS - install vmware tools, this mounts to VM, then run in OS
 Typical is fine
+<img width="613" height="419" alt="{3DFF445B-343D-4B67-856D-55642EFC54B7}" src="https://github.com/user-attachments/assets/0f3dd0eb-53b4-47fc-9e43-95a8ea767305" />
 
 
 After you have installed all updates, VMWare tools, and restarted, then pull down the following Sysprep script: Sysprep script link: https://tinyurl.com/480sysprep 
@@ -28,8 +29,12 @@ Some lines are commented, uncomment them before running
 When you reach the following command, stop and reboot ‘C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml’
 When run, you may encounter a pop-up saying ‘sysprep tool is already running’, if so reboot again and run that sysprep command again manually
 Once you are booting into a normal windows login screen and can no longer enter audit mode, your sysprep has completed
+<img width="636" height="497" alt="{4AEFB6D4-C6DD-412C-A63E-AE4F096EB584}" src="https://github.com/user-attachments/assets/ea9df0d1-f01b-4b24-8e86-40f975ef272a" />
+
 Finally, shut down and remove the CD/ISO from the VM in VM settings in ESXI
 Make sure you’re VM is powered off and take a snapshot, name it ‘Base’
+<img width="476" height="358" alt="{8B661A91-2815-4FA1-A774-9EA13B1A0C61}" src="https://github.com/user-attachments/assets/919faf2c-ed62-45f0-9b86-690d8304968b" />
+
 
 You’re done! You now have a clean snapshot of a Windows Server 19 we will use in future labs. You will also continue to use the VM now to set up your DC1, but having that clean snapshot is crucial, especially for future deployment/provisioning labs. Hold on to that clean snapshot, but moving forward we will continue with this VM as normal for setting up AD.
 
@@ -40,6 +45,8 @@ Add the Administrative user password
 Change the segment to 480-WAN give it an ip of 10.0.17.4/24 and a hostname of dc1, you will want DNS and Gateway pointing to vyos:10.0.17.2 initially
 Do remember to rename the computer before installing the forest if you didn't set it already.
 Complete configuration using powershell/ssh from xubuntu-wan
+<img width="851" height="326" alt="{E2078A9A-B2E9-4A5D-80C9-439D95332673}" src="https://github.com/user-attachments/assets/1aa510fc-9a57-4837-b979-3b0c993978a9" />
+
 Document all commands in your tech journal!
 install adds (yourname.local)
 install dns
