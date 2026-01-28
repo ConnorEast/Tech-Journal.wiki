@@ -5,18 +5,16 @@
 </ul>
 <img width="942" height="591" alt="{C0AB6B22-7DB4-4B02-B77A-5DADE918D961}" src="https://github.com/user-attachments/assets/95bcbe80-2cc6-4610-be29-82571a572840" />
 <img width="1274" height="901" alt="{90E133C6-6F8C-44B2-BF5F-D221EA5FC622}" src="https://github.com/user-attachments/assets/50f82ac3-91d0-4203-911e-92bd0a32164c" />
-
-4gb sounds low, but we will be mostly just interfacing via SSH after install, you can always change these settings later on if it gets laggy
-Standard - Desktop Experience
-Don’t set the admin password yet
-On the screen where you are prompted to set an admin password, use CTRL+SHIFT+F3 to enter audit mode
-Do NOT touch the small open dialogue (‘system preparation tool) for now
-Open Powershell, enter ‘sconfig’
-Select 5: Change to manual windows updates
-Select 9: Change timezone to Eastern
-Select 6: Install updates - ALL (you will need an internet connection, or it will say ‘no applicable updates’)
+<pre>Installation must be Desktop Experience Standard</pre>
+<ul><li>Enter Audit mode [CTRL+SHIFT+F3] when asked for admin password</li>
+<li>Open Powershell, enter ‘sconfig’</li>
+<li>Select 5: Change to manual windows updates</li>
+<li>Select 9: Change timezone to Eastern</li>
+<li>Select 6: Install updates - ALL (you will need an internet connection, or it will say ‘no applicable updates’)
 This is going to take multiple reboots, continue rebooting, searching for more updates and installing until no more updates are found!
-This may take up to an hour! Go get some coffee and clean up Tech Journals
+This may take up to an hour! Go get some coffee and clean up Tech Journals</li></ul>
+<img width="1021" height="737" alt="{6A06BB20-AD86-469F-BE6A-6962EEFA3D1E}" src="https://github.com/user-attachments/assets/f658c54b-6a56-44cd-bcdd-ba26a10a26ff" />
+
 
 Install VMware tools
 Right click in host console, guest OS - install vmware tools, this mounts to VM, then run in OS
