@@ -6,7 +6,7 @@
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(480)-Milestone-1"> --- Milestone 1 (Week 2)</a><br>
 <a href="https://youtu.be/B3cmerYA3n8"> --- Milestone Confirmation Video </a>
 <br>
-<a href="https://github.com/ConnorEast/Tech-Journal/wiki/(480)-Milestone-2.1"> --- Milestone 2.1 (Week3)</a>
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/(480)-Milestone-2.1"> --- Milestone 2.1 (Week3)</a><br>
 <a href=""> --- Milestone 2.2 (Week3)</a>
 <br>
 <a href=""> --- (Week4)</a>
