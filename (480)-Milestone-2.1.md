@@ -65,12 +65,25 @@ Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "east.local" -IPv4Add
 
 
 install dns
-create A and PTR entries for 
+<ul>
+<li>create A and PTR entries for 
 vcenter.yourname.local at 10.0.17.3
 480-fw as 10.0.17.2
 xubuntu-wan at 10.0.17.100
-dc1 (just PTR needs to be added) at 10.0.17.4
+dc1 (just PTR needs to be added) at 10.0.17.4</li></ul>
+<pre>Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "east.local" -IPv4Address "10.0.17.3" -CreatePtr
+Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "east.local" -IPv4Address "10.0.17.2" -CreatePtr
+Add-DnsServerResourceRecordA -Name "dc1" -ZoneName "east.local" -IPv4Address "10.0.17.4" -CreatePtr
+Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "east.local" -IPv4Address "10.0.17.100" -CreatePtr</pre>
 enable remote desktop via powershell
+
+<img width="647" height="374" alt="image" src="https://github.com/user-attachments/assets/f2beba83-e2a4-4cb2-896b-f0d43074963b" />
+<pre>
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections" -Value 0
+Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp' -Name "UserAuthentication" -Value 0
+Get-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections"
+</pre>
 install dhcp services
 this is a good [reference](https://medium.com/@droidmlwr/install-ad-ds-dns-and-dhcp-using-powershell-on-windows-server-2016-ac331e5988a7)
 create a dhcp scope from 10.0.17.101-150
