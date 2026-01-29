@@ -89,5 +89,19 @@ this is a good [reference](https://medium.com/@droidmlwr/install-ad-ds-dns-and-d
 create a dhcp scope from 10.0.17.101-150
 router should be 10.0.17.2
 dns server should be 10.0.17.4
+<img width="652" height="156" alt="image" src="https://github.com/user-attachments/assets/91762a23-de38-45b2-89f7-8cc62b07889d" />
+<img width="656" height="153" alt="image" src="https://github.com/user-attachments/assets/2ecfba6d-2e4f-4e05-b4ff-15c8d2464175" />
+<img width="659" height="134" alt="image" src="https://github.com/user-attachments/assets/a9f71c6d-f68d-4ffb-8cbb-5cc6d3d04309" />
+<img width="647" height="106" alt="image" src="https://github.com/user-attachments/assets/e4325c47-ba79-4879-b406-8d9df44c2ad8" />
+
+<pre>
+Add-DhcpServerv4Scope -Name "East Network" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -Router 10.0.17.2
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -DnsServer 10.0.17.4
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -DnsDomain "east.local"
+</pre>
 make sure to create a named domain admin (yourname-adm.yourlastname.local)
+<pre>New-ADUser -Name "connor.east-adm" -SamAccountName "connor.east-adm" -UserPrincipalName "yourname-adm@east.local" -AccountPassword (ConvertTo-SecureString "[insertpass]" -AsPlainText -Force) -Enabled $true -PasswordNeverExpires $true
+Add-ADGroupMember -Identity "Domain Admins" -Members "yourname-adm"</pre>
+<img width="653" height="592" alt="image" src="https://github.com/user-attachments/assets/125454a4-7582-443f-b22a-e6b6dd222d34" />
 </body>
