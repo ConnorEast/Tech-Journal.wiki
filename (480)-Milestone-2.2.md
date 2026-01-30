@@ -3,7 +3,11 @@
 <img width="1674" height="218" alt="image" src="https://github.com/user-attachments/assets/d9987c9e-2db8-4c9e-a0f1-7fbdff4edc77" />
 <pre>Install "Mount installer to live Xubuntu-wan box"</pre>
 <img width="793" height="613" alt="image" src="https://github.com/user-attachments/assets/c6c05432-b44f-49da-af30-323568cdf15c" />
-<img width="594" height="288" alt="image" src="https://github.com/user-attachments/assets/662b3ade-1aaf-4dc3-a342-1b38fd2c580d" />
+<img width="677" height="491" alt="image" src="https://github.com/user-attachments/assets/ad4f8ff9-e326-4f5c-8973-9232a36e9ee0" />
+<img width="1024" height="676" alt="image" src="https://github.com/user-attachments/assets/5e297837-91f9-4a0b-8de6-505f443fe160" />
+<img width="658" height="294" alt="image" src="https://github.com/user-attachments/assets/6bfcf50d-f8af-45da-be6e-888ff665514a" />
+<img width="655" height="240" alt="image" src="https://github.com/user-attachments/assets/256fb74c-3cb4-4df7-b8d9-f642a1424cff" />
+
 
 
 </body>
