@@ -4,10 +4,13 @@
 <pre>Install "Mount installer to live Xubuntu-wan box"</pre>
 <img width="784" height="547" alt="image" src="https://github.com/user-attachments/assets/dce44ccc-b10c-4311-8ef3-e2e303fc0443" />
 <pre>Edit Netplan to search for your AD</pre>
-<img width="617" height="605" alt="image" src="https://github.com/user-attachments/assets/e199dd43-21ea-43c0-97ca-650bc06352cc" />
-
-
-
+<img width="711" height="379" alt="image" src="https://github.com/user-attachments/assets/de23538c-53a1-4da8-bacd-bcf80a4da9e4" />
+<pre>sudo nano /etc/hosts</pre>
+<img width="619" height="267" alt="image" src="https://github.com/user-attachments/assets/55cfca52-7aa9-4c7c-98ad-5d40486b1edc" />
+<pre>Edit NTP Settings</pre>
+<img width="1036" height="404" alt="image" src="https://github.com/user-attachments/assets/b743454b-3c9b-473f-bfbf-d7769e829dfe" />
+<img width="800" height="368" alt="image" src="https://github.com/user-attachments/assets/5afa465c-2263-42bb-8966-8616ea99d918" />
+<pre></pre>
 
 
 
