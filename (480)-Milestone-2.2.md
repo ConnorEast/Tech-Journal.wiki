@@ -10,12 +10,7 @@
 <pre>Edit NTP Settings</pre>
 <img width="1036" height="404" alt="image" src="https://github.com/user-attachments/assets/b743454b-3c9b-473f-bfbf-d7769e829dfe" />
 <img width="800" height="368" alt="image" src="https://github.com/user-attachments/assets/5afa465c-2263-42bb-8966-8616ea99d918" />
-<pre></pre>
-
-
-
-
-
+<pre>Install the ESXI host iso and install it</pre>
 <img width="677" height="491" alt="image" src="https://github.com/user-attachments/assets/ad4f8ff9-e326-4f5c-8973-9232a36e9ee0" />
 <img width="1024" height="676" alt="image" src="https://github.com/user-attachments/assets/5e297837-91f9-4a0b-8de6-505f443fe160" />
 <img width="658" height="294" alt="image" src="https://github.com/user-attachments/assets/6bfcf50d-f8af-45da-be6e-888ff665514a" />
