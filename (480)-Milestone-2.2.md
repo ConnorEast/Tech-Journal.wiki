@@ -1,6 +1,6 @@
 <!DOCTYPE html><html><head></head><body>
 <pre>Install "ESXI-Installer-8.0.iso and transfer it to ISO storage."</pre>
-<img width="1674" height="218" alt="image" src="https://github.com/user-attachments/assets/d9987c9e-2db8-4c9e-a0f1-7fbdff4edc77" />
+<img width="784" height="547" alt="image" src="https://github.com/user-attachments/assets/92fb5573-8254-436c-bcc4-5e5778ecf8c7" />
 <pre>Install "Mount installer to live Xubuntu-wan box"</pre>
 <img width="793" height="613" alt="image" src="https://github.com/user-attachments/assets/c6c05432-b44f-49da-af30-323568cdf15c" />
 <img width="677" height="491" alt="image" src="https://github.com/user-attachments/assets/ad4f8ff9-e326-4f5c-8973-9232a36e9ee0" />
