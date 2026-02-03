@@ -9,7 +9,7 @@
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(480)-Milestone-2.1"> --- Milestone 2.1 (Week3)</a><br>
 <a href="https://youtu.be/yOskuxZ-lXI"> ---  Milestone 2.1 Confirmation Video</a>
 <br>
-<a href=""> --- Milestone 2.2 (Week3)</a><br>
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/(480)-Milestone-2.2"> --- Milestone 2.2 (Week3)</a><br>
 <a href="https://youtu.be/_4udfm7Icns"> --- Milestone 2.2 Confirmation Video</a>
 <br>
 <a href=""> --- (Week4)</a>
