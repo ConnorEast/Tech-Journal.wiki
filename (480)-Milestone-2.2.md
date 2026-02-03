@@ -30,6 +30,15 @@
 <img width="928" height="319" alt="{7CC78474-8F64-4C15-874F-31DB0ECEA359}" src="https://github.com/user-attachments/assets/7aa923ed-f21a-402b-82c7-d3301ef44f18" />
 <img width="964" height="680" alt="{134AE2E5-6606-48FD-AEEE-3FEDB0FAEC7C}" src="https://github.com/user-attachments/assets/7fa7c7a4-90d6-44c1-8eff-1ef718c72155" />
 <img width="1290" height="789" alt="{94004913-9AED-4C49-8F52-C587672A822F}" src="https://github.com/user-attachments/assets/634ad932-e2c2-4353-97a8-f0bdb4a7c8af" />
+<img width="1152" height="295" alt="image" src="https://github.com/user-attachments/assets/693cc6bb-ba48-4921-84fa-6bf1af668f44" />
+<pre>at this point I could finally go to the vcenter page located at:
+vcenter.east.local</pre>
+<img width="1220" height="772" alt="image" src="https://github.com/user-attachments/assets/bd98b797-b757-4ba2-b7ad-d8758a5195e9" />
+<img width="1272" height="646" alt="image" src="https://github.com/user-attachments/assets/a4c0f344-86be-4317-8cc3-a62c9a736666" />
+<img width="1261" height="664" alt="image" src="https://github.com/user-attachments/assets/bbdab687-1a13-46f6-a960-81af623979b8" />
+<pre>I logged in with "root" and the secondary password I created</pre>
+<img width="1278" height="302" alt="image" src="https://github.com/user-attachments/assets/4511f420-8d31-46cd-8f9f-4ae68d103a44" />
+<pre>Got an Error</pre>
 
 
 
