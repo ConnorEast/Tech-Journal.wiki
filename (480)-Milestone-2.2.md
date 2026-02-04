@@ -39,6 +39,14 @@ vcenter.east.local</pre>
 <pre>I logged in with "root" and the secondary password I created</pre>
 <img width="1278" height="302" alt="image" src="https://github.com/user-attachments/assets/4511f420-8d31-46cd-8f9f-4ae68d103a44" />
 <pre>Got an Error</pre>
+<hr>
+<h3>Error Fix</h3>
+<pre>ssh into root account</pre>
+<img width="623" height="280" alt="{ABFF5C70-2717-4CE1-974F-7072C3B2A5CF}" src="https://github.com/user-attachments/assets/ad7eb31a-39ec-4370-99f8-bcc2d7ef9a33" />
+<img width="482" height="243" alt="{F83F6EC5-5037-4A02-9BE5-4B403D82F030}" src="https://github.com/user-attachments/assets/8d775e3c-3788-4646-9474-6c34ac7234b4" />
+<pre>> Command "/usr/lib/vmware-vmafd/bin/dir-cli password change --account administrator@vcenter.east.local --current YourRandomPassword --new C0mplexP@ss123!"</pre>
+<img width="1215" height="657" alt="{8D1960D6-7F11-4B18-9545-018627C1583C}" src="https://github.com/user-attachments/assets/1a83a08f-8513-48cf-a102-9656f1850fd2" />
+<pre>log in with account "Administrator@vcenter.east.local"</pre>
 
 
 
