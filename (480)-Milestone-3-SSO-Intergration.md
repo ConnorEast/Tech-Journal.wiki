@@ -18,6 +18,11 @@ As such, I skipped this step.
 <pre>Cofigure Active Directory</pre>
 <img width="1104" height="592" alt="{2B29CC97-73C9-4AF4-AA4B-DEB685185B97}" src="https://github.com/user-attachments/assets/0b09ed3b-d10c-484f-b5d2-d5b424240131" />
 <img width="993" height="566" alt="{F8F5F6F0-906E-422F-BD14-74273435E404}" src="https://github.com/user-attachments/assets/a30a54a6-3fd9-45f7-86a1-e7d0df778fc6" />
+<img width="743" height="384" alt="{9FC42C5A-3F9B-4C29-A883-F28DC6F18D9B}" src="https://github.com/user-attachments/assets/a5e50022-3d6c-4d6d-adb5-bedba456720f" />
+<img width="498" height="291" alt="{E0910966-C237-41AF-8400-283AB2A2E526}" src="https://github.com/user-attachments/assets/238881af-1719-434a-b975-5bf5fb9d1a83" />
+<img width="740" height="107" alt="{36338659-1A3E-4525-9CEB-A8F8D04A98F4}" src="https://github.com/user-attachments/assets/ee0b4619-7a47-4cc4-8d47-d1accfdabfc9" />
+<img width="1099" height="673" alt="{2F7BC685-F0F4-45C4-A7B3-DDBFE0FDF3C8}" src="https://github.com/user-attachments/assets/ec6e7c68-ae9c-43ba-8fbb-be761c912723" />
+
 
 
 
@@ -32,4 +37,7 @@ As such, I skipped this step.
 <h3>Deliverables!</h3>
 <h4>Deliverable 1: </h4>
 <img width="880" height="378" alt="{81147F84-7052-4141-9075-30DEEACAAEDF}" src="https://github.com/user-attachments/assets/08b2561b-b296-4141-9c2e-b5485d3c0f1c" />
+<h4>Deliverable 2: East.local user</h4>
+<img width="1099" height="673" alt="{2F7BC685-F0F4-45C4-A7B3-DDBFE0FDF3C8}" src="https://github.com/user-attachments/assets/15e0c777-ab91-4dff-82fc-f9a44663aad3" />
+
 
