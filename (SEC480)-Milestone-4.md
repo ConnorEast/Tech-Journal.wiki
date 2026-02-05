@@ -50,6 +50,14 @@ $linkedvm | Remove-VM
 <hr>
 <h4>Creating Ubuntu Base Template</h4>
 <img width="1163" height="513" alt="image" src="https://github.com/user-attachments/assets/54f0f749-e7e9-4373-b982-6b7f1dddedb2" />
+<img width="892" height="528" alt="image" src="https://github.com/user-attachments/assets/6f2754df-423e-4d58-b98d-37a10d2fe01f" />
+<img width="1019" height="579" alt="image" src="https://github.com/user-attachments/assets/544498a7-1ae0-47d3-9c5b-52c2c44bbbf5" />
+<img width="952" height="613" alt="image" src="https://github.com/user-attachments/assets/7429dbd7-a31c-4380-a33f-2f696366732b" />
+<img width="963" height="299" alt="image" src="https://github.com/user-attachments/assets/2ddfb8ae-3096-45cb-90a1-d2be27acf876" />
+<img width="976" height="598" alt="image" src="https://github.com/user-attachments/assets/b6249540-526b-4245-942a-9015e734deb7" />
+<img width="967" height="595" alt="image" src="https://github.com/user-attachments/assets/72f7bd29-1b50-4079-9eb4-151b189f75b3" />
+<img width="969" height="251" alt="image" src="https://github.com/user-attachments/assets/70d2490c-ea1f-4ab2-ac69-dc098b2a58e6" />
+
 
 <hr>
 <h4>Creating Vyos Base Template</h4>
