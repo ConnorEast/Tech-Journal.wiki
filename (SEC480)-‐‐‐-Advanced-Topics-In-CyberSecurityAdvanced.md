@@ -1,5 +1,5 @@
 <!DOCTYPE html><head></head><body>
-<h3>Classes</h3>
+<h3>Assignments</h3>
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-Intro-to-Hypervisors-(Week1)"> --- Intro to Hypervisors (Week1)</a>
 <br>
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-Installing-ESXI---Notes(Week2)"> --- Week 2 Notes (Week2)</a><br>
