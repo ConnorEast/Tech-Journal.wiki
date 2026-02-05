@@ -13,8 +13,10 @@
 <a href="https://youtu.be/_4udfm7Icns"> --- Milestone 2.2 Confirmation Video</a>
 <br>
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(480)-Milestone-3-SSO-Intergration"> --- Milestone 3 (Week4)</a><br>
+<a href="https://youtu.be/iMyijxouu3M"> --- Milestone 3 Confirmation Video </a><br>
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-Milestone-4"> --- Milestone 4 (Week4)</a>
 <br>
+<a href="https://youtu.be/UGMiAZ3I0RY"> --- Milestone 4 Confirmation Video</a><br>
 <a href=""> --- (Week5)</a>
 <br>
 <a href=""> --- (Week6)</a>
