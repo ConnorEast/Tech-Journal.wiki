@@ -49,6 +49,7 @@ $linkedvm | Remove-VM
 <img width="320" height="329" alt="image" src="https://github.com/user-attachments/assets/fef24566-d379-4922-a8e3-e49f096a44cb" />
 <hr>
 <h4>Creating Ubuntu Base Template</h4>
+<img width="1163" height="513" alt="image" src="https://github.com/user-attachments/assets/54f0f749-e7e9-4373-b982-6b7f1dddedb2" />
 
 <hr>
 <h4>Creating Vyos Base Template</h4>
