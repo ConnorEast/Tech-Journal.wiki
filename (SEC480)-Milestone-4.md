@@ -62,6 +62,8 @@ $linkedvm | Remove-VM
 
 </pre>
 <img width="634" height="295" alt="{6AAB628F-B282-4FF7-9006-ADC4FEC25100}" src="https://github.com/user-attachments/assets/675dd1ad-0d67-4718-84b1-b1c9af12cb21" />
+<img width="870" height="555" alt="image" src="https://github.com/user-attachments/assets/3a4cd6e5-f1cc-4269-9ba2-cc0e492afedc" />
+
 
 
 <hr>
@@ -82,6 +84,9 @@ save
 exit
 shutdown -h now
 </pre>
+<hr>
+<h4>Deliverables</h4>
+<img width="449" height="462" alt="image" src="https://github.com/user-attachments/assets/1b89526e-7f34-48ca-bd05-1491b864aad6" />
 
 
 
