@@ -67,7 +67,21 @@ $linkedvm | Remove-VM
 <hr>
 <h4>Creating Vyos Base Template</h4>
 <img width="1265" height="685" alt="{92F4E47D-E831-4EF7-BFF0-87651C95A58E}" src="https://github.com/user-attachments/assets/a52faba2-30f0-4a84-a0e3-5e92dff6940d" />
-
+<img width="874" height="579" alt="{323870C4-D0CA-4C85-A292-313985E8125A}" src="https://github.com/user-attachments/assets/06d3d51c-3b90-42de-9df9-b20f7a94c025" />
+<img width="1279" height="520" alt="{852F0C8A-CA0C-47FC-A0D0-8340472E7ABD}" src="https://github.com/user-attachments/assets/1ed50966-a549-4637-b05d-22ab8451c4bd" />
+<p>Commands:</p>
+<pre>
+install image
+configure
+set service ssh listen-address 0.0.0.0
+set interfaces ethernet eth0 address dhcp
+delete interfaces ethernet eth0 hw-id
+delete interfaces ethernet eth1 hw-id
+commit
+save
+exit
+shutdown -h now
+</pre>
 
 
 
