@@ -57,10 +57,16 @@ $linkedvm | Remove-VM
 <img width="976" height="598" alt="image" src="https://github.com/user-attachments/assets/b6249540-526b-4245-942a-9015e734deb7" />
 <img width="967" height="595" alt="image" src="https://github.com/user-attachments/assets/72f7bd29-1b50-4079-9eb4-151b189f75b3" />
 <img width="969" height="251" alt="image" src="https://github.com/user-attachments/assets/70d2490c-ea1f-4ab2-ac69-dc098b2a58e6" />
+<img width="1266" height="454" alt="{0ABF1AF3-EE3E-47C4-BD45-8ABC6E2062F2}" src="https://github.com/user-attachments/assets/58a0a428-da85-4cb1-a3a9-37d39985b1c5" />
+<pre>
+
+</pre>
+<img width="634" height="295" alt="{6AAB628F-B282-4FF7-9006-ADC4FEC25100}" src="https://github.com/user-attachments/assets/675dd1ad-0d67-4718-84b1-b1c9af12cb21" />
 
 
 <hr>
 <h4>Creating Vyos Base Template</h4>
+<img width="1265" height="685" alt="{92F4E47D-E831-4EF7-BFF0-87651C95A58E}" src="https://github.com/user-attachments/assets/a52faba2-30f0-4a84-a0e3-5e92dff6940d" />
 
 
 
