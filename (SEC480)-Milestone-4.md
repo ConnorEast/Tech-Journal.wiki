@@ -26,6 +26,24 @@ sudo apt install sshpass python3-paramiko git
 <img width="1278" height="456" alt="image" src="https://github.com/user-attachments/assets/0e224c17-0618-43a7-9611-c2037a7dd94d" />
 <img width="657" height="457" alt="image" src="https://github.com/user-attachments/assets/eab403f4-09c4-4e54-a7a0-ebb642f3ba4b" />
 <img width="1146" height="526" alt="image" src="https://github.com/user-attachments/assets/f30aa4e6-42e5-4d09-acd0-1a546661c0f1" />
+<pre>
+$vserver="vcenter.east.local"
+Connect-VIServer($vserver)
+#Source VM
+$vm=Get-VM -Name ad01-base
+$snapshot = Get-Snapshot -VM $vm -Name "Base"
+$vmhost = Get-VMHost -Name "192.168.3.206"
+$ds=Get-DataStore -Name datastore2
+$linkedname = "{0}.linked" -f $vm.name
+#Create the tempory VM
+$linkedvm = New-VM -LinkedClone -Name $linkedName -VM $vm -ReferenceSnapshot $s>
+#Create the Full VM
+$newvm = New-VM -Name "server.2019.base.v2" -VM $linkedvm -VMHost $vmhost -Data>
+#A new Snap Shot
+$newvm | new-snapshot -Name "Base"
+#Cleanup the temporary linked clone
+$linkedvm | Remove-VM
+</pre>
 
 
 
