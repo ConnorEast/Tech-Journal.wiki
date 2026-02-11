@@ -6,6 +6,15 @@
 <img width="952" height="630" alt="{7A586D20-1E0C-4137-8C6D-C5871CF535AC}" src="https://github.com/user-attachments/assets/a6da40fa-6f44-420c-add0-673ed5971092" />
 <table><tr><td>First we had to install an IDE. As such I install vscode.</td></tr></table>
 <br><hr>
+<h3>Install Powershell</h3>
+<p>Extension:</p>
+<img width="498" height="267" alt="image" src="https://github.com/user-attachments/assets/f0b9521d-36a8-438d-8823-15921de26daf" />
+<pre>Use CNTR+SHIFT+X to open the extensions and then install the powershell module</pre>
+<p>Powershell Core</p>
+<br><hr>
+<h3>Github</h3>
+<img width="1152" height="731" alt="image" src="https://github.com/user-attachments/assets/7e0ead45-e575-4a97-ab24-094f0d008841" />
+<img width="769" height="357" alt="image" src="https://github.com/user-attachments/assets/f08c3e08-1d3f-4cdf-988c-1ea164b78d5e" />
 
 
 
