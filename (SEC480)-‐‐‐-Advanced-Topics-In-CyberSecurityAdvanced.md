@@ -17,7 +17,7 @@
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-Milestone-4"> --- Milestone 4 (Week4)</a>
 <br>
 <a href="https://youtu.be/UGMiAZ3I0RY"> --- Milestone 4 Confirmation Video</a><br><hr>
-<a href=""> --- (Week5)</a>
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-%E2%80%90-Milestone-5"> --- Milestone 5 (Week5)</a>
 <br>
 <a href=""> --- (Week6)</a>
 <br>
