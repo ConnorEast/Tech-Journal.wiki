@@ -23,8 +23,8 @@
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(480)-Milestone-6."> --- Milestone 6</a><br>
 <a href="https://youtu.be/cqgmhmCqi4w"> --- Milestone 6 Confirmation Video</a> <br>
 <a href="https://youtu.be/-x6WSE9beWU"> --- Milestone 6 script walkthrough</a> <br>
-<br>
-<a href=""> --- (Week7)</a>
+<br><hr>
+<a href=""> --- Milestone 6.1(Week7)</a>
 <br>
 <a href=""> --- (Week8)</a>
 <br>
