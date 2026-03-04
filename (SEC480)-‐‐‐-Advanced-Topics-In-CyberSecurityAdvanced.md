@@ -21,7 +21,8 @@
 <a href="https://youtu.be/3L_L81iVaQY"> --- Milestone 5 Confirmation Video</a>
 <br><hr>
 <a href="https://github.com/ConnorEast/Tech-Journal/wiki/(480)-Milestone-6."> --- Milestone 6</a><br>
-<a href="https://youtu.be/cqgmhmCqi4w"> --- Milestone 6 Confirmation Video
+<a href="https://youtu.be/cqgmhmCqi4w"> --- Milestone 6 Confirmation Video</a> <br>
+<a href="https://youtu.be/-x6WSE9beWU"> --- Milestone 6 script walkthrough</a> <br>
 <br>
 <a href=""> --- (Week7)</a>
 <br>
