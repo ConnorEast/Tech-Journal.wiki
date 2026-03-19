@@ -11,3 +11,9 @@
 <img width="653" height="194" alt="image" src="https://github.com/user-attachments/assets/f950afab-dfae-412c-af07-0c426c9d5ba4" />
 
 <h3><b>Step 2</b></h3>
+<h4><b>Step 3: Vyos Config</b></h4>
+<pre>
+--- set protocols static route 10.0.5.0/24 next-hop 10.0.17.200
+--- commit
+--- save
+</pre>
