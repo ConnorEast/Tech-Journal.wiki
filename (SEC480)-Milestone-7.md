@@ -17,3 +17,7 @@
 --- commit
 --- save
 </pre>
+<h4>Vyos Configuration script</h4>
+<img width="986" height="657" alt="image" src="https://github.com/user-attachments/assets/262396e5-4261-416e-bfde-a0462378e4b8" />
+<img width="623" height="329" alt="image" src="https://github.com/user-attachments/assets/d1db90f8-d5ea-464c-a7ef-f3b970bb2b08" />
+
