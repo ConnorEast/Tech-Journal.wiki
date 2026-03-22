@@ -26,5 +26,5 @@
 <pre>I ran the linked clones to make 3 new rocky copies.</pre>
 <img width="727" height="545" alt="image" src="https://github.com/user-attachments/assets/14a7f0d5-47df-4228-9b73-65d81ea4ad87" />
 <img width="1121" height="350" alt="image" src="https://github.com/user-attachments/assets/06b5af10-8256-41bc-862e-5a722f9c1edc" />
-
+<pre>I ran the Set-VMNetwork script to connect the vms to the blue network</pre>
 
