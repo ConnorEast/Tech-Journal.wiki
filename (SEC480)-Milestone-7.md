@@ -9,7 +9,7 @@
 <pre>Installing Script</pre>
 <img width="984" height="610" alt="image" src="https://github.com/user-attachments/assets/ff6357ec-cd88-4c1a-929b-6e4962f3f686" />
 <img width="653" height="194" alt="image" src="https://github.com/user-attachments/assets/f950afab-dfae-412c-af07-0c426c9d5ba4" />
-
+<hr>
 <h3><b>Step 2</b></h3>
 <h4><b>Step 2.1: Vyos Config</b></h4>
 <pre>
@@ -20,4 +20,11 @@
 <h4>Vyos Configuration script</h4>
 <img width="986" height="657" alt="image" src="https://github.com/user-attachments/assets/262396e5-4261-416e-bfde-a0462378e4b8" />
 <img width="623" height="329" alt="image" src="https://github.com/user-attachments/assets/d1db90f8-d5ea-464c-a7ef-f3b970bb2b08" />
+<h4><b>Step 2.2: Creating Rocky Boxes</b></h4>
+<img width="715" height="466" alt="image" src="https://github.com/user-attachments/assets/9870559a-05ce-4ce9-865b-8dc04265ef0f" />
+<img width="521" height="352" alt="image" src="https://github.com/user-attachments/assets/4269fc5d-81e6-48fa-b0e3-2dfb5750935e" />
+<pre>I ran the linked clones to make 3 new rocky copies.</pre>
+<img width="727" height="545" alt="image" src="https://github.com/user-attachments/assets/14a7f0d5-47df-4228-9b73-65d81ea4ad87" />
+<img width="1121" height="350" alt="image" src="https://github.com/user-attachments/assets/06b5af10-8256-41bc-862e-5a722f9c1edc" />
+
 
