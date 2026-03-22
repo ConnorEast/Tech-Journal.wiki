@@ -33,3 +33,4 @@
 
 <hr>
 <h3><b>Step 3</b></h3>
+<img width="643" height="376" alt="image" src="https://github.com/user-attachments/assets/d0f25169-c1c0-430a-84c0-51a325d4292f" />
