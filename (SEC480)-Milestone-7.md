@@ -27,4 +27,9 @@
 <img width="727" height="545" alt="image" src="https://github.com/user-attachments/assets/14a7f0d5-47df-4228-9b73-65d81ea4ad87" />
 <img width="1121" height="350" alt="image" src="https://github.com/user-attachments/assets/06b5af10-8256-41bc-862e-5a722f9c1edc" />
 <pre>I ran the Set-VMNetwork script to connect the vms to the blue network</pre>
+<img width="768" height="261" alt="image" src="https://github.com/user-attachments/assets/1b3d6b0d-013c-47f8-bdf9-634203cca3b5" />
+<img width="886" height="501" alt="image" src="https://github.com/user-attachments/assets/3e8943cb-d61f-4ca8-8db7-b2f7a903d0c5" />
+<img width="778" height="364" alt="image" src="https://github.com/user-attachments/assets/e205de9b-2ae1-4c1e-9cb7-d58fee8e564e" />
 
+<hr>
+<h3><b>Step 3</b></h3>
