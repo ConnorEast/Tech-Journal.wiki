@@ -26,9 +26,9 @@
 <br><hr>
 <a href=""> --- Milestone 6.1(Week7)</a>
 <br><hr>
-<a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-Milestone-7"> --- Milestone 7:(Week 8)
+<a href="https://github.com/ConnorEast/Tech-Journal/wiki/(SEC480)-Milestone-7"> --- Milestone 7:(Week 8)<br>
 <a href="https://youtu.be/v8CNHafnmbw"> --- Milestone 7 confirmation video (Week8)</a>
-<br>
+<br><hr>
 <a href=""> --- (Week9)</a>
 <br>
 </body></html>
