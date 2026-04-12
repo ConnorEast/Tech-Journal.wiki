@@ -12,4 +12,4 @@ The key 4F282-0MLD2-M8869-T89G0-CF240 is a vSphere 8 Standard license that cover
 This programmatically added the key to the license inventory and assigned it directly to the vCenter instance using its UUID, which the UI was incapable of doing in its expired state.
 The Takeaway
 VMware vSphere requires two separate license keys — one for each ESXi host and one for vCenter Server. They are different products and different key formats. When both expire simultaneously, the UI becomes partially or fully unusable, and you have to fall back to the PowerCLI API to recover.</p>
------
+<br>--------------<br>
