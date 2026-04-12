@@ -1,5 +1,5 @@
 <h2>Issue During Lab:</h2>
-<p>--------------
+<p>--------------<br>
 vCenter Server and the ESXi host both run on 60-day evaluation licenses. Both had expired, which caused the ESXi host to show as Disconnected in vCenter and blocked all PowerCLI operations like New-VM.
 What We Tried First
 We attempted to assign the license through the vCenter UI under Administration → Licensing → Assets, but the UI was broken — it would only show the expired Evaluation License in the assignment dialog and wouldn't display the valid license we already had in inventory. This is a known vCenter 8 bug where the license manager UI fails to show compatible licenses for assignment after expiry.
