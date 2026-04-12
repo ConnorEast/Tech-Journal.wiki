@@ -13,3 +13,4 @@ This programmatically added the key to the license inventory and assigned it dir
 The Takeaway
 VMware vSphere requires two separate license keys — one for each ESXi host and one for vCenter Server. They are different products and different key formats. When both expire simultaneously, the UI becomes partially or fully unusable, and you have to fall back to the PowerCLI API to recover.</p>
 <br>--------------<br>
+<h2>Lab:</h2>
